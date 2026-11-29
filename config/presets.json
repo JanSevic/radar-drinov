@@ -2,7 +2,7 @@
  {
   "id": "drinov",
   "name": "Dřínov",
-  "popis": "Dřínov a obce, se kterými sousedí katastrem (Hostín u Vojkovic, Vojkovice, Zlosyň, Újezdec, Úžice), ze všech zdrojů. Navíc témata v příslušných zdrojích: D8 a D0 na DESÚ a ŘSD, ZÚR na deskách krajů, RS 4 (VRT Praha – Drážďany) u Správy železnic a CENIA; „VRT“ a „přeložka“ jen pokud záznam zmiňuje i obec z okresů Mělník, Kladno, Praha-východ nebo Litoměřice.",
+  "popis": "Dřínov a obce, se kterými sousedí katastrem (Hostín u Vojkovic, Vojkovice, Zlosyň, Újezdec, Úžice), ze všech zdrojů. Navíc témata v příslušných zdrojích, pokud záznam zmiňuje obec do 25 km od Dřínova: D8 a D0 (DESÚ, ŘSD), ZÚR a přeložka (desky krajů), VRT (Správa železnic, CENIA, DESÚ). RS 4 (VRT Praha – Drážďany) bez omezení.",
   "filter": {
    "sources": null,
    "obce": [
@@ -17,30 +17,19 @@
    "mode": "or",
    "topics": [
     {
-     "name": "Kraje: ZÚR",
+     "name": "Kraje: ZÚR, přeložka",
      "keywords": [
-      "ZÚR"
-     ],
-     "sources": [
-      "kraj_stc",
-      "kraj_ust"
-     ]
-    },
-    {
-     "name": "Kraje: přeložka (okolí)",
-     "keywords": [
+      "ZÚR",
       "přeložka"
      ],
      "sources": [
       "kraj_stc",
       "kraj_ust"
      ],
-     "okresy": [
-      "Mělník",
-      "Kladno",
-      "Praha-východ",
-      "Litoměřice"
-     ]
+     "near": {
+      "kod": 534773,
+      "km": 25
+     }
     },
     {
      "name": "DESÚ a ŘSD: D8, D0",
@@ -51,7 +40,11 @@
      "sources": [
       "desu",
       "rsd"
-     ]
+     ],
+     "near": {
+      "kod": 534773,
+      "km": 25
+     }
     },
     {
      "name": "Železnice: RS 4",
@@ -66,7 +59,7 @@
      ]
     },
     {
-     "name": "Železnice: VRT (okolí)",
+     "name": "Železnice: VRT",
      "keywords": [
       "VRT"
      ],
@@ -77,12 +70,10 @@
       "cenia_sea",
       "desu"
      ],
-     "okresy": [
-      "Mělník",
-      "Kladno",
-      "Praha-východ",
-      "Litoměřice"
-     ]
+     "near": {
+      "kod": 534773,
+      "km": 25
+     }
     }
    ]
   }

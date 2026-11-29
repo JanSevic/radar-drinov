@@ -61,13 +61,14 @@ Actions běží v USA. Možná řešení:
 ## Předvolba Dřínov
 
 Záznamy, které zmiňují Dřínov nebo obce sousedící katastrem (Hostín u Vojkovic,
-Vojkovice, Zlosyň, Újezdec, Úžice), ze všech zdrojů. K tomu témata jen
-v příslušných zdrojích:
+Vojkovice, Zlosyň, Újezdec, Úžice), ze všech zdrojů. K tomu témata
+v příslušných zdrojích, ale jen pokud záznam zmiňuje i obec do 25 km od Dřínova
+(Praha se nepočítá, objevuje se skoro v každé adrese):
 - D8 a D0: DESÚ a ŘSD,
-- ZÚR: úřední desky krajů,
-- RS 4 (VRT Praha – Ústí n. L. – Drážďany): Správa železnic a CENIA,
-- „VRT“ a „přeložka“: jen pokud záznam zmiňuje i obec z okresů Mělník, Kladno,
-  Praha-východ nebo Litoměřice (území KD8).
+- ZÚR a přeložka: úřední desky krajů,
+- VRT: Správa železnic, CENIA, DESÚ.
+
+RS 4 (VRT Praha – Ústí n. L. – Drážďany) se bere bez omezení.
 
 ## Pravidla vyhledávání (web i e-mail se řídí stejnými)
 
@@ -84,7 +85,8 @@ v příslušných zdrojích:
   Jednoslovný název na začátku věty („Čistá dešťová kanalizace…“) nebo před
   číslem stránky („Stránka 1/5“) se nepočítá. U obcí stejného jména (Úžice,
   Dřínov, Čistá…) se vybere ta z okresu, kde leží ostatní zmíněné obce nebo kde
-  zdroj působí. Obec uvnitř delšího názvu („Vojkovice“ v „Hostín u Vojkovic“)
+  zdroj působí, případně nejblíž ostatním obcím v textu (číselník obsahuje
+  všech ~6 250 obcí ČR). Když nejde rozhodnout, obec se nezapočítá. Obec uvnitř delšího názvu („Vojkovice“ v „Hostín u Vojkovic“)
   se nepočítá. Občasná falešná shoda je přesto možná.
 - Skeny bez textové vrstvy se prohledat nedají. Záznam se pak označí štítkem
   „příloha bez textu“.

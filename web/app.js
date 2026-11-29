@@ -88,6 +88,19 @@
   }
 
   // ---------- filtr ----------
+  // vzdálenost obcí (stejně jako collector/matching.py)
+  function km(a, b) {
+    const dy = (a.lat - b.lat) * 111.2;
+    const dx = (a.lon - b.lon) * 111.2 * Math.cos(((a.lat + b.lat) / 2) * Math.PI / 180);
+    return Math.hypot(dx, dy);
+  }
+  function isNear(kody, centerKod, limit) {
+    const c = S.obceByKod.get(centerKod);
+    if (!c || c.lat == null) return false;
+    // Praha se nepočítá (stejně jako collector/matching.py) – objevuje se skoro v každé adrese
+    return kody.some((k) => { const o = S.obceByKod.get(k); return o && o.nazev !== "Praha" && o.lat != null && km(o, c) <= limit; });
+  }
+
   // klíčová slova platná pro daný záznam: obecná + témata vázaná na jeho zdroj
   function activeKeywords(rec) {
     const kws = [...S.f.keywords];
@@ -95,6 +108,7 @@
     for (const t of S.f.topics) {
       if (!(t.sources || []).includes(rec.source)) continue;
       if (t.okresy && t.okresy.length && !t.okresy.some((o) => recOkresy.has(o))) continue; // téma vázané na území
+      if (t.near && !isNear(rec.obce || [], t.near.kod, t.near.km)) continue;                // téma vázané na okolí
       kws.push(...t.keywords);
     }
     return kws;
@@ -234,8 +248,9 @@
     const tc = $("#topic-chips"); tc.replaceChildren();
     const names = Object.fromEntries(S.meta.sources.map((s) => [s.id, s.name]));
     S.f.topics.forEach((t, i) => {
-      tc.append(el("span", { class: "chip topic", title: "Hledá se jen ve zdrojích: " + t.sources.map((x) => names[x] || x).join(", ") + (t.okresy && t.okresy.length ? ". Jen pokud záznam zmiňuje obec z okresů: " + t.okresy.join(", ") : "") },
-        t.keywords.join(", "), el("small", {}, ` – jen ${t.name ? t.name.split(":")[0] : "vybrané zdroje"}${t.okresy && t.okresy.length ? ", s obcí z okolí" : ""}`),
+      tc.append(el("span", { class: "chip topic", title: "Hledá se jen ve zdrojích: " + t.sources.map((x) => names[x] || x).join(", ") + (t.okresy && t.okresy.length ? ". Jen pokud záznam zmiňuje obec z okresů: " + t.okresy.join(", ") : "")
+        + (t.near ? `. Jen pokud záznam zmiňuje obec do ${t.near.km} km od obce ${(S.obceByKod.get(t.near.kod) || {}).nazev || ""}` : "") },
+        t.keywords.join(", "), el("small", {}, ` – jen ${t.name ? t.name.split(":")[0] : "vybrané zdroje"}${(t.okresy && t.okresy.length) || t.near ? `, s obcí do ${t.near ? t.near.km + " km" : "okolí"}` : ""}`),
         el("button", { type: "button", "aria-label": "Odebrat", onclick: () => { S.f.topics = S.f.topics.filter((_, j) => j !== i); markCustom(); update(); } }, "×")));
     });
     $("#mode-sec").hidden = !(S.f.obce.length && (S.f.keywords.length || S.f.topics.length));

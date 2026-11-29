@@ -72,6 +72,12 @@ def territory(spec) -> set | None:
     """Kódy obcí v území působnosti zdroje. spec: {"orp": [..]} | {"kraj": ".."} | {"okresy": [..]}"""
     if not spec:
         return None
+    return _territory(json.dumps(spec, sort_keys=True, ensure_ascii=False))
+
+
+@lru_cache(maxsize=256)
+def _territory(spec_json):
+    spec = json.loads(spec_json)
     out = set()
     for o in obce():
         if (o["orp"] in spec.get("orp", ()) or o["kraj"] == spec.get("kraj")
@@ -155,6 +161,8 @@ def _common_word_use(text, start, end):
     („Čistá dešťová kanalizace…“) nebo jako zápatí („Stránka 1/5“)."""
     if PAGE_NO.match(text, end):
         return True
+    if start and text[start - 1] == "-" and start > 1 and text[start - 2].isalnum():
+        return True                  # část složeného názvu („Přerov VI-Újezdec“)
     if start == 0:
         return False                 # začátek názvu záznamu („Úžice – …“)
     before = text[max(0, start - 3):start]
@@ -166,6 +174,42 @@ def _common_word_use(text, start, end):
 @lru_cache(maxsize=1)
 def _okres_of():
     return {o["kod"]: o["okres"] for o in obce()}
+
+
+@lru_cache(maxsize=1)
+def _pos_of():
+    return {o["kod"]: (o["lat"], o["lon"]) for o in obce() if o.get("lat")}
+
+
+def _km(a, b):
+    import math
+    dy = (a[0] - b[0]) * 111.2
+    dx = (a[1] - b[1]) * 111.2 * math.cos(math.radians((a[0] + b[0]) / 2))
+    return math.hypot(dx, dy)
+
+
+@lru_cache(maxsize=1)
+def _big_cities():
+    return {o["kod"] for o in obce() if o["nazev"] == "Praha"}
+
+
+def near(kody, center_kod, km):
+    """Je některá z obcí (kromě Prahy) do `km` od obce `center_kod`?"""
+    pos = _pos_of()
+    c = pos.get(center_kod)
+    big = _big_cities()
+    return bool(c) and any(k not in big and pos.get(k) and _km(pos[k], c) <= km for k in kody)
+
+
+def _nearest(group, sure_pts, pos, limit_km=60):
+    """Obec stejného jména nejblíž ostatním (jednoznačným) obcím v textu."""
+    if not sure_pts:
+        return []
+    scored = [(min(_km(pos[k], p) for p in sure_pts), k) for k in group if pos.get(k)]
+    if not scored:
+        return []
+    d, k = min(scored)
+    return [k] if d <= limit_km else []
 
 
 def _okres_mentioned(okres, text):
@@ -180,13 +224,20 @@ def _disambiguate(groups, text, prefer_okresy):
     uniq = {tuple(g) for g in groups}
     sure_okresy = {okres[g[0]] for g in uniq if len(g) == 1}   # okresy jednoznačných obcí
     ambiguous = [g for g in uniq if len(g) > 1]
+    pos = _pos_of()
+    # Praha jako vodítko polohy nepomáhá – objevuje se skoro v každé adrese
+    sure_pts = [pos[g[0]] for g in uniq if len(g) == 1 and pos.get(g[0]) and g[0] not in _big_cities()]
     for g in ambiguous:
         others = {okres[k] for h in ambiguous if h != g for k in h}   # okres společný s jinou nejednoznačnou obcí
-        pick = ([k for k in g if okres[k] in sure_okresy]
-                or [k for k in g if okres[k] in prefer_okresy]
+        pick = ([k for k in g if okres[k] in prefer_okresy]
+                or [k for k in g if okres[k] in sure_okresy]
+                or _nearest(g, sure_pts, pos)
                 or [k for k in g if okres[k] in others]
                 or [k for k in g if _okres_mentioned(okres[k], text)])
-        found.update(pick or g)   # nelze rozhodnout -> ponechat všechny (raději víc než nic)
+        if len(pick) > 1:          # stále víc kandidátů -> jen ten nejbližší ostatním obcím, jinak nic
+            pick = _nearest(pick, sure_pts, pos, limit_km=10_000)
+        # nelze rozhodnout -> nepočítat (v ČR je např. víc obcí Újezdec; přiřazení naslepo by klamalo)
+        found.update(pick)
     found.update(g[0] for g in uniq if len(g) == 1)
     return found
 
@@ -208,7 +259,8 @@ def matches(filter_: dict, rec_index: dict, text: str) -> bool:
     """Vyhodnotí filtr nad záznamem.
 
     filter_ = {"sources": [..] | None, "obce": [kód..], "keywords": [..],
-               "topics": [{"keywords": [..], "sources": [..], "okresy": [..] (volitelné)}],
+               "topics": [{"keywords": [..], "sources": [..],
+                           "okresy": [..] | "near": {"kod": .., "km": ..} (volitelné)}],
                "mode": "or" | "and"}
 
     keywords platí ve všech zdrojích, topics jen ve svých zdrojích
@@ -222,12 +274,15 @@ def matches(filter_: dict, rec_index: dict, text: str) -> bool:
     topics = filter_.get("topics") or []
     if not obce_f and not kws and not topics:
         return True
-    rec_okresy = {_okres_of().get(k) for k in rec_index.get("obce") or []}
+    rec_obce = rec_index.get("obce") or []
+    rec_okresy = {_okres_of().get(k) for k in rec_obce}
     for t in topics:
         if rec_index["source"] not in (t.get("sources") or []):
             continue
         if t.get("okresy") and not rec_okresy & set(t["okresy"]):
             continue          # téma vázané na území: záznam musí zmiňovat obec z těchto okresů
+        if t.get("near") and not near(rec_obce, t["near"]["kod"], t["near"]["km"]):
+            continue          # téma vázané na okolí: záznam musí zmiňovat obec v daném okruhu
         kws += t.get("keywords") or []
     hit_obec = bool(obce_f & set(rec_index.get("obce") or []))
     hay = rec_index["title"] + "\n" + rec_index.get("category", "") + "\n" + (text or "")
