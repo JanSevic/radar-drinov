@@ -4,8 +4,9 @@ on:
   schedule:
     # Denně ve 3:00 českého času. GitHub plánuje v UTC, proto dva plány:
     # 1:00 UTC = 3:00 letního času, 2:00 UTC = 3:00 zimního času; job „gate“ pustí jen ten správný.
-    - cron: "0 1 * * *"
-    - cron: "0 2 * * *"
+    # Minuta 7 místo 0: plány „na celou hodinu“ GitHub při vytížení odkládá i o hodiny.
+    - cron: "7 1 * * *"
+    - cron: "7 2 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -36,8 +37,8 @@ jobs:
           RUN=true
           if [ "${{ github.event_name }}" = "schedule" ]; then
             OFFSET=$(TZ=Europe/Prague date +%z)            # +0200 léto, +0100 zima
-            if [ "${{ github.event.schedule }}" = "0 1 * * *" ] && [ "$OFFSET" != "+0200" ]; then RUN=false; fi
-            if [ "${{ github.event.schedule }}" = "0 2 * * *" ] && [ "$OFFSET" != "+0100" ]; then RUN=false; fi
+            if [ "${{ github.event.schedule }}" = "7 1 * * *" ] && [ "$OFFSET" != "+0200" ]; then RUN=false; fi
+            if [ "${{ github.event.schedule }}" = "7 2 * * *" ] && [ "$OFFSET" != "+0100" ]; then RUN=false; fi
           fi
           echo "run=$RUN" >> "$GITHUB_OUTPUT"
 
@@ -80,7 +81,8 @@ jobs:
       - name: Sběr
         if: github.event_name != 'push'
         env:
-          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          # adresa webu do e-mailů; vlastní doménu lze nastavit proměnnou repozitáře SITE_URL
+          SITE_URL: ${{ vars.SITE_URL || 'https://www.jansevic.cz/municipal-info-tracking/' }}
           SUBSCRIPTIONS_PRIVATE_KEY: ${{ secrets.SUBSCRIPTIONS_PRIVATE_KEY }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}

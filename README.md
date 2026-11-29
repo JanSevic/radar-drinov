@@ -4,6 +4,9 @@ Vlastní náhrada služby GovRadar. Sleduje úřední desky a portály a zobrazu
 všechny záznamy na webu s filtry. Uložený filtr umí posílat novinky e-mailem.
 Běží zdarma na GitHubu: sběr dat obstarává GitHub Actions, web GitHub Pages.
 
+**Web:** https://www.jansevic.cz/municipal-info-tracking/
+(adresa `jansevic.github.io/municipal-info-tracking/` na něj přesměrovává).
+
 ## Jak to funguje
 
 1. Jednou denně ve 3:00 se spustí GitHub Action (`.github/workflows/radar.yml`) a stáhne
@@ -99,8 +102,9 @@ v GovRadaru, ale jen v příslušných zdrojích:
    Odkaz „Otevřít soubor na GitHubu“ vás přesměruje přímo do editoru.
 
 Odběr pošle jen záznamy, které přibudou po jeho vytvoření. Sběr běží jednou
-denně ve 3:00, takže „ihned“ i „denně“ chodí hned po něm a týdenní souhrn
-v pondělí ve 3:00. Když nic nového není, e-mail se nepošle.
+denně ve 3:07, takže „ihned“ i „denně“ chodí hned po něm a týdenní souhrn
+v pondělí ráno. GitHub plánované běhy při vytížení odkládá, takže běh může
+proběhnout i o několik hodin později. Když nic nového není, e-mail se nepošle.
 
 ## Lokální spuštění
 
