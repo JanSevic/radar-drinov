@@ -5,8 +5,8 @@ Sleduje úřední desky a portály, vybere záznamy, které se Dřínova týkaj�
 je e-mailem. Běží zdarma na GitHubu: sběr obstarává GitHub Actions, web GitHub Pages.
 Ke kontrole souvislosti se používá Claude přes předplatné.
 
-**Web:** https://www.jansevic.cz/municipal-info-tracking/
-(adresa `jansevic.github.io/municipal-info-tracking/` na něj přesměrovává).
+**Web:** https://www.jansevic.cz/radar-drinov/
+(adresa `jansevic.github.io/radar-drinov/` na něj přesměrovává).
 
 ## Jak to funguje
 

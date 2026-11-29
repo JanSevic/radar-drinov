@@ -21,6 +21,10 @@ on:
         description: "Kontrola přes Claude: kolik starších dosud nezkontrolovaných záznamů projít (0 = jen nové)"
         type: string
         default: "0"
+      llm_prefix:
+        description: "Kontrola historie jen u zdrojů začínajících na (např. dotace; prázdné = všechny)"
+        type: string
+        default: ""
   push:
     branches-ignore: [data]
     paths: ["web/**", "config/obce.json", "tools/build_site.sh"]   # změna webu -> nové nasazení
@@ -111,7 +115,8 @@ jobs:
           LLM_MODEL: ${{ vars.LLM_MODEL }}
           LLM_EFFORT: ${{ vars.LLM_EFFORT }}
           LLM_HISTORY: ${{ inputs.llm_history || '0' }}
-          SITE_URL: ${{ vars.SITE_URL || 'https://www.jansevic.cz/municipal-info-tracking/' }}
+          LLM_HISTORY_PREFIX: ${{ inputs.llm_prefix }}
+          SITE_URL: ${{ vars.SITE_URL || 'https://www.jansevic.cz/radar-drinov/' }}
           SUBSCRIPTIONS_PRIVATE_KEY: ${{ secrets.SUBSCRIPTIONS_PRIVATE_KEY }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}

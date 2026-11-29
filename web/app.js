@@ -54,6 +54,15 @@
     return true;
   }
 
+  function deadline(it) {
+    const d = it.verdict && it.verdict.uzaverka;
+    if (!d) return "";
+    const today = new Date().toISOString().slice(0, 10);
+    return d < today
+      ? `<span class="badge b-closed" title="Příjem žádostí skončil ${esc(cz(d))}">Uzavřeno</span>`
+      : `<div class="deadline">uzávěrka ${esc(cz(d))}</div>`;
+  }
+
   function row(it) {
     const [cls, icon, label] = STATUS[verdict(it)] || STATUS[""];
     const why = it.verdict && it.verdict.duvod ? `<div class="why">${esc(it.verdict.duvod)}</div>` : "";
@@ -63,7 +72,7 @@
       <td class="c-src">${esc(srcName(it.source))}</td>
       <td class="c-title"><a class="title" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>${why}</td>
       <td class="c-obce">${where}</td>
-      <td class="c-stav"><span class="badge ${cls}">${icon}${label}</span></td>
+      <td class="c-stav"><span class="badge ${cls}">${icon}${label}</span>${deadline(it)}</td>
     </tr>`;
   }
 

@@ -4,6 +4,7 @@ a rozeslání e-mailů se schválenými záznamy.
   python -m collector.llm --data data [--history 0] [--model sonnet] [--effort high] [--no-email]
 
 Běžně se kontrolují jen nové záznamy z posledního sběru; --history N navíc zkontroluje
+(volitelně jen zdroje začínající --history-prefix, např. „dotace“)
 N starších dosud nezkontrolovaných záznamů (od nejnovějších) – historii pouštíme ručně.
 
 Autorizace: proměnná CLAUDE_CODE_OAUTH_TOKEN (vznikne příkazem `claude setup-token`).
@@ -46,8 +47,9 @@ SCHEMA = {
             "verdikt": {"type": "string", "enum": ["souvisi", "nesouvisi", "nejiste"]},
             "duvod": {"type": "string"},
             "nazev_anon": {"type": "string"},
+            "uzaverka": {"type": "string"},
         },
-        "required": ["id", "verdikt", "duvod", "nazev_anon"],
+        "required": ["id", "verdikt", "duvod", "nazev_anon", "uzaverka"],
         "additionalProperties": False,
     }}},
     "required": ["verdikty"],
@@ -120,8 +122,15 @@ def classify(batch, model, effort):
         m = re.search(r"\{.*\}", txt, re.S)
         data = json.loads(m.group(0)) if m else {"verdikty": []}
     ids = {r["id"] for r, _ in batch}
-    return {v["id"]: {"v": v["verdikt"], "duvod": v.get("duvod", ""), "anon": v.get("nazev_anon", "")}
+    return {v["id"]: {"v": v["verdikt"], "duvod": v.get("duvod", ""), "anon": v.get("nazev_anon", ""),
+                       "uzaverka": _iso(v.get("uzaverka", ""))}
             for v in data.get("verdikty", []) if v.get("id") in ids}
+
+
+def _iso(s):
+    """Datum uzávěrky jen ve tvaru RRRR-MM-DD, jinak prázdné."""
+    m = re.fullmatch(r"\s*(\d{4})-(\d{2})-(\d{2})\s*", s or "")
+    return "-".join(m.groups()) if m else ""
 
 
 def fetch_text(r):
@@ -143,7 +152,7 @@ def fetch_text(r):
 MAX_NEW = 200          # pojistka: víc nových záznamů za běh se nekontroluje (zbytek příště)
 
 
-def run(data_dir, history=0, model="sonnet", effort="high", send_email=True):
+def run(data_dir, history=0, model="sonnet", effort="high", send_email=True, prefix=""):
     store = Store(data_dir)
     state = store.load_state()
     verdicts = feed.load_verdicts(data_dir)
@@ -159,7 +168,7 @@ def run(data_dir, history=0, model="sonnet", effort="high", send_email=True):
                  and not ((retention.expires(r) or "9999") < today)]   # prošlé se stejně smažou
     unchecked.sort(key=lambda x: (x[0].get("published") or ""), reverse=True)   # nejdřív nové
     new = [x for x in unchecked if x[0]["id"] in new_ids][:MAX_NEW]
-    old = [x for x in unchecked if x[0]["id"] not in new_ids][:history]
+    old = [x for x in unchecked if x[0]["id"] not in new_ids and x[0]["source"].startswith(prefix)][:history]
     todo = new + old
     log.info("Ke kontrole: %d nových + %d z historie (nezkontrolováno celkem %d, zadání %s)",
              len(new), len(old), len(unchecked), PROMPT_VERSION)
@@ -211,12 +220,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default="data")
     ap.add_argument("--history", type=int, default=int(os.environ.get("LLM_HISTORY") or 0))
+    ap.add_argument("--history-prefix", default=os.environ.get("LLM_HISTORY_PREFIX") or "",
+                    help="z historie jen zdroje s tímto začátkem id, např. dotace")
     ap.add_argument("--model", default=os.environ.get("LLM_MODEL") or "sonnet")
     ap.add_argument("--effort", default=os.environ.get("LLM_EFFORT") or "high")
     ap.add_argument("--no-email", action="store_true")
     a = ap.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
-    run(a.data, a.history, a.model, a.effort, not a.no_email)
+    run(a.data, a.history, a.model, a.effort, not a.no_email, a.history_prefix)
 
 
 if __name__ == "__main__":

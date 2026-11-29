@@ -53,8 +53,8 @@ def write(store, data_dir):
             it["url"] = it["docs"][0]["url"]        # odkaz na originál na webu úřadu, ne na agregátor
         v = verdicts.get(r["id"])
         if v:
-            it["verdict"] = {k: v[k] for k in ("v", "duvod", "model", "date") if v.get(k)}
-        exp = retention.expires(r)
+            it["verdict"] = {k: v[k] for k in ("v", "duvod", "model", "date", "uzaverka") if v.get(k)}
+        exp = retention.expires(r, v)
         if exp:
             it["expires"] = exp
         items.append(it)

@@ -19,7 +19,7 @@ from email.utils import parsedate_to_datetime
 from .. import net
 from ..model import Doc, Record
 
-BOT_UA = "ObecniRadar/1.0 (sledovani uredni desky pro obec Drinov; +https://www.jansevic.cz/municipal-info-tracking/)"
+BOT_UA = "ObecniRadar/1.0 (sledovani uredni desky pro obec Drinov; +https://www.jansevic.cz/radar-drinov/)"
 HEADERS = {"User-Agent": BOT_UA}
 MAX_TEXT = 30_000
 _lock = threading.Lock()

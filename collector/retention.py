@@ -6,7 +6,8 @@ Záznam se smaže:
   - po konci vyvěšení / platnosti, pokud ho zdroj uvádí (valid_to: DESÚ, Ústecký
     kraj, MěÚ Kralupy, ÚZSVM …),
   - u desek přes edesky.cz (konec vyvěšení neuvádějí) EDESKY_DAYS dní od vyvěšení,
-  - kde konec neznáme (CENIA, zakázky SŽ, dotační výzvy), záznam zůstává.
+  - dotační výzvy rok po uzávěrce (bez známé uzávěrky rok od zveřejnění),
+  - kde konec neznáme (CENIA, zakázky SŽ), záznam zůstává.
 
 Záznamy, které prošly sítem (byly na webu), se před smazáním zapíšou do
 anonymizovaného logu data/log.json: datum, zdroj, obce, verdikt a název bez
@@ -27,8 +28,19 @@ LOG_DAYS = 365
 EDESKY_PREFIXES = ("kraj_stc", "deska_")
 
 
-def expires(r):
-    """Datum (ISO), od kterého se záznam maže; None = neznámé, záznam zůstává."""
+DOTACE_DAYS = 365
+
+
+def expires(r, verdict=None):
+    """Datum (ISO), od kterého se záznam maže; None = neznámé, záznam zůstává.
+
+    Dotační výzvy zůstávají rok po uzávěrce (zjistí ji Claude při kontrole),
+    a když ji neznáme, rok od zveřejnění."""
+    if r["source"].startswith("dotace"):
+        base = (verdict or {}).get("uzaverka") or (r.get("published") or "")[:10]
+        if not base:
+            return None
+        return (date.fromisoformat(base) + timedelta(days=DOTACE_DAYS)).isoformat()
     if r.get("valid_to"):
         return r["valid_to"][:10]
     if r["source"].startswith(EDESKY_PREFIXES) and r.get("published"):
@@ -58,7 +70,7 @@ def apply(store, verdicts, today=None, data_dir=None):
     have = {e["id"] for e in entries}
     gone = []
     for r in store.all_records():
-        exp = expires(r)
+        exp = expires(r, verdicts.get(r["id"]))
         if exp and exp < today:
             gone.append(r["id"])
             if r.get("sieve") and r["id"] not in have:
