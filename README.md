@@ -61,11 +61,13 @@ Actions běží v USA. Možná řešení:
 ## Předvolba Dřínov
 
 Záznamy, které zmiňují Dřínov nebo obce sousedící katastrem (Hostín u Vojkovic,
-Vojkovice, Zlosyň, Újezdec, Úžice), ze všech zdrojů. K tomu témata jako
-v GovRadaru, ale jen v příslušných zdrojích:
-- ZÚR a přeložka: úřední desky krajů,
+Vojkovice, Zlosyň, Újezdec, Úžice), ze všech zdrojů. K tomu témata jen
+v příslušných zdrojích:
 - D8 a D0: DESÚ a ŘSD,
-- VRT a RS 1–5: Správa železnic a CENIA.
+- ZÚR: úřední desky krajů,
+- RS 4 (VRT Praha – Ústí n. L. – Drážďany): Správa železnic a CENIA,
+- „VRT“ a „přeložka“: jen pokud záznam zmiňuje i obec z okresů Mělník, Kladno,
+  Praha-východ nebo Litoměřice (území KD8).
 
 ## Pravidla vyhledávání (web i e-mail se řídí stejnými)
 
@@ -74,7 +76,11 @@ v GovRadaru, ale jen v příslušných zdrojích:
 - Slovo s velkým písmenem (zkratky VRT, ZÚR, D8) rozlišuje velikost písmen.
   Zkratka do 4 znaků se hledá jen jako celé slovo, takže „VRT“ nenajde „vrtaček“.
 - Obce se rozpoznávají včetně běžného skloňování (Dřínov, Dřínově, Dřínovem).
-  Názvy obcí, které jsou zároveň běžnými slovy nebo jmény, mohou dát falešnou shodu.
+  Jednoslovný název na začátku věty („Čistá dešťová kanalizace…“) nebo před
+  číslem stránky („Stránka 1/5“) se nepočítá. U obcí stejného jména (Úžice,
+  Dřínov, Čistá…) se vybere ta z okresu, kde leží ostatní zmíněné obce nebo kde
+  zdroj působí. Obec uvnitř delšího názvu („Vojkovice“ v „Hostín u Vojkovic“)
+  se nepočítá. Občasná falešná shoda je přesto možná.
 - Skeny bez textové vrstvy se prohledat nedají. Záznam se pak označí štítkem
   „příloha bez textu“.
 

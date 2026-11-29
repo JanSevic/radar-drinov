@@ -12,7 +12,7 @@ from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
 from . import matching, notify, textextract
-from .sources import SOURCES
+from .sources import BY_ID, SOURCES
 from .store import Store
 
 log = logging.getLogger("collector")
@@ -38,12 +38,34 @@ def vocabulary(subs):
     return sorted(w for w in words if w.strip())
 
 
+MATCHING_VERSION = 2   # zvýšit při změně rozpoznávání obcí / klíčových slov -> přeznačí uložená data
+
+
+def tag_obce(source_id, title, category, text, obce_struct=()):
+    hay = f"{title}\n{category}\n{text}"
+    prefer = BY_ID.get(source_id, {}).get("okresy", ())
+    return sorted(set(obce_struct) | set(matching.find_obce(hay, prefer)))
+
+
 def process(rec):
     if rec.docs:
         textextract.fill_text(rec)
-    hay = f"{rec.title}\n{rec.category}\n{rec.text}"
-    obce = sorted(set(rec.obce_struct) | set(matching.find_obce(hay)))
-    return rec, obce
+    return rec, tag_obce(rec.source, rec.title, rec.category, rec.text, rec.obce_struct)
+
+
+def retag(store, vocab):
+    """Přeznačí všechny uložené záznamy podle aktuálních pravidel (obce, klíčová slova)."""
+    n = 0
+    for m in store.months():
+        recs, ft = store._month(m)
+        for r in recs:
+            text = ft.get(r["id"], "") or r.get("snippet", "")
+            # u CENIA je strukturované „Umístění“ součástí uloženého textu, takže stačí text
+            new = tag_obce(r["source"], r["title"], r.get("category", ""), text)
+            r["obce"] = new
+            r["kw"] = matching.find_keywords(f"{r['title']}\n{r.get('category', '')}\n{text}", vocab)
+            n += 1
+    log.info("Přeznačeno %d uložených záznamů (verze pravidel %d)", n, MATCHING_VERSION)
 
 
 def run(data_dir, only=None, send_email=True, backfill=None):
@@ -53,6 +75,9 @@ def run(data_dir, only=None, send_email=True, backfill=None):
     vocab = vocabulary(subs)
     now = datetime.now(TZ)
     new_total = []
+    if state.get("matching_version") != MATCHING_VERSION and not only:
+        retag(store, vocab)
+        state["matching_version"] = MATCHING_VERSION
 
     for src in SOURCES:
         sid = src["id"]

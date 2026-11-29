@@ -17,7 +17,9 @@ from functools import lru_cache
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 VOWELS = "aeiouyáéíóúůýě"
-WORD = re.compile(r"[\w-]+", re.UNICODE)
+WORD = re.compile(r"\w+", re.UNICODE)
+# koncovky pro krátké kmeny: běžné pády, ale ne libovolné dokončení slova (Ostr-ava)
+SHORT_SUFFIX = r"(?:\w{0,2}|ích|ách|ech|ími|ami|ově|ovi|ové)"
 
 
 @lru_cache(maxsize=1)
@@ -46,11 +48,12 @@ def _index():
         first = words[0]
         if "-" in first or len(_stem(first)) < 4:
             pattern = r"(?<!\w)" + re.escape(name) + r"(?!\w)"
-            stems = {first}
+            stems = {first.split("-")[0]}
         else:
             stems = set()
             st = _stem(first)
-            alt = {re.escape(first), re.escape(st) + r"\w{0,3}"}
+            # koncovka: u krátkého kmene max. 2 znaky (Ostrá ≠ Ostrava)
+            alt = {re.escape(first), re.escape(st) + (r"\w{0,3}" if len(st) >= 5 else SHORT_SUFFIX)}
             if first.endswith("ves"):           # Nelahozeves -> Nelahozevsi
                 alt.add(re.escape(first[:-3]) + r"vs\w{0,2}")
                 stems.add(first[:-3] + "vs")
@@ -61,12 +64,13 @@ def _index():
             stems |= {st, first}
         rx = re.compile(pattern)
         for s in stems:
-            idx.setdefault(s, []).append((rx, kody))
+            idx.setdefault(s, []).append((rx, kody, name))
     return idx
 
 
-def find_obce(text: str) -> list[int]:
-    """Kódy obcí zmíněných v textu."""
+def find_obce(text: str, prefer_okresy=()) -> list[int]:
+    """Kódy obcí zmíněných v textu. prefer_okresy: okresy, kde zdroj působí
+    (pomáhá rozlišit obce stejného jména)."""
     if not text:
         return []
     idx = _index()
@@ -83,15 +87,79 @@ def find_obce(text: str) -> list[int]:
             key = tok[:len(tok) - cut] if cut else tok
             if key in idx:
                 candidates.extend(idx[key])
-    found = set()
+    # 1) všechny výskyty kandidátů i s pozicí
+    hits = []   # (start, end, kódy, název)
     checked = set()
-    for rx, kody in candidates:
+    for rx, kody, name in candidates:
         if rx.pattern in checked:
             continue
         checked.add(rx.pattern)
-        if rx.search(text):
-            found.update(kody)
-    return sorted(found)
+        multi = " " in name
+        for m in rx.finditer(text):
+            if not multi and (_common_word_use(text, m.start(), m.end()) or _adjective(m.group(0), name)):
+                continue
+            hits.append((m.start(), m.end(), kody, name))
+    # 2) při překryvu vyhrává delší název obce („Hostín u Vojkovic“ > „Vojkovice“,
+    #    „Vojkovice“ > „Vojkov“, „Újezdec“ > „Újezd“)
+    hits = [h for h in hits if not any(g is not h and g[0] <= h[0] and h[1] <= g[1] and len(g[3]) > len(h[3])
+                                       for g in hits)]
+    groups = [kody for _, _, kody, _ in hits]
+    # 3) obce stejného jména: vybrat podle okresu
+    return sorted(_disambiguate(groups, text, set(prefer_okresy)))
+
+
+ADJ_END = re.compile(r"(sk|ck|k|n|ov)[áéýíéhm]\w*$")
+
+
+def _adjective(word, name):
+    """Přídavné jméno odvozené od názvu („Lidická ulice“, „kralupská“) není obec."""
+    return len(word) > len(name) and ADJ_END.search(word[len(_stem(name.split(" ")[0])):]) is not None
+
+
+SENTENCE_END = re.compile(r"[.!?:;•\n\r]\s*$")
+ABBREV_BEFORE = re.compile(r"(?<!\w)\w{1,3}\.\s*$")   # „k. ú.“, „č.“, „ul.“, „kat.“ – zkratka, ne konec věty
+PAGE_NO = re.compile(r"\s*\d+\s*(/|z|ze)\s*\d+")
+
+
+def _common_word_use(text, start, end):
+    """Jednoslovný název obce použitý jako běžné slovo: na začátku věty
+    („Čistá dešťová kanalizace…“) nebo jako zápatí („Stránka 1/5“)."""
+    if PAGE_NO.match(text, end):
+        return True
+    if start == 0:
+        return False                 # začátek názvu záznamu („Úžice – …“)
+    before = text[max(0, start - 3):start]
+    if not SENTENCE_END.search(before):
+        return False
+    return not ABBREV_BEFORE.search(text[max(0, start - 12):start])
+
+
+@lru_cache(maxsize=1)
+def _okres_of():
+    return {o["kod"]: o["okres"] for o in obce()}
+
+
+def _okres_mentioned(okres, text):
+    stem = okres.split("-")[0].split(" ")[0]
+    stem = stem[:-1] if len(stem) > 5 and stem[-1] in VOWELS else stem
+    return re.search(r"(?<!\w)" + re.escape(stem), text) is not None
+
+
+def _disambiguate(groups, text, prefer_okresy):
+    okres = _okres_of()
+    found = set()
+    uniq = {tuple(g) for g in groups}
+    sure_okresy = {okres[g[0]] for g in uniq if len(g) == 1}   # okresy jednoznačných obcí
+    ambiguous = [g for g in uniq if len(g) > 1]
+    for g in ambiguous:
+        others = {okres[k] for h in ambiguous if h != g for k in h}   # okres společný s jinou nejednoznačnou obcí
+        pick = ([k for k in g if okres[k] in sure_okresy]
+                or [k for k in g if okres[k] in prefer_okresy]
+                or [k for k in g if okres[k] in others]
+                or [k for k in g if _okres_mentioned(okres[k], text)])
+        found.update(pick or g)   # nelze rozhodnout -> ponechat všechny (raději víc než nic)
+    found.update(g[0] for g in uniq if len(g) == 1)
+    return found
 
 
 @lru_cache(maxsize=4096)
@@ -111,7 +179,7 @@ def matches(filter_: dict, rec_index: dict, text: str) -> bool:
     """Vyhodnotí filtr nad záznamem.
 
     filter_ = {"sources": [..] | None, "obce": [kód..], "keywords": [..],
-               "topics": [{"keywords": [..], "sources": [..]}],
+               "topics": [{"keywords": [..], "sources": [..], "okresy": [..] (volitelné)}],
                "mode": "or" | "and"}
 
     keywords platí ve všech zdrojích, topics jen ve svých zdrojích
@@ -125,9 +193,13 @@ def matches(filter_: dict, rec_index: dict, text: str) -> bool:
     topics = filter_.get("topics") or []
     if not obce_f and not kws and not topics:
         return True
+    rec_okresy = {_okres_of().get(k) for k in rec_index.get("obce") or []}
     for t in topics:
-        if rec_index["source"] in (t.get("sources") or []):
-            kws += t.get("keywords") or []
+        if rec_index["source"] not in (t.get("sources") or []):
+            continue
+        if t.get("okresy") and not rec_okresy & set(t["okresy"]):
+            continue          # téma vázané na území: záznam musí zmiňovat obec z těchto okresů
+        kws += t.get("keywords") or []
     hit_obec = bool(obce_f & set(rec_index.get("obce") or []))
     hay = rec_index["title"] + "\n" + rec_index.get("category", "") + "\n" + (text or "")
     hit_kw = bool(find_keywords(hay, kws)) if kws else False

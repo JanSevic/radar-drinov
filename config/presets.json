@@ -2,7 +2,7 @@
  {
   "id": "drinov",
   "name": "Dřínov",
-  "popis": "Dřínov a obce, se kterými sousedí katastrem (Hostín u Vojkovic, Vojkovice, Zlosyň, Újezdec, Úžice), ze všech zdrojů. Navíc témata jako v GovRadaru jen v příslušných zdrojích: ZÚR a přeložka na deskách krajů, D8 a D0 na DESÚ a ŘSD, VRT a RS 1–5 u Správy železnic a CENIA.",
+  "popis": "Dřínov a obce, se kterými sousedí katastrem (Hostín u Vojkovic, Vojkovice, Zlosyň, Újezdec, Úžice), ze všech zdrojů. Navíc témata v příslušných zdrojích: D8 a D0 na DESÚ a ŘSD, ZÚR na deskách krajů, RS 4 (VRT Praha – Drážďany) u Správy železnic a CENIA; „VRT“ a „přeložka“ jen pokud záznam zmiňuje i obec z okresů Mělník, Kladno, Praha-východ nebo Litoměřice.",
   "filter": {
    "sources": null,
    "obce": [
@@ -17,14 +17,29 @@
    "mode": "or",
    "topics": [
     {
-     "name": "Kraje: ZÚR, přeložka",
+     "name": "Kraje: ZÚR",
      "keywords": [
-      "ZÚR",
+      "ZÚR"
+     ],
+     "sources": [
+      "kraj_stc",
+      "kraj_ust"
+     ]
+    },
+    {
+     "name": "Kraje: přeložka (okolí)",
+     "keywords": [
       "přeložka"
      ],
      "sources": [
       "kraj_stc",
       "kraj_ust"
+     ],
+     "okresy": [
+      "Mělník",
+      "Kladno",
+      "Praha-východ",
+      "Litoměřice"
      ]
     },
     {
@@ -39,20 +54,34 @@
      ]
     },
     {
-     "name": "Železnice a EIA: VRT, RS 1–5",
+     "name": "Železnice: RS 4",
      "keywords": [
-      "VRT",
-      "RS 1",
-      "RS 2",
-      "RS 3",
-      "RS 4",
-      "RS 5"
+      "RS 4"
      ],
      "sources": [
       "sz_zakazky",
       "sz_deska",
       "cenia_eia",
       "cenia_sea"
+     ]
+    },
+    {
+     "name": "Železnice: VRT (okolí)",
+     "keywords": [
+      "VRT"
+     ],
+     "sources": [
+      "sz_zakazky",
+      "sz_deska",
+      "cenia_eia",
+      "cenia_sea",
+      "desu"
+     ],
+     "okresy": [
+      "Mělník",
+      "Kladno",
+      "Praha-východ",
+      "Litoměřice"
      ]
     }
    ]

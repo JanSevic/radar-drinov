@@ -91,7 +91,12 @@
   // klíčová slova platná pro daný záznam: obecná + témata vázaná na jeho zdroj
   function activeKeywords(rec) {
     const kws = [...S.f.keywords];
-    for (const t of S.f.topics) if ((t.sources || []).includes(rec.source)) kws.push(...t.keywords);
+    const recOkresy = new Set((rec.obce || []).map((k) => (S.obceByKod.get(k) || {}).okres));
+    for (const t of S.f.topics) {
+      if (!(t.sources || []).includes(rec.source)) continue;
+      if (t.okresy && t.okresy.length && !t.okresy.some((o) => recOkresy.has(o))) continue; // téma vázané na území
+      kws.push(...t.keywords);
+    }
     return kws;
   }
   function kwHits(rec) {
@@ -229,8 +234,8 @@
     const tc = $("#topic-chips"); tc.replaceChildren();
     const names = Object.fromEntries(S.meta.sources.map((s) => [s.id, s.name]));
     S.f.topics.forEach((t, i) => {
-      tc.append(el("span", { class: "chip topic", title: "Hledá se jen ve zdrojích: " + t.sources.map((x) => names[x] || x).join(", ") },
-        t.keywords.join(", "), el("small", {}, ` – jen ${t.name ? t.name.split(":")[0] : "vybrané zdroje"}`),
+      tc.append(el("span", { class: "chip topic", title: "Hledá se jen ve zdrojích: " + t.sources.map((x) => names[x] || x).join(", ") + (t.okresy && t.okresy.length ? ". Jen pokud záznam zmiňuje obec z okresů: " + t.okresy.join(", ") : "") },
+        t.keywords.join(", "), el("small", {}, ` – jen ${t.name ? t.name.split(":")[0] : "vybrané zdroje"}${t.okresy && t.okresy.length ? ", s obcí z okolí" : ""}`),
         el("button", { type: "button", "aria-label": "Odebrat", onclick: () => { S.f.topics = S.f.topics.filter((_, j) => j !== i); markCustom(); update(); } }, "×")));
     });
     $("#mode-sec").hidden = !(S.f.obce.length && (S.f.keywords.length || S.f.topics.length));

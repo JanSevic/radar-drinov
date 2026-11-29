@@ -54,7 +54,7 @@ SOURCES = [
                                               "https://hzscr.gov.cz/neinvesticni-dotace-2"],
                                r"hzscr\.gov\.cz/", "HZS ČR", title_pattern=r"^Výzv")},
     {"id": "dotace_mas", "name": "MAS Kralupsko – výzvy (IROP, OP TAK, SZP)", "group": "Dotace",
-     "url": "https://www.maskralupsko.cz/vyzvy/", "govradar": False, "status": "ok",
+     "url": "https://www.maskralupsko.cz/vyzvy/", "govradar": False, "status": "ok", "okresy": ["Mělník"],
      "fetch": watch.make_links("dotace_mas", [f"https://www.maskralupsko.cz/vyzvy/{p}/" for p in ("irop", "op-tak", "szp")],
                                r"maskralupsko\.cz/vyzvy/\d+\.-vyzva", "MAS Kralupsko")},
     {"id": "dotace_szif", "name": "SZIF – zemědělské a venkovské dotace", "group": "Dotace",
