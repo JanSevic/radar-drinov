@@ -2,7 +2,7 @@
  {
   "id": "drinov",
   "name": "Dřínov",
-  "popis": "Dřínov a obce, se kterými sousedí katastrem (Hostín u Vojkovic, Vojkovice, Zlosyň, Újezdec, Úžice), ze všech zdrojů. Navíc témata v příslušných zdrojích, pokud záznam zmiňuje obec do 25 km od Dřínova: D8 a D0 (DESÚ, ŘSD), ZÚR a přeložka v názvu dokumentu (desky krajů), VRT (Správa železnic, CENIA, DESÚ). RS 4 (VRT Praha – Drážďany) bez omezení.",
+  "popis": "Dřínov, obce, se kterými sousedí katastrem (Hostín u Vojkovic, Vojkovice, Zlosyň, Újezdec, Úžice), a Kralupy nad Vltavou, Kozomín a Odolena Voda, ze všech zdrojů. Navíc témata v příslušných zdrojích, pokud záznam zmiňuje obec do 25 km od Dřínova: D8 a D0 (DESÚ, ŘSD), ZÚR a přeložka v názvu dokumentu (desky krajů), VRT (Správa železnic, CENIA, DESÚ). RS 4 (VRT Praha – Drážďany) bez omezení.",
   "filter": {
    "sources": null,
    "obce": [
@@ -11,7 +11,10 @@
     535290,
     535389,
     599492,
-    535257
+    535257,
+    534951,
+    571792,
+    538574
    ],
    "keywords": [],
    "mode": "or",
