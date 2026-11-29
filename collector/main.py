@@ -13,7 +13,7 @@ from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
 from . import feed, matching, notify, sieve, textextract
-from .sources import BY_ID, SOURCES
+from .sources import BY_ID, SOURCES, edesky
 from .store import Store
 
 log = logging.getLogger("collector")
@@ -68,7 +68,9 @@ def tag_obce(source_id, title, category, text, obce_struct=()):
 
 
 def process(rec):
-    if rec.docs:
+    if rec.source in edesky.IDS:
+        edesky.fill(rec)
+    elif rec.docs:
         textextract.fill_text(rec)
     return rec, tag_obce(rec.source, rec.title, rec.category, rec.text, rec.obce_struct)
 
@@ -109,6 +111,7 @@ def run(data_dir, only=None, send_email=True, backfill=None):
             continue
         # první běh zdroje nebo doplnění historie: uložit, ale neposílat e-mailem
         baseline = not sst["known"] or bool(backfill)
+        refetch = src.get("refetch") and sst.get("refetch") != src["refetch"]   # jednorázově znovu načíst vše
         fetch_state = {**sst, "since": backfill, "backfill": True} if backfill else sst
         try:
             fetched = src["fetch"](fetch_state)
@@ -116,7 +119,10 @@ def run(data_dir, only=None, send_email=True, backfill=None):
             log.exception("Zdroj %s selhal", sid)
             sst["last_error"] = f"{now.isoformat(timespec='minutes')}: {type(e).__name__}: {e}"[:400]
             continue
-        fresh = [r for r in fetched if r.id not in sst["known"]]
+        fresh = [r for r in fetched if r.id not in sst["known"] or refetch]
+        if refetch:
+            baseline = True
+            sst["refetch"] = src["refetch"]
         log.info("%s: staženo %d, nových %d", sid, len(fetched), len(fresh))
         with ThreadPoolExecutor(max_workers=4) as ex:
             results = list(ex.map(process, fresh))

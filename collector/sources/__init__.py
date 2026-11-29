@@ -60,6 +60,8 @@ SOURCES = [
      "url": "https://szif.gov.cz/cs", "govradar": False, "fetch": None, "status": "pripravuje"},
     {"id": "dotace_sfdi", "name": "SFDI – chodníky, cyklostezky, bezpečnost", "group": "Dotace",
      "url": "https://sfdi.gov.cz/", "govradar": False, "fetch": None, "status": "pripravuje"},
+    # --- úřední desky obcí v okolí Dřínova (přes edesky.cz) ---
+    *edesky.OBEC_SOURCES,
 ]
 
 BY_ID = {s["id"]: s for s in SOURCES}

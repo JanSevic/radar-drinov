@@ -36,7 +36,8 @@ V tomto pořadí; první pravidlo, které platí, se uvede u záznamu na webu:
 - rozpoznaná obec předvolby Dřínov. To je Dřínov, sousedé katastrem (Hostín u Vojkovic,
   Vojkovice, Zlosyň, Újezdec, Úžice), Kralupy nad Vltavou, Kozomín a Odolena Voda
   (seznam je v `config/presets.json`);
-- jakýkoli záznam z úřední desky MěÚ Kralupy (ORP), každá dotační výzva a každá koncepce SEA;
+- jakýkoli záznam z úřední desky MěÚ Kralupy (ORP) a z desek obcí v okolí, každá dotační
+  výzva a každá koncepce SEA;
 - volná zmínka těchto 9 obcí v textu v jakémkoli tvaru, včetně přídavných jmen
   (kralupský, odolenovodský) a zkratek (Kralupy n. Vlt.);
 - obec do 15 km od Dřínova, rozpoznaná nebo jako volná zmínka jednoznačného
@@ -54,12 +55,18 @@ Praha se do vzdáleností nepočítá, protože se objevuje skoro v každé adre
 
 Podrobně to popisuje `config/llm_prompt.md`, ve zkratce:
 
-1. území Dřínova a 8 okolních obcí;
-2. velké stavby a záměry s dopadem na okolí (D8, D0, VRT RS 4, tratě, vedení, těžba…);
-3. obec Dřínov je účastníkem řízení;
-4. dotace, o kterou může malá obec žádat.
+1. území Dřínova a bezprostředních sousedů;
+2. větší záměry v Kralupech, Odoleně Vodě a nejbližším okolí s dopadem za hranice obce;
+3. velké dopravní a liniové stavby přímo u Dřínova (D8 Zdiby – Úžice, D0, nová vedení);
+4. obec Dřínov je účastníkem řízení;
+5. dotace, o kterou může malá obec reálně žádat;
+6. nabídka státního majetku (ÚZSVM) v Dřínově a u bezprostředních sousedů.
 
-Zmínka jen v adrese, obec stejného jména jinde v ČR a vzdálené stavby se zamítnou.
+Zmínka jen v adrese, obec stejného jména jinde v ČR, záměry v jiných obcích, opravy
+stávajících tratí, koncepce bez konkrétního opatření a vnitřní agenda obcí se zamítnou.
+
+Zadání se ladí na testovací sadě `tools/eval/testset.json` (záznamy ručně označené
+A/N/?). Srovnání modelů: `LLM_LOCAL=1 python tools/eval/compare.py --data data sonnet:high opus:medium`.
 
 ## Sledované zdroje
 
@@ -67,7 +74,7 @@ Zmínka jen v adrese, obec stejného jména jinde v ČR a vzdálené stavby se z
 |---|---|---|
 | DESÚ – úřední deska | ✅ | v GovRadaru |
 | CENIA – EIA záměry | ✅ | v GovRadaru; obce z údaje „Umístění“ záměru |
-| Středočeský kraj – úřední deska | ✅ | v GovRadaru; přes RSS agregátoru **edesky.cz** (jen názvy, posledních 100 dokumentů). Web kraje blokuje servery mimo ČR |
+| Středočeský kraj – úřední deska | ✅ | v GovRadaru; přes agregátor **edesky.cz** (web kraje blokuje servery mimo ČR) |
 | Ústecký kraj – úřední deska | ✅ | v GovRadaru; otevřená data (OFN) |
 | Správa železnic – veřejné zakázky | ✅ | v GovRadaru; XML export profilu zadavatele |
 | ŘSD – úřední deska | ⛔ | **web blokuje servery mimo ČR** |
@@ -87,6 +94,13 @@ Zmínka jen v adrese, obec stejného jména jinde v ČR a vzdálené stavby se z
 | SZIF (zemědělství, venkov) | 🔧 | web blokuje automatický přístup (ochrana F5); výzvy SZP pro Dřínov pokrývá MAS Kralupsko |
 | SFDI (chodníky, cyklostezky) | 🔧 | server odmítá automatický přístup (403) |
 | ÚZSVM – nabídka majetku pro obce | ✅ | |
+| Úřední desky obcí v okolí | ✅ | přes **edesky.cz**: Dřínov, Úžice, Vojkovice, Zlosyň, Kozomín, Hostín u Vojkovic, Újezdec, Odolena Voda, Nelahozeves, Veltrusy |
+
+Desky přes edesky.cz: seznam dokumentů z RSS desky (posledních 100), text dokumentu
+z veřejného `edesky.cz/dokument/<id>.txt` (nejvýš 1 požadavek za sekundu; přílohy
+z `/attachments/`, které robots.txt zakazuje, nestahujeme). Odkazy na přílohy vedou na
+web úřadu. Desku další obce přidáte řádkem v `OBCE` v `collector/sources/edesky.py`
+(id desky je v adrese `edesky.cz/desky/<id>`).
 
 ## Nastavení (jednorázově)
 

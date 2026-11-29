@@ -78,6 +78,8 @@ def sieve(r, text):
         return "obce_drinova"
     if src == "kralupy":
         return "orp_kralupy"
+    if src.startswith("deska_"):
+        return "deska_okolni_obce"
     if src.startswith("dotace"):
         return "dotace"
     if src == "cenia_sea":

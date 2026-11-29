@@ -6,6 +6,7 @@
     obce_drinova: "zmínka Dřínova nebo sousední obce",
     text_obce_drinova: "zmínka Dřínova nebo sousední obce v textu",
     orp_kralupy: "úřední deska ORP Kralupy",
+    deska_okolni_obce: "úřední deska obce v okolí",
     dotace: "dotační výzva",
     koncepce_sea: "koncepce (SEA)",
     obec_do_15km: "obec do 15 km",

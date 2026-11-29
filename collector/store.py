@@ -55,6 +55,7 @@ class Store:
 
     def add(self, month, index_rec, text):
         recs, ft = self._month(month)
+        recs[:] = [r for r in recs if r["id"] != index_rec["id"]]   # znovu načtený záznam nahradí starý
         recs.append(index_rec)
         if text:
             ft[index_rec["id"]] = text
