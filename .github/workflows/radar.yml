@@ -126,16 +126,21 @@ jobs:
             python -m collector.llm --data data
           fi
 
+      - name: Mazání po lhůtě a anonymizovaný log
+        if: github.event_name != 'push'
+        run: python -m collector.retention --data data
+
       - name: Uložit data
         if: steps.flags.outputs.deploy == 'true' && github.event_name != 'push'
+        # větev data drží jen poslední stav (jeden commit): smazané záznamy nezůstávají v historii
         run: |
           cd data
           git config user.name "obecni-radar[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan stav
           git add -A
-          if git diff --cached --quiet; then echo "Beze změn"; exit 0; fi
           git commit -q -m "Data $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push -q origin HEAD:data
+          git push -q -f origin HEAD:data
 
       - name: Sestavit web
         env:

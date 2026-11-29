@@ -6,3 +6,4 @@ __pycache__/
 !config/public_key.pem
 !config/*_ca_*.pem
 /tools/eval/results.json
+*.texty.json

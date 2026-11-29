@@ -24,9 +24,10 @@ import subprocess
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-from . import feed, notify, sieve
+from . import feed, notify, retention, sieve, textextract
 from .matching import obce
-from .sources import SOURCES
+from .model import Record
+from .sources import SOURCES, edesky
 from .store import Store
 
 log = logging.getLogger("collector.llm")
@@ -44,8 +45,9 @@ SCHEMA = {
             "id": {"type": "string"},
             "verdikt": {"type": "string", "enum": ["souvisi", "nesouvisi", "nejiste"]},
             "duvod": {"type": "string"},
+            "nazev_anon": {"type": "string"},
         },
-        "required": ["id", "verdikt", "duvod"],
+        "required": ["id", "verdikt", "duvod", "nazev_anon"],
         "additionalProperties": False,
     }}},
     "required": ["verdikty"],
@@ -118,8 +120,24 @@ def classify(batch, model, effort):
         m = re.search(r"\{.*\}", txt, re.S)
         data = json.loads(m.group(0)) if m else {"verdikty": []}
     ids = {r["id"] for r, _ in batch}
-    return {v["id"]: {"v": v["verdikt"], "duvod": v.get("duvod", "")}
+    return {v["id"]: {"v": v["verdikt"], "duvod": v.get("duvod", ""), "anon": v.get("nazev_anon", "")}
             for v in data.get("verdikty", []) if v.get("id") in ids}
+
+
+def fetch_text(r):
+    """Text se neukládá; když chybí (starší záznam), zkusí se stáhnout znovu z originálu."""
+    try:
+        if r["source"].startswith(retention.EDESKY_PREFIXES):
+            rec = Record(id=r["id"], source=r["source"], title=r["title"], url=r["url"], published=r.get("published", ""))
+            return edesky.fill(rec).text
+        texts = []
+        for d in (r.get("docs") or [])[:2]:
+            t, _ = textextract.fetch_text(d["url"], d.get("name", ""))
+            texts.append(t)
+        return "\n\n".join(t for t in texts if t)
+    except Exception as e:  # noqa: BLE001
+        log.warning("Text pro %s se nepodařilo stáhnout: %s", r["id"], e)
+        return ""
 
 
 MAX_NEW = 200          # pojistka: víc nových záznamů za běh se nekontroluje (zbytek příště)
@@ -137,7 +155,8 @@ def run(data_dir, history=0, model="sonnet", effort="high", send_email=True):
     all_sieved = feed.sieved(store)
     sieved_ids = {r["id"] for r, _ in all_sieved}
     unchecked = [(r, t) for r, t in all_sieved
-                 if verdicts.get(r["id"], {}).get("prompt") != PROMPT_VERSION]
+                 if verdicts.get(r["id"], {}).get("prompt") != PROMPT_VERSION
+                 and not ((retention.expires(r) or "9999") < today)]   # prošlé se stejně smažou
     unchecked.sort(key=lambda x: (x[0].get("published") or ""), reverse=True)   # nejdřív nové
     new = [x for x in unchecked if x[0]["id"] in new_ids][:MAX_NEW]
     old = [x for x in unchecked if x[0]["id"] not in new_ids][:history]
@@ -145,6 +164,7 @@ def run(data_dir, history=0, model="sonnet", effort="high", send_email=True):
     log.info("Ke kontrole: %d nových + %d z historie (nezkontrolováno celkem %d, zadání %s)",
              len(new), len(old), len(unchecked), PROMPT_VERSION)
     if enabled:
+        todo = [(r, t or fetch_text(r)) for r, t in todo]
         for i in range(0, len(todo), BATCH):
             batch = todo[i:i + BATCH]
             try:

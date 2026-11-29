@@ -72,6 +72,7 @@ def fill(rec):
     rec.docs = docs[:4]
     if docs:
         rec.title = _readable(rec.title, docs[0].url)
+        rec.url = docs[0].url          # odkaz na originál na webu úřadu
     if len(text) >= 20:
         rec.text, rec.text_status = text[:MAX_TEXT], ""
     else:

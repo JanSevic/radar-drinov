@@ -78,17 +78,18 @@ def process(rec):
 def retag(store, vocab):
     """Přeznačí všechny uložené záznamy podle aktuálních pravidel (obce, klíčová slova)."""
     n = 0
-    for m in store.months():
-        recs, ft = store._month(m)
-        for r in recs:
-            text = ft.get(r["id"], "") or r.get("snippet", "")
-            # u CENIA je strukturované „Umístění“ součástí uloženého textu, takže stačí text
-            new = tag_obce(r["source"], r["title"], r.get("category", ""), text)
-            r["obce"] = new
-            r["kw"] = matching.find_keywords(f"{r['title']}\n{r.get('category', '')}\n{text}", vocab)
-            r["sieve"] = sieve.sieve(r, text)
-            n += 1
-    log.info("Přeznačeno %d uložených záznamů (verze pravidel %d)", n, MATCHING_VERSION)
+    for r in store.all_records():
+        text = store.text_of(r["id"])
+        if not text:
+            # texty se neukládají: bez textu zůstanou obce i síto z doby sběru (síto jen rozšířit podle názvu)
+            r["sieve"] = sieve.sieve(r, "") or r.get("sieve")
+            continue
+        # u CENIA je strukturované „Umístění“ součástí textu, takže stačí text
+        r["obce"] = tag_obce(r["source"], r["title"], r.get("category", ""), text)
+        r["kw"] = matching.find_keywords(f"{r['title']}\n{r.get('category', '')}\n{text}", vocab)
+        r["sieve"] = sieve.sieve(r, text)
+        n += 1
+    log.info("Přeznačeno %d uložených záznamů s textem (verze pravidel %d)", n, MATCHING_VERSION)
 
 
 def run(data_dir, only=None, send_email=True, backfill=None):
@@ -134,7 +135,6 @@ def run(data_dir, only=None, send_email=True, backfill=None):
             idx["obce"] = obce
             idx["kw"] = matching.find_keywords(f"{rec.title}\n{rec.category}\n{rec.text}", vocab)
             idx["fetched"] = now.isoformat(timespec="minutes")
-            idx["snippet"] = (rec.text or "")[:300]
             idx["sieve"] = sieve.sieve(idx, rec.text)
             store.add(rec.published[:7], idx, rec.text)
             if not baseline and idx["sieve"]:

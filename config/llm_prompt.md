@@ -27,4 +27,9 @@ Použij „nejiste“, když z dostupného textu nejde rozhodnout, ale záznam b
 
 ## Výstup
 
-Pro každý záznam vrať `id`, `verdikt` (`souvisi` / `nesouvisi` / `nejiste`) a `duvod` – jednu krátkou českou větu.
+Pro každý záznam vrať:
+
+- `id`,
+- `verdikt` (`souvisi` / `nesouvisi` / `nejiste`),
+- `duvod` – jednu krátkou českou větu, **bez jmen fyzických osob a jejich adres** (piš např. „smlouva o dotaci jednotlivci“, „dražba podílu fyzické osoby“),
+- `nazev_anon` – název záznamu beze změny, jen s vynechanými osobními údaji fyzických osob: jména a příjmení, adresy bydliště, data narození, rodná čísla a čísla popisná rodinných domů nahraď „[osoba]“, „[adresa]“ apod. Názvy firem, úřadů, obcí, katastrů, staveb a parcelní čísla ponech. Bez osobních údajů vrať název přesně tak, jak je.

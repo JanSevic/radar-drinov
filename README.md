@@ -68,6 +68,29 @@ stávajících tratí, koncepce bez konkrétního opatření a vnitřní agenda 
 Zadání se ladí na testovací sadě `tools/eval/testset.json` (záznamy ručně označené
 A/N/?). Srovnání modelů: `LLM_LOCAL=1 python tools/eval/compare.py --data data sonnet:high opus:medium`.
 
+## Osobní údaje a mazání
+
+Dokumenty z úředních desek obsahují jména a adresy. Obec je smí zveřejnit jen na dobu
+vyvěšení, proto:
+
+- **Texty dokumentů se neukládají.** Existují jen během nočního běhu v dočasném souboru
+  `data.texty.json` mimo repozitář. Když je text později potřeba (třeba po změně zadání),
+  stáhne se znovu z originálu, pokud ještě visí.
+- **Web ukazuje jen název, důvod a odkaz na originál** na webu úřadu.
+- **Záznamy se mažou po skončení lhůty** (`collector/retention.py`):
+  - po konci vyvěšení nebo platnosti, pokud ho zdroj uvádí (DESÚ, Ústecký kraj, MěÚ Kralupy, ÚZSVM);
+  - u desek přes edesky.cz 30 dní od vyvěšení;
+  - kde konec neznáme (CENIA, zakázky SŽ, dotace), záznam zůstává.
+- **Anonymizovaný log za rok** (`log.json`): datum, zdroj, obce, verdikt a název bez
+  osobních údajů. Anonymizovaný název vytvoří Claude při kontrole, bez kontroly se název
+  neuvádí. Položky starší než rok se mažou.
+- **Větev `data` drží jen poslední stav** (jeden commit, přepisuje se), takže smazané
+  záznamy nezůstávají v historii gitu.
+- Důvody zamítnutí neobsahují jména fyzických osob (pokyn v zadání pro Claude).
+
+Přehled je **neoficiální**. Připravil ho zastupitel obce a nejde o stránky obce, což web
+uvádí v patičce.
+
 ## Sledované zdroje
 
 | Zdroj | Stav | Poznámka |

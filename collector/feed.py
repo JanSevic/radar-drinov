@@ -7,6 +7,7 @@ a Zamítnuté (nesouvisí, s důvodem).
 import json
 import pathlib
 
+from . import retention
 from .matching import _km, _pos_of, obce
 
 FIELDS = ("id", "source", "title", "url", "published", "valid_to", "category", "ref", "sieve", "text_status")
@@ -34,11 +35,7 @@ def save_verdicts(data_dir, verdicts):
 
 def sieved(store):
     """Všechny záznamy, které prošly sítem: [(index, text)]."""
-    out = []
-    for m in store.months():
-        recs, ft = store._month(m)
-        out += [(r, ft.get(r["id"], "") or r.get("snippet", "")) for r in recs if r.get("sieve")]
-    return out
+    return [(r, store.text_of(r["id"])) for r in store.all_records() if r.get("sieve")]
 
 
 def write(store, data_dir):
@@ -49,9 +46,14 @@ def write(store, data_dir):
         if r.get("obce"):
             it["obce"] = _obce_names(r["obce"])
         it["docs"] = [d for d in (r.get("docs") or [])[:4] if d.get("url")]
+        if r["source"].startswith(retention.EDESKY_PREFIXES) and it["docs"]:
+            it["url"] = it["docs"][0]["url"]        # odkaz na originál na webu úřadu, ne na agregátor
         v = verdicts.get(r["id"])
         if v:
             it["verdict"] = {k: v[k] for k in ("v", "duvod", "model", "date") if v.get(k)}
+        exp = retention.expires(r)
+        if exp:
+            it["expires"] = exp
         items.append(it)
     items.sort(key=lambda x: (x.get("published") or "", x["id"]), reverse=True)
     (pathlib.Path(data_dir) / "drinov.json").write_text(
