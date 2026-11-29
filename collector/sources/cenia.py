@@ -71,7 +71,7 @@ def make_fetch(view, src_id, kind):
     def fetch(state):
         since = state.get("since") or (date.today() - timedelta(days=30)).isoformat()
         out = []
-        for page in range(1, 40):
+        for page in range(1, 2000 if state.get("backfill") else 40):
             items = _list_page(view, page)
             if not items:
                 break

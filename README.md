@@ -106,6 +106,15 @@ denně ve 3:07, takže „ihned“ i „denně“ chodí hned po něm a týdenn�
 v pondělí ráno. GitHub plánované běhy při vytížení odkládá, takže běh může
 proběhnout i o několik hodin později. Když nic nového není, e-mail se nepošle.
 
+## Doplnění historie
+
+Běžný sběr bere jen novinky. Historii lze jednorázově doplnit:
+Actions → *Obecní radar – sběr a web* → *Run workflow* → do pole
+„Jednorázově doplnit historii od data“ zadejte např. `2025-11-29`.
+DESÚ se doplní z archivu, CENIA, Ústecký kraj a zakázky SŽ za zadané období,
+ÚZSVM všechny aktuální nabídky. Doplněné záznamy se e-mailem neposílají.
+Běh může trvat několik hodin.
+
 ## Lokální spuštění
 
 ```bash

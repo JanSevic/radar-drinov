@@ -74,7 +74,10 @@
       const res = await Promise.all(missing.map((m) => getJSON(`data/records/${m}.json`).catch(() => [])));
       missing.forEach((m, i) => (S.months[m] = res[i]));
     }
-    if (S.f.keywords.length || S.f.topics.length) {
+    // plné texty jen pro klíčová slova, která sběrač nepředpočítal (pole kw)
+    const vocab = new Set(S.meta.vocabulary || []);
+    const allKw = [...S.f.keywords, ...S.f.topics.flatMap((t) => t.keywords)];
+    if (allKw.some((k) => !vocab.has(k))) {
       const ftMissing = months.filter((m) => !S.fulltext[m]);
       if (ftMissing.length) {
         const res = await Promise.all(ftMissing.map((m) => getJSON(`data/fulltext/${m}.json`).catch(() => ({}))));
@@ -95,8 +98,9 @@
     const kws = activeKeywords(rec);
     if (!kws.length) return [];
     const month = (rec.published || "").slice(0, 7);
+    const vocab = S.meta.vocabulary || [];
     const hay = `${rec.title}\n${rec.category || ""}\n${(S.fulltext[month] || {})[rec.id] || rec.snippet || ""}`;
-    return [...new Set(kws)].filter((k) => kwRx(k).test(hay));
+    return [...new Set(kws)].filter((k) => (vocab.includes(k) && (rec.kw || []).includes(k)) || kwRx(k).test(hay));
   }
 
   function fullText(rec) {

@@ -46,7 +46,7 @@ def process(rec):
     return rec, obce
 
 
-def run(data_dir, only=None, send_email=True):
+def run(data_dir, only=None, send_email=True, backfill=None):
     store = Store(data_dir)
     state = store.load_state()
     subs = notify.load_subscriptions()
@@ -61,9 +61,11 @@ def run(data_dir, only=None, send_email=True):
             continue
         if not src.get("fetch") or src.get("status") != "ok":
             continue
-        baseline = not sst["known"]   # první běh zdroje: zpětně doplníme, ale neposíláme e-mailem
+        # první běh zdroje nebo doplnění historie: uložit, ale neposílat e-mailem
+        baseline = not sst["known"] or bool(backfill)
+        fetch_state = {**sst, "since": backfill, "backfill": True} if backfill else sst
         try:
-            fetched = src["fetch"](sst)
+            fetched = src["fetch"](fetch_state)
         except Exception as e:  # noqa: BLE001 – výpadek jednoho zdroje nesmí zastavit ostatní
             log.exception("Zdroj %s selhal", sid)
             sst["last_error"] = f"{now.isoformat(timespec='minutes')}: {type(e).__name__}: {e}"[:400]
@@ -107,6 +109,7 @@ def run(data_dir, only=None, send_email=True):
     store.write_meta({
         "last_run": state["last_run"],
         "months": store.months(),
+        "vocabulary": vocab,   # klíčová slova předpočítaná v záznamech (pole kw)
         "sources": [{
             "id": s["id"], "name": s["name"], "group": s["group"], "url": s["url"],
             "govradar": s.get("govradar", False), "status": s["status"],
@@ -122,10 +125,12 @@ def main():
     ap.add_argument("--data", default="data")
     ap.add_argument("--only", default="")
     ap.add_argument("--no-email", action="store_true")
+    ap.add_argument("--backfill-since", default="", help="jednorázově doplnit historii od data YYYY-MM-DD")
     a = ap.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
     logging.getLogger("pypdf").setLevel(logging.ERROR)
-    run(a.data, only=set(filter(None, a.only.split(","))), send_email=not a.no_email)
+    run(a.data, only=set(filter(None, a.only.split(","))), send_email=not a.no_email,
+        backfill=a.backfill_since or None)
 
 
 if __name__ == "__main__":

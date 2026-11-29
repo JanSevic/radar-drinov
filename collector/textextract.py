@@ -13,7 +13,7 @@ from . import net
 log = logging.getLogger(__name__)
 
 MAX_BYTES = 15 * 1024 * 1024   # větší přílohy (typicky celé dokumentace v ZIP) nestahujeme
-MAX_TEXT = 60_000              # kolik znaků textu z jednoho záznamu nejvýš držíme
+MAX_TEXT = 30_000              # kolik znaků textu z jednoho záznamu nejvýš držíme
 MAX_DOCS = 4                   # kolik příloh na záznam nejvýš čteme
 
 

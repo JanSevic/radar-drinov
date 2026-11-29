@@ -28,11 +28,20 @@ def fetch(state):
     since = state.get("since") or (date.today() - timedelta(days=14)).isoformat()
     od = date.fromisoformat(since) - timedelta(days=1)
     do = date.today()
-    xml = net.get(f"{BASE}/XMLdataVZ", params={"od": od.strftime("%d%m%Y"), "do": do.strftime("%d%m%Y")},
-                  timeout=120).content
-    root = ET.fromstring(xml)
+    zakazky, seen = [], set()
+    start = od
+    while start <= do:                      # po měsících, ať export není obří
+        end = min(start + timedelta(days=30), do)
+        xml = net.get(f"{BASE}/XMLdataVZ", params={"od": start.strftime("%d%m%Y"), "do": end.strftime("%d%m%Y")},
+                      timeout=180).content
+        for z in ET.fromstring(xml).findall(NS + "zakazka"):
+            vz = _t(z, "id_objektu")
+            if vz not in seen:
+                seen.add(vz)
+                zakazky.append(z)
+        start = end + timedelta(days=1)
     out = []
-    for z in root.findall(NS + "zakazka"):
+    for z in zakazky:
         vz = _t(z, "id_objektu")                      # VZ-16975
         num = vz.split("-")[-1]
         dates = sorted(iso_date(e.text or "") for e in z.iter(NS + "datum_uverejneni") if e.text)

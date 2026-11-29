@@ -13,6 +13,10 @@ on:
         description: "Zkušební běh: nic neukládat, neposílat e-maily, nenasazovat web"
         type: boolean
         default: false
+      backfill_since:
+        description: "Jednorázově doplnit historii od data (RRRR-MM-DD), prázdné = běžný sběr"
+        type: string
+        default: ""
   push:
     branches-ignore: [data]
     paths: ["web/**", "config/presets.json", "config/obce.json"]   # změna webu -> nové nasazení
@@ -46,7 +50,7 @@ jobs:
     needs: gate
     if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: ${{ inputs.backfill_since != '' && 340 || 60 }}
     outputs:
       deploy: ${{ steps.flags.outputs.deploy }}
     steps:
@@ -91,10 +95,12 @@ jobs:
           SMTP_FROM: ${{ secrets.SMTP_FROM }}
           SMTP_SECURITY: ${{ secrets.SMTP_SECURITY }}
         run: |
+          ARGS=""
+          if [ -n "${{ inputs.backfill_since }}" ]; then ARGS="--backfill-since ${{ inputs.backfill_since }}"; fi
           if [ "${{ steps.flags.outputs.dry }}" = "true" ]; then
-            python -m collector.main --data data --no-email
+            python -m collector.main --data data --no-email $ARGS
           else
-            python -m collector.main --data data
+            python -m collector.main --data data $ARGS
           fi
 
       - name: Uložit data

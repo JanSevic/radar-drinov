@@ -18,6 +18,8 @@ SOURCE = {
 
 def fetch(state):
     since = state.get("since") or (date.today() - timedelta(days=45)).isoformat()
+    if state.get("backfill"):
+        since = "0000-00-00"   # doplnění historie: všechny aktuální nabídky
     out = []
     for page in range(1, 60):
         d = net.post(f"{BASE}/api/Property/List",
