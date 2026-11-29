@@ -69,7 +69,8 @@ def _archive(since):
         r = s.post(BASE + "eDeskaHledej.jsp", verify=net.SESSION.verify, timeout=120, data={
             "order": "vyveseno", "desc": "true", "first": str(first), "count": "100", "stav": "",
             "oblast": "", "kategorie": "", "nazev": "", "puvodce": "", "adresatNazev": "", "znacka": "",
-            "vyvesenoOd": f"{d}.{m}.{y}", "vyvesenoDo": "", "search": "Vyhledat",
+            "vyvesenoOd": f"{d}.{m}.{y}", "vyvesenoDo": "",
+            **({"search": "Vyhledat"} if first == 0 else {}),   # další stránky bez „Vyhledat“
         })
         r.raise_for_status()
         if _parse(BeautifulSoup(r.text, "html.parser"), out) < 100:
