@@ -7,3 +7,4 @@ __pycache__/
 !config/*_ca_*.pem
 /tools/eval/results.json
 *.texty.json
+.pytest_cache/

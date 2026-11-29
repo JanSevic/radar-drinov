@@ -86,7 +86,8 @@ class Store:
             self._texts[rid] = text
 
     def months(self):
-        return sorted(p.stem for p in (self.root / "records").glob("*.json"))
+        """Měsíce na disku i ty, které v tomto běhu teprve přibyly (ještě nezapsané)."""
+        return sorted({p.stem for p in (self.root / "records").glob("*.json")} | set(self._records))
 
     def all_records(self):
         for m in self.months():

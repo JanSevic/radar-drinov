@@ -54,6 +54,8 @@ def write(store, data_dir):
         v = verdicts.get(r["id"])
         if v:
             it["verdict"] = {k: v[k] for k in ("v", "duvod", "model", "date", "uzaverka") if v.get(k)}
+            if r["source"].startswith("dotace") and v.get("vyhlaseno"):
+                it["published"] = v["vyhlaseno"]   # u hlídaných webů je jinak datum jen „poprvé zachyceno“
         exp = retention.expires(r, v)
         if exp:
             it["expires"] = exp

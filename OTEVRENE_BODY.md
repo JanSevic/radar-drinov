@@ -43,42 +43,31 @@ sbíral místo GitHubu. Zdarma, ale musí běžet.
   3. **odeslání zatím nebylo vyzkoušené naostro** – po prvním odběru zkontrolovat doručení.
 - Vzhled e-mailu neodpovídá novému webu (P3) – sjednotit barvy a štítky stavu.
 
-## 4. Web
+## 4. Web a úklid – hotovo 29. 11. 2026
 
-- Řadit lze jen podle data (kvůli seskupení po měsících). Případně přidat řazení podle
-  zdroje nebo stavu.
-- Filtr stavu nemá volbu „Uzavřeno“ (u dotací).
-- Některé dokumenty z desek obcí mají jako název jen useknutý název souboru
-  (např. „Upozorneni k odstraneni a okle“) – tak je obec sama zveřejnila; šlo by
-  nahradit prvním řádkem textu dokumentu.
-- U výzev MAS Kralupsko není známé datum zveřejnění, používá se datum prvního stažení
-  (ovlivňuje mazání „rok od zveřejnění“, když chybí uzávěrka).
-- Tmavý režim web nemá.
+- řazení podle data, zdroje i stavu (mimo datum se seskupuje podle řazeného sloupce),
+  filtr „Výzvy otevřené / uzavřené“, tmavý režim podle nastavení systému;
+- čitelné názvy dokumentů z desek obcí (místo useknutých názvů souborů první řádek textu);
+- datum vyhlášení dotačních výzev (z webu výzvy, jinak ho zjistí Claude při kontrole);
+- odstraněné pozůstatky obecného nástroje (předvolby, klíčová slova, GovRadar),
+  workflow a prostředí přejmenované na Radar Dřínov, automatické testy (`tests/`, běží při každém pushi).
 
-## 5. Úklid kódu
+Zbývá: názvy ze skenů s chybami rozpoznávání textu („Hill J'r Veřejnoprávní smlouva…“)
+se dokonale opravit nedají.
 
-- Pozůstatky obecného nástroje pro všechny obce: předvolba „Všechno“ v
-  `config/presets.json`, klíčová slova (`vocabulary`, pole `kw`), `config/govradar_kd8.json`,
-  šablony na plátně. Web je už nepoužívá – smazat, ať je kód přehlednější.
-- Název workflow „Obecní radar – sběr a web“ přejmenovat na „Radar Dřínov“.
-- Chybí automatické testy (rozpoznávání obcí, síto, mazání po lhůtě).
-- Cloudové prostředí Claude se pořád jmenuje `municipal-info-tracking` – případně přejmenovat.
-
-## 6. Rozhodnutí, která zbývají
+## 5. Rozhodnutí, která zbývají
 
 - **Nabídnout nástroj obci jako oficiální službu?** Pak by mohl nést obecní vzhled
   a znak (se souhlasem obce podle § 34b zákona o obcích), ideálně pod obecní doménou.
   Návrh ve stylu obce je připravený na plátně (C × Dřínov).
-- **Odolena Voda** byla přidána mezi desky obcí bez výslovného pokynu (je v seznamu obcí
-  Dřínova) – potvrdit, nebo odebrat (jeden řádek v `collector/sources/edesky.py`).
 - **Další desky přes edesky.cz** – např. Veltrusy a Nelahozeves už jsou; zvážit Chvatěruby,
   Postřižín, Všestudy, Kralupy (deska města, nejen MěÚ).
 - **Zveřejnění webu** – zatím ho zná jen ten, kdo má odkaz; rozhodnout, zda ho šířit
   občanům (zpravodaj, web obce, sociální sítě).
 
-## 7. Jak pokračovat
+## 6. Jak pokračovat
 
 - Návrhy vzhledu: plátno „Radar obce Dřínov – návrhy vzhledu“ na claude.ai
   (vybraná varianta P3 · Tlumená zelená).
-- Ruční spuštění: GitHub → Actions → *Obecní radar – sběr a web* → *Run workflow*.
+- Ruční spuštění: GitHub → Actions → *Radar Dřínov – sběr a web* → *Run workflow*.
 - Popis fungování, zdrojů a pravidel: `README.md`.

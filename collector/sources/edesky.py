@@ -9,6 +9,7 @@ a za ní rozpoznaný text; původní URL vede na web úřadu.
 Použito pro Středočeský kraj (jeho web blokuje servery mimo ČR a desku
 nepublikuje jako otevřená data) a pro desky obcí v okolí Dřínova.
 """
+import html
 import re
 import threading
 import time
@@ -19,7 +20,7 @@ from email.utils import parsedate_to_datetime
 from .. import net
 from ..model import Doc, Record
 
-BOT_UA = "ObecniRadar/1.0 (sledovani uredni desky pro obec Drinov; +https://www.jansevic.cz/radar-drinov/)"
+BOT_UA = "RadarDrinov/1.0 (sledovani uredni desky pro obec Drinov; +https://www.jansevic.cz/radar-drinov/)"
 HEADERS = {"User-Agent": BOT_UA}
 MAX_TEXT = 30_000
 _lock = threading.Lock()
@@ -38,15 +39,83 @@ def _polite_get(url, **kw):
             _last[0] = time.monotonic()
 
 
-def _readable(title, orig_url):
-    """Název v RSS bývá zkrácený název souboru („VKM_výhled ...řejnění.pdf“);
-    pak je čitelnější název souboru z původní adresy."""
-    if "..." not in title and "…" not in title:
-        return title
-    name = urllib.parse.unquote(orig_url.rsplit("/", 1)[-1].split("?", 1)[0])
-    name = re.sub(r"\.(pdf|docx?|odt|xlsx?|rtf|zip)$", "", name, flags=re.I)
-    name = re.sub(r"[-_]+", " ", name).strip()
-    return name if len(name) > 8 and not name.isdigit() else title
+FILE_EXT = re.compile(r"\.(pdf|docx?|odt|xlsx?|rtf|zip|jpe?g|png)$", re.I)
+SIZE = re.compile(r"\s*\(\d+(?:[.,]\d+)?\s*[kKMG]i?B\)\s*$")
+DIACRITICS = re.compile(r"[áčďéěíňóřšťúůýž]", re.I)
+# řádky, které nejsou názvem: hlavička úřadu, adresy, kontakty, jména úředníků, preambule
+SKIP = re.compile(r"\b\d{3}\s?\d{2}\b|\bIČO?\b|\btel\b|\blinka\b|e-mail|www\.|@|\bč\.\s?j\.|\bsp\.\s?zn|"
+                  r"\b(Ing|Mgr|Bc|JUDr|MUDr|RNDr|PhDr|Dr)\.|\d+\s*/\s*\d+\s*$|/\s*\d{3}|\bnám\.|\bul\.|\bnáměstí\b|\bč\.\s?p\.|"
+                  r"^(obec|obecní úřad|městský úřad|městys|krajský úřad|svazek|spisová značka|vyřizuje|datum|"
+                  r"v .+ dne|v souladu|na základě|podle ustanovení)\b", re.I)
+
+
+def _despace(line):
+    """„I n f o r m a c e“ -> „Informace“ (proložené písmo v PDF)."""
+    return re.sub(r"(?<!\S)(?:\w ){3,}\w(?!\S)", lambda m: m.group(0).replace(" ", ""), line)
+
+
+def _clean(title):
+    t = SIZE.sub("", title)
+    t = FILE_EXT.sub("", t.strip())
+    t = t.replace("...", " ").replace("…", " ").replace("_", " ")
+    if " " not in t.strip():
+        t = t.replace("-", " ")          # „VKM-vyhled-2027-navrh“ – pomlčky jen u názvů souborů
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def _uninformative(title):
+    """Useknutý nebo nic neříkající název souboru („zápis č. 2.pdf“, „DIO 1“, „2024-162589 1“)."""
+    if "..." in title or "…" in title:
+        return True
+    words = [w for w in _clean(title).split() if re.search(r"[^\W\d_]{2,}", w)]
+    return len(words) < 2
+
+
+def _first_line(text):
+    """První smysluplný řádek textu, případně spojený s nadpisem verzálkami („ZÁPIS“ + „ze zasedání…“)."""
+    heading = ""
+    for line in (text or "").splitlines()[:40]:
+        line = re.sub(r"\s+", " ", _despace(html.unescape(line))).strip(" -–:;,.")
+        line = re.sub(r"^(?:\S\s+)+(?=\S{2})", "", line)      # osamělé znaky na začátku (šum z OCR)
+        if not line or SKIP.search(line) or line.startswith(("Sb.", "Sb,")):
+            continue
+        tokens = line.split()
+        if sum(bool(re.fullmatch(r"[^\W\d_]+[.,]?", t)) for t in tokens) < 0.5 * len(tokens):
+            continue                     # technické kódy, čísla, tabulky
+        if line.isupper() and len(line) >= 40:
+            continue                     # hlavička úřadu verzálkami
+        letters = [c for c in line if c.isalpha()]
+        upper = letters and sum(c.isupper() for c in letters) / len(letters) > 0.7
+        if len(line) < 40 and (upper or (line[0].isupper() and len(line.split()) <= 4)):
+            heading = line if "OBEC" not in line.upper() else ""   # „ZÁPIS“, „Zápis č. 1/2026“
+            continue
+        real_words = [w for w in line.split() if len(re.sub(r"\W", "", w)) >= 4]
+        if not (12 <= len(line) <= 200) or len(real_words) < 3:
+            heading = ""
+            continue
+        if line[0].islower() and heading:
+            head = heading.capitalize() if heading.isupper() else heading
+            if len(line) > 90 or "§" in line or "(" in line:
+                return head              # za nadpisem pokračuje dlouhé souvětí – stačí nadpis
+            line = f"{head} {line}"
+        return line if len(line) <= 140 else line[:139].rsplit(" ", 1)[0] + "…"
+    return ""
+
+
+def _readable(title, orig_url, text=""):
+    """Čitelný název. RSS často nese jen název souboru: ten se očistí (přípona, podtržítka,
+    velikost), a když je useknutý nebo nic neříká, použije se první řádek textu dokumentu."""
+    cleaned = _clean(title)
+    if not _uninformative(title):
+        return cleaned or title
+    line = _first_line(text)
+    if line:
+        return line
+    if orig_url:
+        name = _clean(urllib.parse.unquote(orig_url.rsplit("/", 1)[-1].split("?", 1)[0]))
+        if not _uninformative(name):
+            return name
+    return cleaned or title
 
 
 def fill(rec):
@@ -70,8 +139,8 @@ def fill(rec):
     text = re.sub(r"[ \t\r\f\v]+", " ", "\n".join(texts))
     text = re.sub(r"\n\s*\n+", "\n", text).strip()
     rec.docs = docs[:4]
+    rec.title = _readable(rec.title, docs[0].url if docs else "", texts[0] if texts else "")
     if docs:
-        rec.title = _readable(rec.title, docs[0].url)
         rec.url = docs[0].url          # odkaz na originál na webu úřadu
     if len(text) >= 20:
         rec.text, rec.text_status = text[:MAX_TEXT], ""
@@ -106,7 +175,7 @@ def make_fetch(src_id, deska_id):
 STC = {
     "id": "kraj_stc", "name": "Středočeský kraj – úřední deska (přes edesky.cz)", "group": "Kraje",
     "url": "https://edesky.cz/desky/50", "govradar": True, "uzemi": {"kraj": "Středočeský"},
-    "refetch": 1,      # jednorázově znovu načíst uložené dokumenty, tentokrát s textem
+    "refetch": 2,      # jednorázově znovu načíst uložené dokumenty (2: čitelné názvy)
 }
 fetch_stc = make_fetch("kraj_stc", 50)
 
@@ -128,5 +197,6 @@ OBEC_SOURCES = [{
     "url": f"https://edesky.cz/desky/{deska}", "govradar": False, "okresy": [okres],
     "uzemi": {"okresy": sorted({"Mělník", "Praha-východ"})},
     "fetch": make_fetch(sid, deska), "status": "ok",
+    "refetch": 1,      # jednorázově znovu načíst (čitelné názvy místo názvů souborů)
 } for sid, nazev, okres, deska in OBCE]
 IDS = {"kraj_stc"} | {s["id"] for s in OBEC_SOURCES}

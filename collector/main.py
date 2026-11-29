@@ -1,18 +1,17 @@
-"""Jeden běh sběru: stáhne zdroje, uloží nové záznamy, zařadí je do odběrů
-a rozešle splatné e-maily.
+"""Jeden běh sběru: stáhne zdroje, rozpozná obce, propustí záznamy hrubým sítem
+a uloží je. Kontrolu přes Claude a e-maily obstará collector.llm.
 
   python -m collector.main --data ./data [--only desu,cenia_eia] [--no-email]
 """
 import argparse
 import re
-import json
 import logging
 import pathlib
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from . import feed, matching, notify, sieve, textextract
+from . import feed, matching, sieve, textextract
 from .sources import BY_ID, SOURCES, edesky
 from .store import Store
 
@@ -22,24 +21,7 @@ TZ = ZoneInfo("Europe/Prague")
 KNOWN_KEEP_DAYS = 400
 
 
-def vocabulary(subs):
-    """Klíčová slova, jejichž výskyt v textu předpočítáme pro web."""
-    gr = json.loads((ROOT / "config" / "govradar_kd8.json").read_text("utf-8"))
-    presets = json.loads((ROOT / "config" / "presets.json").read_text("utf-8"))
-    words = set(gr["desu_klicova_slova"] + gr["cenia_klicova_slova"] + gr["sz_zakazky_klicova_slova"]
-                + gr["stredocesky_kraj"]["klicova_slova"] + gr["ustecky_kraj"]["klicova_slova"])
-    for p in presets:
-        words.update(p["filter"].get("keywords") or [])
-        for t in p["filter"].get("topics") or []:
-            words.update(t["keywords"])
-    for s in subs:
-        words.update(s.get("filter", {}).get("keywords") or [])
-        for t in s.get("filter", {}).get("topics") or []:
-            words.update(t.get("keywords") or [])
-    return sorted(w for w in words if w.strip())
-
-
-MATCHING_VERSION = 8   # zvýšit při změně rozpoznávání obcí / klíčových slov -> přeznačí uložená data
+MATCHING_VERSION = 8   # zvýšit při změně rozpoznávání obcí nebo síta -> přeznačí uložená data
 
 
 def tag_obce(source_id, title, category, text, obce_struct=()):
@@ -75,8 +57,8 @@ def process(rec):
     return rec, tag_obce(rec.source, rec.title, rec.category, rec.text, rec.obce_struct)
 
 
-def retag(store, vocab):
-    """Přeznačí všechny uložené záznamy podle aktuálních pravidel (obce, klíčová slova)."""
+def retag(store):
+    """Přeznačí všechny uložené záznamy podle aktuálních pravidel (obce, síto)."""
     n = 0
     for r in store.all_records():
         text = store.text_of(r["id"])
@@ -86,7 +68,6 @@ def retag(store, vocab):
             continue
         # u CENIA je strukturované „Umístění“ součástí textu, takže stačí text
         r["obce"] = tag_obce(r["source"], r["title"], r.get("category", ""), text)
-        r["kw"] = matching.find_keywords(f"{r['title']}\n{r.get('category', '')}\n{text}", vocab)
         r["sieve"] = sieve.sieve(r, text)
         n += 1
     log.info("Přeznačeno %d uložených záznamů s textem (verze pravidel %d)", n, MATCHING_VERSION)
@@ -95,12 +76,10 @@ def retag(store, vocab):
 def run(data_dir, only=None, send_email=True, backfill=None):
     store = Store(data_dir)
     state = store.load_state()
-    subs = notify.load_subscriptions()
-    vocab = vocabulary(subs)
     now = datetime.now(TZ)
     new_total = []
     if state.get("matching_version") != MATCHING_VERSION and not only:
-        retag(store, vocab)
+        retag(store)
         state["matching_version"] = MATCHING_VERSION
 
     for src in SOURCES:
@@ -114,6 +93,8 @@ def run(data_dir, only=None, send_email=True, backfill=None):
         baseline = not sst["known"] or bool(backfill)
         refetch = src.get("refetch") and sst.get("refetch") != src["refetch"]   # jednorázově znovu načíst vše
         fetch_state = {**sst, "since": backfill, "backfill": True} if backfill else sst
+        if refetch:
+            fetch_state = {**fetch_state, "known": set(), "refetching": True}
         try:
             fetched = src["fetch"](fetch_state)
         except Exception as e:  # noqa: BLE001 – výpadek jednoho zdroje nesmí zastavit ostatní
@@ -133,9 +114,10 @@ def run(data_dir, only=None, send_email=True, backfill=None):
                 continue
             idx = rec.to_index()
             idx["obce"] = obce
-            idx["kw"] = matching.find_keywords(f"{rec.title}\n{rec.category}\n{rec.text}", vocab)
             idx["fetched"] = now.isoformat(timespec="minutes")
             idx["sieve"] = sieve.sieve(idx, rec.text)
+            if refetch:
+                store.remove([rec.id])     # datum se mohlo změnit -> starý záznam může být v jiném měsíci
             store.add(rec.published[:7], idx, rec.text)
             if not baseline and idx["sieve"]:
                 new_total.append(idx)
@@ -156,7 +138,6 @@ def run(data_dir, only=None, send_email=True, backfill=None):
     store.write_meta({
         "last_run": state["last_run"],
         "months": store.months(),
-        "vocabulary": vocab,   # klíčová slova předpočítaná v záznamech (pole kw)
         "sources": [{
             "id": s["id"], "name": s["name"], "group": s["group"], "url": s["url"],
             "govradar": s.get("govradar", False), "status": s["status"],

@@ -48,8 +48,9 @@ SCHEMA = {
             "duvod": {"type": "string"},
             "nazev_anon": {"type": "string"},
             "uzaverka": {"type": "string"},
+            "vyhlaseno": {"type": "string"},
         },
-        "required": ["id", "verdikt", "duvod", "nazev_anon", "uzaverka"],
+        "required": ["id", "verdikt", "duvod", "nazev_anon", "uzaverka", "vyhlaseno"],
         "additionalProperties": False,
     }}},
     "required": ["verdikty"],
@@ -123,7 +124,7 @@ def classify(batch, model, effort):
         data = json.loads(m.group(0)) if m else {"verdikty": []}
     ids = {r["id"] for r, _ in batch}
     return {v["id"]: {"v": v["verdikt"], "duvod": v.get("duvod", ""), "anon": v.get("nazev_anon", ""),
-                       "uzaverka": _iso(v.get("uzaverka", ""))}
+                       "uzaverka": _iso(v.get("uzaverka", "")), "vyhlaseno": _iso(v.get("vyhlaseno", ""))}
             for v in data.get("verdikty", []) if v.get("id") in ids}
 
 

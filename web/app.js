@@ -22,11 +22,15 @@
     nesouvisi: ["b-off", ICON.no, "Zamítnuto"],
   };
   const STAV_OPTIONS = {
-    drinov: [["", "Všechny stavy"], ["souvisi", "Souvisí"], ["nejiste", "Ověřit"], ["", "Neověřeno", "none"]],
+    drinov: [["", "Všechny stavy"], ["souvisi", "Souvisí"], ["nejiste", "Ověřit"], ["", "Neověřeno", "none"],
+      ["", "Výzvy otevřené", "open"], ["", "Výzvy uzavřené", "closed"]],
     zamitnute: [["", "Zamítnuté"]],
   };
 
-  const state = { tab: "drinov", q: "", obec: "", src: "", stav: "", period: 0, desc: true, shown: PAGE };
+  const STAV_ORDER = { souvisi: 0, nejiste: 1, "": 2, nesouvisi: 3 };
+  const TODAY = new Date().toISOString().slice(0, 10);
+  // řazení: sloupec (date | src | stav) a směr; mimo datum se seskupuje podle řazeného sloupce
+  const state = { tab: "drinov", q: "", obec: "", src: "", stav: "", period: 0, sort: "date", desc: true, shown: PAGE };
   let items = [], sources = {};
 
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -44,7 +48,11 @@
   function passes(it) {
     if (state.tab === "zamitnute" ? !rejected(it) : rejected(it)) return false;
     if (state.src && it.source !== state.src) return false;
-    if (state.stav === "none" ? verdict(it) !== "" : state.stav && verdict(it) !== state.stav) return false;
+    const closing = it.verdict && it.verdict.uzaverka;
+    if (state.stav === "none") { if (verdict(it) !== "") return false; }
+    else if (state.stav === "open") { if (!it.source.startsWith("dotace") || (closing && closing < TODAY)) return false; }
+    else if (state.stav === "closed") { if (!closing || closing >= TODAY) return false; }
+    else if (state.stav && verdict(it) !== state.stav) return false;
     if (state.period) {
       const from = new Date(Date.now() - state.period * 864e5).toISOString().slice(0, 10);
       if (!it.published || it.published < from) return false;
@@ -57,8 +65,7 @@
   function deadline(it) {
     const d = it.verdict && it.verdict.uzaverka;
     if (!d) return "";
-    const today = new Date().toISOString().slice(0, 10);
-    return d < today
+    return d < TODAY
       ? `<span class="badge b-closed" title="Příjem žádostí skončil ${esc(cz(d))}">Uzavřeno</span>`
       : `<div class="deadline">uzávěrka ${esc(cz(d))}</div>`;
   }
@@ -77,27 +84,45 @@
   }
 
   function render() {
+    const byDate = (a, b) => (b.published || "").localeCompare(a.published || "");
+    const key = {
+      date: (it) => (it.published || "").slice(0, 7),
+      src: (it) => srcName(it.source),
+      stav: (it) => (STATUS[verdict(it)] || STATUS[""])[2],
+    }[state.sort];
+    const cmp = {
+      date: (a, b) => byDate(a, b),
+      src: (a, b) => srcName(a.source).localeCompare(srcName(b.source), "cs") || byDate(a, b),
+      stav: (a, b) => (STAV_ORDER[verdict(a)] - STAV_ORDER[verdict(b)]) || byDate(a, b),
+    }[state.sort];
+    const dir = state.desc ? 1 : -1;
     const list = items.filter(passes).sort((a, b) => {
-      const x = (a.published || ""), y = (b.published || "");
-      return state.desc ? y.localeCompare(x) : x.localeCompare(y);
+      const c = cmp(a, b);
+      // směr obrací pořadí skupin; uvnitř skupiny zůstává od nejnovějších
+      return state.sort === "date" ? c * dir : (key(a) === key(b) ? byDate(a, b) : c * (state.desc ? -1 : 1));
     });
+    const counts = {};
+    list.forEach((it) => { const k = key(it); counts[k] = (counts[k] || 0) + 1; });
     const shown = list.slice(0, state.shown);
-    let html = "", month = null;
+    let html = "", group = null;
     for (const it of shown) {
-      const m = (it.published || "").slice(0, 7);
-      if (m !== month) {
-        month = m;
-        const n = list.filter((x) => (x.published || "").slice(0, 7) === m).length;
-        const label = m ? `${MONTHS[+m.slice(5) - 1]} ${m.slice(0, 4)}` : "Bez data";
-        html += `<tr class="month"><th colspan="5">${label} <span>· ${plural(n, "záznam", "záznamy", "záznamů")}</span></th></tr>`;
+      const k = key(it);
+      if (k !== group) {
+        group = k;
+        const label = state.sort !== "date" ? esc(k) : k ? `${MONTHS[+k.slice(5) - 1]} ${k.slice(0, 4)}` : "Bez data";
+        html += `<tr class="month"><th colspan="5">${label} <span>· ${plural(counts[k], "záznam", "záznamy", "záznamů")}</span></th></tr>`;
       }
       html += row(it);
     }
     $("rows").innerHTML = html;
     $("empty").hidden = list.length > 0;
     $("more").hidden = list.length <= state.shown;
-    $("arrow").textContent = state.desc ? "↓" : "↑";
-    $("sort").setAttribute("aria-label", state.desc ? "Řazeno od nejnovějších, přepnout" : "Řazeno od nejstarších, přepnout");
+    document.querySelectorAll("[data-sort]").forEach((b) => {
+      const on = b.dataset.sort === state.sort;
+      b.closest("th").setAttribute("aria-sort", on ? (state.desc ? "descending" : "ascending") : "none");
+      b.classList.toggle("on", on);
+      b.querySelector(".arrow").textContent = on ? (state.desc ? "↓" : "↑") : "";
+    });
 
     $("n-drinov").textContent = items.filter((i) => !rejected(i)).length;
     $("n-zamitnute").textContent = items.filter(rejected).length;
@@ -144,7 +169,12 @@
   bind("f-src", "change", "src");
   bind("f-stav", "change", "stav");
   bind("f-period", "change", "period", Number);
-  $("sort").addEventListener("click", () => { state.desc = !state.desc; render(); });
+  document.querySelectorAll("[data-sort]").forEach((b) => b.addEventListener("click", () => {
+    const s = b.dataset.sort;
+    if (state.sort === s) state.desc = !state.desc;
+    else { state.sort = s; state.desc = s === "date"; }      // datum od nejnovějších, ostatní od A
+    state.shown = PAGE; render();
+  }));
   $("more").addEventListener("click", () => { state.shown += PAGE; render(); });
   document.querySelectorAll(".tabs [role=tab]").forEach((b) => b.addEventListener("click", () => setTab(b.dataset.tab)));
   window.addEventListener("hashchange", () => setTab(location.hash === "#zamitnute" ? "zamitnute" : "drinov"));

@@ -18,7 +18,33 @@
   --warn-text: #8A5300;
   --off-bg: #EEF0ED;
   --off-text: #4F5A52;
+  --bad: #9B2C1F;
   color-scheme: light;
+}
+/* tmavý režim podle nastavení systému */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --head: #0F1712;
+    --head-text: #F1F5F2;
+    --head-muted: #A3B5A9;
+    --tab-off: #1C2A21;
+    --tab-off-text: #B7C7BC;
+    --page: #121914;
+    --surface: #18211B;
+    --text: #E4EBE6;
+    --muted: #A5B3A9;
+    --line: #2E3B32;
+    --accent: #7CC39A;
+    --link: #8FD3AA;
+    --sure-bg: #1F3A2A;
+    --sure-text: #A6DDBB;
+    --warn-bg: #3A2C12;
+    --warn-text: #F2BE63;
+    --off-bg: #232D26;
+    --off-text: #B0BDB4;
+    --bad: #F2907F;
+    color-scheme: dark;
+  }
 }
 
 * { box-sizing: border-box; }
@@ -56,14 +82,17 @@ button, input, select { font: inherit; color: inherit; border-radius: 0; }
 
 .grid { width: 100%; border-collapse: collapse; }
 .grid th, .grid td { text-align: left; vertical-align: top; }
-.c-date { width: 128px; } .c-src { width: 160px; } .c-obce { width: 170px; } .c-stav { width: 124px; }
+.c-date { width: 128px; } .c-src { width: 160px; } .c-obce { width: 160px; } .c-stav { width: 144px; }
 .heads th {
   padding: 16px 12px 8px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted);
 }
 .heads th:first-child, .filters td:first-child, .row td:first-child { padding-left: 0; }
 .heads th:last-child, .filters td:last-child, .row td:last-child { padding-right: 0; }
 .sort { display: inline-flex; gap: 6px; align-items: center; padding: 0; border: 0; background: none; cursor: pointer;
-  font: inherit; letter-spacing: inherit; text-transform: inherit; color: var(--text); }
+  font: inherit; letter-spacing: inherit; text-transform: inherit; color: var(--muted); }
+.sort.on, .sort:hover { color: var(--text); }
+.sort:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.sort .arrow { display: inline-block; min-width: 0.7em; }
 .filters td { padding: 0 12px 12px; border-bottom: 2px solid var(--text); }
 .filters select, .filters input[type=search] {
   width: 100%; padding: 7px 8px; border: 1px solid var(--line); background: var(--surface); font-size: 14px;
@@ -107,7 +136,7 @@ button, input, select { font: inherit; color: inherit; border-radius: 0; }
 .foot details p { margin-top: 10px; }
 .status { border-collapse: collapse; margin-top: 12px; width: 100%; max-width: 900px; }
 .status td, .status th { text-align: left; padding: 6px 8px 6px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
-.status .ok { color: var(--accent); } .status .bad { color: #9B2C1F; }
+.status .ok { color: var(--accent); } .status .bad { color: var(--bad); }
 
 /* mobil: tabulka -> karty, filtry pod sebou */
 @media (max-width: 760px) {
@@ -116,9 +145,9 @@ button, input, select { font: inherit; color: inherit; border-radius: 0; }
   .top h1 { font-size: 24px; }
   .tabs button { flex: 1; padding: 11px 8px; }
   .grid, .grid thead, .grid tbody, .grid tr, .grid td, .grid th { display: block; width: auto; }
-  .heads { display: flex !important; padding-top: 12px; }
-  .heads th { display: none; padding: 0; }
-  .heads th.c-date { display: block; }
+  .heads { display: flex !important; gap: 18px; padding-top: 12px; }
+  .heads th { display: none; padding: 0 !important; }
+  .heads th.c-date, .heads th.c-src, .heads th.c-stav { display: block; }
   .filters { display: grid !important; grid-template-columns: 1fr 1fr; gap: 8px; padding: 10px 0 14px; border-bottom: 2px solid var(--text); }
   .filters td { padding: 0 !important; border: 0; }
   .filters td.c-title { grid-column: 1 / -1; order: -1; }

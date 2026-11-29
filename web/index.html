@@ -32,11 +32,11 @@
     <table class="grid">
       <thead>
         <tr class="heads">
-          <th class="c-date"><button type="button" class="sort" id="sort" aria-label="Řadit podle data zveřejnění">Zveřejněno <span class="arrow" id="arrow" aria-hidden="true">↓</span></button></th>
-          <th class="c-src">Zdroj</th>
+          <th class="c-date" aria-sort="descending"><button type="button" class="sort on" data-sort="date">Zveřejněno <span class="arrow" aria-hidden="true">↓</span></button></th>
+          <th class="c-src" aria-sort="none"><button type="button" class="sort" data-sort="src">Zdroj <span class="arrow" aria-hidden="true"></span></button></th>
           <th class="c-title">Název a důvod</th>
           <th class="c-obce">Obce</th>
-          <th class="c-stav">Stav</th>
+          <th class="c-stav" aria-sort="none"><button type="button" class="sort" data-sort="stav">Stav <span class="arrow" aria-hidden="true"></span></button></th>
         </tr>
         <tr class="filters">
           <td class="c-date"><label class="sr" for="f-period">Období</label>

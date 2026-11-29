@@ -34,3 +34,4 @@ Pro každý záznam vrať:
 - `duvod` – jednu krátkou českou větu, **bez jmen fyzických osob a jejich adres** (piš např. „smlouva o dotaci jednotlivci“, „dražba podílu fyzické osoby“),
 - `nazev_anon` – název záznamu beze změny, jen s vynechanými osobními údaji fyzických osob: jména a příjmení, adresy bydliště, data narození, rodná čísla a čísla popisná rodinných domů nahraď „[osoba]“, „[adresa]“ apod. Názvy firem, úřadů, obcí, katastrů, staveb a parcelní čísla ponech. Bez osobních údajů vrať název přesně tak, jak je.
 - `uzaverka` – u dotační výzvy datum konce příjmu žádostí ve tvaru RRRR-MM-DD, pokud je v textu uvedeno (u průběžných výzev nejzazší termín). U ostatních záznamů a když termín neznáš, vrať prázdný řetězec.
+- `vyhlaseno` – u dotační výzvy datum vyhlášení (zveřejnění) výzvy ve tvaru RRRR-MM-DD, pokud je v textu uvedeno; jinak prázdný řetězec.

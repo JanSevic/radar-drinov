@@ -9,7 +9,7 @@ import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-UA = "Mozilla/5.0 (compatible; ObecniRadar/1.0; monitoring urednich desek pro samospravu)"
+UA = "Mozilla/5.0 (compatible; RadarDrinov/1.0; monitoring urednich desek pro samospravu)"
 TIMEOUT = 45
 
 

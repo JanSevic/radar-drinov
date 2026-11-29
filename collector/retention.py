@@ -37,7 +37,8 @@ def expires(r, verdict=None):
     Dotační výzvy zůstávají rok po uzávěrce (zjistí ji Claude při kontrole),
     a když ji neznáme, rok od zveřejnění."""
     if r["source"].startswith("dotace"):
-        base = (verdict or {}).get("uzaverka") or (r.get("published") or "")[:10]
+        base = ((verdict or {}).get("uzaverka") or (verdict or {}).get("vyhlaseno")
+                or (r.get("published") or "")[:10])
         if not base:
             return None
         return (date.fromisoformat(base) + timedelta(days=DOTACE_DAYS)).isoformat()

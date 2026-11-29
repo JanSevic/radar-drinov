@@ -1,0 +1,14 @@
+{
+ "_navod": "Obce, jejichž zmínka vždy propustí záznam sítem (Dřínov, sousedé katastrem, Kralupy nad Vltavou, Kozomín, Odolena Voda). Kódy obcí podle RÚIAN (config/obce.json).",
+ "obce": [
+  534773,
+  531928,
+  535290,
+  535389,
+  599492,
+  535257,
+  534951,
+  571792,
+  538574
+ ]
+}

@@ -35,7 +35,7 @@ V tomto pořadí; první pravidlo, které platí, se uvede u záznamu na webu:
 
 - rozpoznaná obec předvolby Dřínov. To je Dřínov, sousedé katastrem (Hostín u Vojkovic,
   Vojkovice, Zlosyň, Újezdec, Úžice), Kralupy nad Vltavou, Kozomín a Odolena Voda
-  (seznam je v `config/presets.json`);
+  (seznam je v `config/drinov.json`);
 - jakýkoli záznam z úřední desky MěÚ Kralupy (ORP) a z desek obcí v okolí, každá dotační
   výzva a každá koncepce SEA;
 - volná zmínka těchto 9 obcí v textu v jakémkoli tvaru, včetně přídavných jmen
@@ -156,7 +156,7 @@ hodin později. Když nic nového není, e-mail se nepošle.
 
 ## Ruční spuštění a historie
 
-Actions → *Obecní radar – sběr a web* → *Run workflow*:
+Actions → *Radar Dřínov – sběr a web* → *Run workflow*:
 
 - **Zkušební běh:** nic se neuloží, neodešle ani nenasadí.
 - **Doplnit historii od data** (např. `2025-11-29`): DESÚ z archivu, CENIA,
@@ -174,6 +174,7 @@ pip install -r requirements.txt
 python -m collector.main --data data
 LLM_LOCAL=1 python -m collector.llm --data data --no-email   # s přihlášeným `claude`
 tools/build_site.sh data _site && python -m http.server -d _site 8000
+python -m pytest -q                               # testy (běží i na GitHubu při každém pushi)
 ```
 
 Číselník obcí a sousedů Dřínova z RÚIAN se obnoví příkazem

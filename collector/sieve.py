@@ -39,8 +39,8 @@ ADJ_FIRST = re.compile(r"(ské|ská|ský|cké|cká|cký|ní|ná|ný|ová|ové|ý
 
 
 @lru_cache(maxsize=1)
-def _preset():
-    return json.loads((ROOT / "config" / "presets.json").read_text("utf-8"))[0]["filter"]
+def _drinov_obce():
+    return set(json.loads((ROOT / "config" / "drinov.json").read_text("utf-8"))["obce"])
 
 
 @lru_cache(maxsize=1)
@@ -74,7 +74,7 @@ def sieve(r, text):
     src = r["source"]
     hay = r["title"] + "\n" + (text or "")
     local_kody, local_rx = _local()
-    if obce_rec & set(_preset()["obce"]):
+    if obce_rec & _drinov_obce():
         return "obce_drinova"
     if src == "kralupy":
         return "orp_kralupy"
