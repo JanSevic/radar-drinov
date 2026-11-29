@@ -13,8 +13,8 @@ SOURCES = [
     {**cenia.EIA, "fetch": cenia.fetch_eia, "status": "ok"},
     {"id": "kraj_stc", "name": "Středočeský kraj – úřední deska", "group": "Kraje",
      "url": "https://stredoceskykraj.cz/web/urad/uredni-deska", "govradar": True,
-     "fetch": None, "status": "blokovano"},
-    {**ofn.UST, "fetch": ofn.fetch_ust, "status": "ok"},
+     "fetch": None, "status": "blokovano", "uzemi": {"kraj": "Středočeský"}},
+    {**ofn.UST, "fetch": ofn.fetch_ust, "status": "ok", "uzemi": {"kraj": "Ústecký"}},
     {**sz_zakazky.SOURCE, "fetch": sz_zakazky.fetch, "status": "ok"},
     # --- zdroje zmíněné v e-mailu GovRadaru, schválené navíc ---
     {"id": "rsd", "name": "ŘSD – úřední deska", "group": "Stavby a záměry",
@@ -55,6 +55,7 @@ SOURCES = [
                                r"hzscr\.gov\.cz/", "HZS ČR", title_pattern=r"^Výzv")},
     {"id": "dotace_mas", "name": "MAS Kralupsko – výzvy (IROP, OP TAK, SZP)", "group": "Dotace",
      "url": "https://www.maskralupsko.cz/vyzvy/", "govradar": False, "status": "ok", "okresy": ["Mělník"],
+     "uzemi": {"orp": ["Kralupy nad Vltavou"]},
      "fetch": watch.make_links("dotace_mas", [f"https://www.maskralupsko.cz/vyzvy/{p}/" for p in ("irop", "op-tak", "szp")],
                                r"maskralupsko\.cz/vyzvy/\d+\.-vyzva", "MAS Kralupsko")},
     {"id": "dotace_szif", "name": "SZIF – zemědělské a venkovské dotace", "group": "Dotace",

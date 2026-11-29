@@ -4,6 +4,7 @@ a rozešle splatné e-maily.
   python -m collector.main --data ./data [--only desu,cenia_eia] [--no-email]
 """
 import argparse
+import re
 import json
 import logging
 import pathlib
@@ -38,13 +39,32 @@ def vocabulary(subs):
     return sorted(w for w in words if w.strip())
 
 
-MATCHING_VERSION = 2   # zvýšit při změně rozpoznávání obcí / klíčových slov -> přeznačí uložená data
+MATCHING_VERSION = 3   # zvýšit při změně rozpoznávání obcí / klíčových slov -> přeznačí uložená data
 
 
 def tag_obce(source_id, title, category, text, obce_struct=()):
+    """Obce záznamu s ohledem na kontext zdroje (území působnosti)."""
+    src = BY_ID.get(source_id, {})
+    prefer = list(src.get("okresy", ()))
+    spec = src.get("uzemi")
+    if source_id.startswith("cenia"):
+        # CENIA: jen strukturovaný údaj „Umístění“ (kraj, okres, obec, katastr), ne zbytek textu
+        if obce_struct:
+            return sorted(obce_struct)
+        m = re.search(r"Umístění:([^\n]*)", text or "")
+        if not m:
+            return []
+        place = re.sub(r"\s+", " ", m.group(1))   # „… Středočeský kraj Mělník Dřínov Dřínov u Nelahozevsi …“
+        return sorted(o["kod"] for o in matching.obce() if f"{o['okres']} {o['nazev']} " in place + " ")
+    if source_id == "uzsvm":
+        # ÚZSVM: nabídka má uvedený okres
+        m = re.search(r"Okres: ([^\n]+)", text or "")
+        if m:
+            spec = {"okresy": [m.group(1).strip()]}
+            prefer.append(m.group(1).strip())
+            text = text.replace(m.group(0), "")   # údaj o okrese není zmínka obce (okresní město)
     hay = f"{title}\n{category}\n{text}"
-    prefer = BY_ID.get(source_id, {}).get("okresy", ())
-    return sorted(set(obce_struct) | set(matching.find_obce(hay, prefer)))
+    return sorted(set(obce_struct) | set(matching.find_obce(hay, prefer, matching.territory(spec))))
 
 
 def process(rec):

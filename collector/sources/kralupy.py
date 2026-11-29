@@ -16,7 +16,8 @@ BASE = "https://www.mestokralupy.cz"
 SOURCE = {
     "id": "kralupy", "name": "MěÚ Kralupy n. Vlt. (ORP, stavební úřad)", "group": "Místní úřady",
     "url": BASE + "/mestsky-urad/uredni-deska/", "govradar": False,
-    "okresy": ["Mělník"],   # působnost – pomáhá rozlišit obce stejného jména
+    "okresy": ["Mělník"],   # okres působnosti – rozlišení obcí stejného jména
+    "uzemi": {"orp": ["Kralupy nad Vltavou"]},   # obce mimo ORP jen s „k. ú.“ / „obec“
 }
 
 

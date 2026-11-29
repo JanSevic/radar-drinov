@@ -75,6 +75,11 @@ v příslušných zdrojích:
 - Slovo psané malými písmeny se hledá bez ohledu na velikost písmen.
 - Slovo s velkým písmenem (zkratky VRT, ZÚR, D8) rozlišuje velikost písmen.
   Zkratka do 4 znaků se hledá jen jako celé slovo, takže „VRT“ nenajde „vrtaček“.
+- Obce se rozpoznávají s ohledem na to, kde zdroj působí:
+  MěÚ Kralupy a MAS Kralupsko jen obce ORP Kralupy n. Vlt., kraje jen obce
+  daného kraje, ÚZSVM jen obce okresu nabídky, CENIA jen strukturovaný údaj
+  „Umístění“. Obec mimo území se započítá jen s výslovným určením místa
+  („k. ú. …“, „obec …“). DESÚ, zakázky SŽ a celostátní dotace působí po celé ČR.
 - Obce se rozpoznávají včetně běžného skloňování (Dřínov, Dřínově, Dřínovem).
   Jednoslovný název na začátku věty („Čistá dešťová kanalizace…“) nebo před
   číslem stránky („Stránka 1/5“) se nepočítá. U obcí stejného jména (Úžice,

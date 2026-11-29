@@ -68,9 +68,30 @@ def _index():
     return idx
 
 
-def find_obce(text: str, prefer_okresy=()) -> list[int]:
-    """Kódy obcí zmíněných v textu. prefer_okresy: okresy, kde zdroj působí
-    (pomáhá rozlišit obce stejného jména)."""
+def territory(spec) -> set | None:
+    """Kódy obcí v území působnosti zdroje. spec: {"orp": [..]} | {"kraj": ".."} | {"okresy": [..]}"""
+    if not spec:
+        return None
+    out = set()
+    for o in obce():
+        if (o["orp"] in spec.get("orp", ()) or o["kraj"] == spec.get("kraj")
+                or o["okres"] in spec.get("okresy", ())):
+            out.add(o["kod"])
+    return out
+
+
+# výslovné určení místa před názvem obce: „k. ú. Úžice“, „obec Dřínov“, „v obci …“
+PLACE_CUE = re.compile(r"(k\.\s?ú\.|kat\.\s?ú\.|katastráln\w*\s+územ\w*|obec|obci|obce|městys\w*)\s*$",
+                       re.IGNORECASE)
+
+
+def find_obce(text: str, prefer_okresy=(), allowed=None) -> list[int]:
+    """Kódy obcí zmíněných v textu.
+
+    prefer_okresy: okresy, kde zdroj působí (rozlišení obcí stejného jména).
+    allowed: kódy obcí v území působnosti zdroje; obec mimo něj se započítá jen
+             s výslovným určením místa („k. ú. …“, „obec …“).
+    """
     if not text:
         return []
     idx = _index()
@@ -104,8 +125,16 @@ def find_obce(text: str, prefer_okresy=()) -> list[int]:
     hits = [h for h in hits if not any(g is not h and g[0] <= h[0] and h[1] <= g[1] and len(g[3]) > len(h[3])
                                        for g in hits)]
     groups = [kody for _, _, kody, _ in hits]
+    cued = {k for s, _, kody, _ in hits if PLACE_CUE.search(text[max(0, s - 30):s]) for k in kody}
     # 3) obce stejného jména: vybrat podle okresu
-    return sorted(_disambiguate(groups, text, set(prefer_okresy)))
+    found = _disambiguate(groups, text, set(prefer_okresy))
+    # 4) území působnosti zdroje
+    if allowed is not None:
+        names = {o["kod"]: o["nazev"] for o in obce()}
+        inside = {names[k] for k in found if k in allowed}
+        # mimo území jen s výslovným určením místa – a ne, pokud stejnojmenná obec je uvnitř území
+        found = {k for k in found if k in allowed or (k in cued and names[k] not in inside)}
+    return sorted(found)
 
 
 ADJ_END = re.compile(r"(sk|ck|k|n|ov)[áéýíéhm]\w*$")
