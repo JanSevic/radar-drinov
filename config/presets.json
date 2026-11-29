@@ -2,7 +2,7 @@
  {
   "id": "drinov",
   "name": "Dřínov",
-  "popis": "Dřínov a obce, se kterými sousedí katastrem (Hostín u Vojkovic, Vojkovice, Zlosyň, Újezdec, Úžice), ze všech zdrojů. Navíc témata v příslušných zdrojích, pokud záznam zmiňuje obec do 25 km od Dřínova: D8 a D0 (DESÚ, ŘSD), ZÚR a přeložka (desky krajů), VRT (Správa železnic, CENIA, DESÚ). RS 4 (VRT Praha – Drážďany) bez omezení.",
+  "popis": "Dřínov a obce, se kterými sousedí katastrem (Hostín u Vojkovic, Vojkovice, Zlosyň, Újezdec, Úžice), ze všech zdrojů. Navíc témata v příslušných zdrojích, pokud záznam zmiňuje obec do 25 km od Dřínova: D8 a D0 (DESÚ, ŘSD), ZÚR a přeložka v názvu dokumentu (desky krajů), VRT (Správa železnic, CENIA, DESÚ). RS 4 (VRT Praha – Drážďany) bez omezení.",
   "filter": {
    "sources": null,
    "obce": [
@@ -17,7 +17,7 @@
    "mode": "or",
    "topics": [
     {
-     "name": "Kraje: ZÚR, přeložka",
+     "name": "Kraje: ZÚR, přeložka v názvu",
      "keywords": [
       "ZÚR",
       "přeložka"
@@ -29,7 +29,8 @@
      "near": {
       "kod": 534773,
       "km": 25
-     }
+     },
+     "title_only": true
     },
     {
      "name": "DESÚ a ŘSD: D8, D0",

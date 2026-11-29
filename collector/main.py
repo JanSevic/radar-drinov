@@ -39,7 +39,7 @@ def vocabulary(subs):
     return sorted(w for w in words if w.strip())
 
 
-MATCHING_VERSION = 6   # zvýšit při změně rozpoznávání obcí / klíčových slov -> přeznačí uložená data
+MATCHING_VERSION = 7   # zvýšit při změně rozpoznávání obcí / klíčových slov -> přeznačí uložená data
 
 
 def tag_obce(source_id, title, category, text, obce_struct=()):

@@ -95,6 +95,14 @@ def main():
         "spatialRel": "esriSpatialRelIntersects", "inSR": json.dumps(sr)})
     drinov["sousede"] = sorted(s["nazev"] for s in sousede)
 
+    # Katastrální území s víceslovným názvem odlišným od obce („Záluží u Litvínova“ -> Litvínov).
+    # Rozpoznávání podle nich přiřadí zmínku „k. ú. …“ správné obci.
+    jmena = {o["kod"]: o["nazev"] for o in result}
+    katastry = sorted([k["nazev"], k["obec"]] for k in q(7, "1=1", "nazev,obec")
+                      if " " in k["nazev"] and k["nazev"] != jmena.get(k["obec"]) and k["obec"] in jmena)
+    (ROOT / "config" / "katastry.json").write_text(json.dumps(katastry, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    print(len(katastry), "katastrálních území s odlišným názvem")
+
     (ROOT / "config" / "obce.json").write_text(json.dumps(result, ensure_ascii=False, separators=(",", ":")), "utf-8")
     print(len(result), "obcí; sousedé Dřínova:", drinov["sousede"], "ORP:", drinov["orp"])
 

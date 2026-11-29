@@ -65,7 +65,17 @@ def _index():
         rx = re.compile(pattern)
         for s in stems:
             idx.setdefault(s, []).append((rx, kody, name))
+    # katastrální území („Záluží u Litvínova“ -> obec Litvínov); delší název vyhraje nad „Záluží“
+    for kat, kod in katastry():
+        rx = re.compile(r"(?<!\w)" + r"\s+".join(re.escape(w) for w in kat.split(" ")) + r"(?!\w)")
+        idx.setdefault(kat.split(" ")[0], []).append((rx, [kod], kat))
     return idx
+
+
+@lru_cache(maxsize=1)
+def katastry():
+    p = ROOT / "config" / "katastry.json"
+    return json.loads(p.read_text("utf-8")) if p.exists() else []
 
 
 def territory(spec) -> set | None:
@@ -125,6 +135,8 @@ def find_obce(text: str, prefer_okresy=(), allowed=None) -> list[int]:
         for m in rx.finditer(text):
             if not multi and (_common_word_use(text, m.start(), m.end()) or _adjective(m.group(0), name)):
                 continue
+            if multi and PSC_BEFORE.search(text[max(0, m.start() - 9):m.start()]):
+                continue             # „278 01 Kralupy nad Vltavou“ – adresa
             hits.append((m.start(), m.end(), kody, name))
     # 2) při překryvu vyhrává delší název obce („Hostín u Vojkovic“ > „Vojkovice“,
     #    „Vojkovice“ > „Vojkov“, „Újezdec“ > „Újezd“)
@@ -139,7 +151,8 @@ def find_obce(text: str, prefer_okresy=(), allowed=None) -> list[int]:
         names = {o["kod"]: o["nazev"] for o in obce()}
         inside = {names[k] for k in found if k in allowed}
         # mimo území jen s výslovným určením místa – a ne, pokud stejnojmenná obec je uvnitř území
-        found = {k for k in found if k in allowed or (k in cued and names[k] not in inside)}
+        found = {k for k in found if k in allowed
+                 or (k in cued and names[k] not in inside and _close_to(k, allowed, 20))}
     return sorted(found)
 
 
@@ -153,6 +166,7 @@ def _adjective(word, name):
 
 SENTENCE_END = re.compile(r"[.!?:;•\n\r]\s*$")
 ABBREV_BEFORE = re.compile(r"(?<!\w)\w{1,3}\.\s*$")   # „k. ú.“, „č.“, „ul.“, „kat.“ – zkratka, ne konec věty
+PSC_BEFORE = re.compile(r"\d{3}\s?\d{2}\s+$")
 PAGE_NO = re.compile(r"\s*\d+\s*(/|z|ze)\s*\d+")
 
 
@@ -161,6 +175,8 @@ def _common_word_use(text, start, end):
     („Čistá dešťová kanalizace…“) nebo jako zápatí („Stránka 1/5“)."""
     if PAGE_NO.match(text, end):
         return True
+    if PSC_BEFORE.search(text[max(0, start - 9):start]):
+        return True                  # poštovní adresa („411 08 Štětí“) – sídlo účastníka, ne místo záměru
     if start and text[start - 1] == "-" and start > 1 and text[start - 2].isalnum():
         return True                  # část složeného názvu („Přerov VI-Újezdec“)
     if start == 0:
@@ -193,6 +209,13 @@ def _big_cities():
     return {o["kod"] for o in obce() if o["nazev"] == "Praha"}
 
 
+def _close_to(kod, area, km):
+    """Leží obec do `km` od některé obce z `area`? (obec mimo území zdroje jen těsně za hranicí)"""
+    pos = _pos_of()
+    p = pos.get(kod)
+    return bool(p) and any(pos.get(a) and _km(p, pos[a]) <= km for a in area)
+
+
 def near(kody, center_kod, km):
     """Je některá z obcí (kromě Prahy) do `km` od obce `center_kod`?"""
     pos = _pos_of()
@@ -201,7 +224,7 @@ def near(kody, center_kod, km):
     return bool(c) and any(k not in big and pos.get(k) and _km(pos[k], c) <= km for k in kody)
 
 
-def _nearest(group, sure_pts, pos, limit_km=60):
+def _nearest(group, sure_pts, pos, limit_km=25):
     """Obec stejného jména nejblíž ostatním (jednoznačným) obcím v textu."""
     if not sure_pts:
         return []
@@ -260,7 +283,8 @@ def matches(filter_: dict, rec_index: dict, text: str) -> bool:
 
     filter_ = {"sources": [..] | None, "obce": [kód..], "keywords": [..],
                "topics": [{"keywords": [..], "sources": [..],
-                           "okresy": [..] | "near": {"kod": .., "km": ..} (volitelné)}],
+                           "okresy": [..] | "near": {"kod": .., "km": ..},
+                           "title_only": true (volitelné)}],
                "mode": "or" | "and"}
 
     keywords platí ve všech zdrojích, topics jen ve svých zdrojích
@@ -275,6 +299,7 @@ def matches(filter_: dict, rec_index: dict, text: str) -> bool:
     if not obce_f and not kws and not topics:
         return True
     rec_obce = rec_index.get("obce") or []
+    title_kws = []
     rec_okresy = {_okres_of().get(k) for k in rec_obce}
     for t in topics:
         if rec_index["source"] not in (t.get("sources") or []):
@@ -283,10 +308,15 @@ def matches(filter_: dict, rec_index: dict, text: str) -> bool:
             continue          # téma vázané na území: záznam musí zmiňovat obec z těchto okresů
         if t.get("near") and not near(rec_obce, t["near"]["kod"], t["near"]["km"]):
             continue          # téma vázané na okolí: záznam musí zmiňovat obec v daném okruhu
-        kws += t.get("keywords") or []
+        if t.get("title_only"):   # jen v názvu (v textu bývá jen formální citace, např. ZÚR)
+            title_kws += t.get("keywords") or []
+        else:
+            kws += t.get("keywords") or []
     hit_obec = bool(obce_f & set(rec_index.get("obce") or []))
     hay = rec_index["title"] + "\n" + rec_index.get("category", "") + "\n" + (text or "")
     hit_kw = bool(find_keywords(hay, kws)) if kws else False
+    if not hit_kw and title_kws:
+        hit_kw = bool(find_keywords(rec_index["title"], title_kws))
     has_kw_side = bool(filter_.get("keywords") or topics)
     if filter_.get("mode") == "and" and obce_f and has_kw_side:
         return hit_obec and hit_kw

@@ -65,7 +65,8 @@ Vojkovice, Zlosyň, Újezdec, Úžice), ze všech zdrojů. K tomu témata
 v příslušných zdrojích, ale jen pokud záznam zmiňuje i obec do 25 km od Dřínova
 (Praha se nepočítá, objevuje se skoro v každé adrese):
 - D8 a D0: DESÚ a ŘSD,
-- ZÚR a přeložka: úřední desky krajů,
+- ZÚR a přeložka: úřední desky krajů, jen v názvu dokumentu (v textu bývá
+  jen formální citace „záměr není v rozporu se ZÚR“),
 - VRT: Správa železnic, CENIA, DESÚ.
 
 RS 4 (VRT Praha – Ústí n. L. – Drážďany) se bere bez omezení.
@@ -82,6 +83,9 @@ RS 4 (VRT Praha – Ústí n. L. – Drážďany) se bere bez omezení.
   „Umístění“. Obec mimo území se započítá jen s výslovným určením místa
   („k. ú. …“, „obec …“). DESÚ, zakázky SŽ a celostátní dotace působí po celé ČR.
 - Obce se rozpoznávají včetně běžného skloňování (Dřínov, Dřínově, Dřínovem).
+  Obec v poštovní adrese („277 45 Úžice“) se nepočítá – bývá to sídlo
+  účastníka, ne místo záměru. Katastrální území („k. ú. Záluží u Litvínova“)
+  se přiřadí obci, které patří (číselník `config/katastry.json` z RÚIAN).
   Jednoslovný název na začátku věty („Čistá dešťová kanalizace…“) nebo před
   číslem stránky („Stránka 1/5“) se nepočítá. U obcí stejného jména (Úžice,
   Dřínov, Čistá…) se vybere ta z okresu, kde leží ostatní zmíněné obce nebo kde

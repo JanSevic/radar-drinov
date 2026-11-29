@@ -105,21 +105,24 @@
   function activeKeywords(rec) {
     const kws = [...S.f.keywords];
     const recOkresy = new Set((rec.obce || []).map((k) => (S.obceByKod.get(k) || {}).okres));
+    const titleKws = [];
     for (const t of S.f.topics) {
       if (!(t.sources || []).includes(rec.source)) continue;
       if (t.okresy && t.okresy.length && !t.okresy.some((o) => recOkresy.has(o))) continue; // téma vázané na území
       if (t.near && !isNear(rec.obce || [], t.near.kod, t.near.km)) continue;                // téma vázané na okolí
+      if (t.title_only) { titleKws.push(...t.keywords); continue; }                          // jen v názvu
       kws.push(...t.keywords);
     }
-    return kws;
+    return { kws, titleKws };
   }
   function kwHits(rec) {
-    const kws = activeKeywords(rec);
-    if (!kws.length) return [];
+    const { kws, titleKws } = activeKeywords(rec);
+    const titleHits = titleKws.filter((k) => kwRx(k).test(rec.title || ""));
+    if (!kws.length) return titleHits;
     const month = (rec.published || "").slice(0, 7);
     const vocab = S.meta.vocabulary || [];
     const hay = `${rec.title}\n${rec.category || ""}\n${(S.fulltext[month] || {})[rec.id] || rec.snippet || ""}`;
-    return [...new Set(kws)].filter((k) => (vocab.includes(k) && (rec.kw || []).includes(k)) || kwRx(k).test(hay));
+    return [...new Set([...titleHits, ...kws.filter((k) => (vocab.includes(k) && (rec.kw || []).includes(k)) || kwRx(k).test(hay))])];
   }
 
   function fullText(rec) {
