@@ -43,7 +43,10 @@ def write(store, data_dir):
     items = []
     for r, _ in sieved(store):
         it = {k: r.get(k) for k in FIELDS if r.get(k) not in (None, "", [])}
-        if r.get("obce"):
+        if r["source"].startswith("dotace"):
+            # dotační výzvy nejsou místní: obce nalezené v textu (Česká republika, Praha jako sídlo) nic neříkají
+            it["uzemi"] = "území MAS Kralupsko" if r["source"] == "dotace_mas" else "celá ČR"
+        elif r.get("obce"):
             it["obce"] = _obce_names(r["obce"])
         it["docs"] = [d for d in (r.get("docs") or [])[:4] if d.get("url")]
         if r["source"].startswith(retention.EDESKY_PREFIXES) and it["docs"]:

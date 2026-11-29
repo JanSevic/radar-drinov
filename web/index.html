@@ -3,76 +3,76 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Radar obce Dřínov</title>
-<meta name="description" content="Úřední desky, záměry, zakázky a dotace, které se týkají obce Dřínov a okolí.">
+<title>Radar Dřínov</title>
+<meta name="description" content="Neoficiální přehled úředních desek a záměrů v okolí Dřínova a dotací, o které může obec žádat.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-  <div class="brand">
-    <span class="logo" aria-hidden="true">◎</span>
-    <div>
-      <h1>Radar obce Dřínov</h1>
-      <p class="sub">Úřední desky, záměry, zakázky a dotace týkající se Dřínova a okolí</p>
+  <div class="wrap">
+    <div class="top-row">
+      <div>
+        <h1>Radar Dřínov</h1>
+        <p class="sub">Neoficiální přehled úředních desek a záměrů v okolí Dřínova a dotací, o které může obec žádat</p>
+      </div>
+      <p class="lastrun" id="lastrun">Načítám…</p>
     </div>
+    <nav class="tabs" role="tablist" aria-label="Seznamy">
+      <button type="button" role="tab" id="tab-drinov" data-tab="drinov" aria-selected="true" aria-controls="results">Dřínov <span class="count" id="n-drinov"></span></button>
+      <button type="button" role="tab" id="tab-zamitnute" data-tab="zamitnute" aria-selected="false" aria-controls="results">Zamítnuté <span class="count" id="n-zamitnute"></span></button>
+    </nav>
   </div>
-  <div class="lastrun" id="lastrun">Načítám…</div>
 </header>
 
-<nav class="tabs" role="tablist" aria-label="Seznamy">
-  <button type="button" role="tab" id="tab-drinov" aria-controls="results" aria-selected="true" data-tab="drinov">Dřínov <span class="count" id="n-drinov"></span></button>
-  <button type="button" role="tab" id="tab-zamitnute" aria-controls="results" aria-selected="false" data-tab="zamitnute">Zamítnuté <span class="count" id="n-zamitnute"></span></button>
-</nav>
-
-<main class="layout">
-  <button type="button" class="ghost filters-toggle" id="filters-toggle" aria-controls="filters" aria-expanded="false">Filtry</button>
-  <aside class="filters" id="filters" aria-label="Filtry">
-    <section>
-      <h2>Hledat v názvu</h2>
-      <input type="search" id="q" placeholder="např. kanalizace, D8, rozhodnutí…" autocomplete="off">
-    </section>
-
-    <section>
-      <h2>Období zveřejnění</h2>
-      <div class="row2">
-        <label>od <input type="date" id="from"></label>
-        <label>do <input type="date" id="to"></label>
-      </div>
-      <div class="chips quick" id="quick-range">
-        <button type="button" data-days="7">7 dní</button>
-        <button type="button" data-days="30">30 dní</button>
-        <button type="button" data-days="90">90 dní</button>
-        <button type="button" data-days="0">vše</button>
-      </div>
-    </section>
-
-    <section>
-      <h2>Zdroje <button type="button" class="link" id="src-all">vše</button> <button type="button" class="link" id="src-none">nic</button></h2>
-      <div id="sources"></div>
-    </section>
-  </aside>
-
-  <section class="results" id="results" role="tabpanel" aria-labelledby="tab-drinov" aria-live="polite">
+<main class="content" id="results" role="tabpanel" aria-labelledby="tab-drinov">
+  <div class="wrap">
     <p class="intro" id="intro"></p>
-    <ol class="list" id="list"></ol>
-    <button type="button" class="ghost more" id="more" hidden>Zobrazit další</button>
-    <p class="empty" id="empty" hidden>Žádné záznamy neodpovídají filtru.</p>
-  </section>
+    <table class="grid">
+      <thead>
+        <tr class="heads">
+          <th class="c-date"><button type="button" class="sort" id="sort" aria-label="Řadit podle data zveřejnění">Zveřejněno <span class="arrow" id="arrow" aria-hidden="true">↓</span></button></th>
+          <th class="c-src">Zdroj</th>
+          <th class="c-title">Název a důvod</th>
+          <th class="c-obce">Obce</th>
+          <th class="c-stav">Stav</th>
+        </tr>
+        <tr class="filters">
+          <td class="c-date"><label class="sr" for="f-period">Období</label>
+            <select id="f-period"><option value="0">Celé období</option><option value="7">7 dní</option><option value="30">30 dní</option><option value="90">90 dní</option></select></td>
+          <td class="c-src"><label class="sr" for="f-src">Zdroj</label>
+            <select id="f-src"><option value="">Všechny zdroje</option></select></td>
+          <td class="c-title"><label class="search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+            <span class="sr">Hledat v názvu</span><input type="search" id="f-q" placeholder="Hledat v názvu" autocomplete="off"></label></td>
+          <td class="c-obce"><label class="sr" for="f-obec">Obec</label>
+            <input type="search" id="f-obec" placeholder="Obec" autocomplete="off"></td>
+          <td class="c-stav"><label class="sr" for="f-stav">Stav</label>
+            <select id="f-stav"></select></td>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p class="empty" id="empty" hidden>Filtru neodpovídá žádný záznam.</p>
+    <button type="button" class="more" id="more" hidden>Zobrazit další</button>
+  </div>
 </main>
 
 <footer class="foot">
-  <details>
-    <summary>Jak to funguje a stav zdrojů</summary>
-    <p>Každou noc ve 3:00 se stáhnou nové záznamy ze sledovaných zdrojů. Hrubé síto propustí vše, co by mohlo s Dřínovem souviset
-      (zmínka Dřínova nebo okolních obcí, velké stavby do 40 km, železnice, dotace…). Propuštěné záznamy pak posoudí jazykový model
-      a rozdělí je na <b>související</b>, <b>nejisté</b> (ověřit ručně) a <b>zamítnuté</b> (s důvodem). Záznamy, které model ještě neposoudil, jsou označené „neověřeno“.</p>
+  <div class="wrap">
+    <p><b>Neoficiální přehled.</b> Připravil Ing. Jan Ševic, zastupitel obce Dřínov. Nejde o oficiální stránky obce;
+      úřední deska obce je na <a href="https://drinov-melnicko.net/office/board">drinov-melnicko.net</a>.</p>
     <p>Přehled ukazuje jen název a odkaz na originál. Texty dokumentů se neukládají a záznam zmizí po skončení vyvěšení
       (u desek, které konec neuvádějí, 30 dní od vyvěšení).</p>
-    <table class="status" id="status"></table>
-  </details>
-  <p><b>Neoficiální přehled.</b> Připravil Ing. Jan Ševic, zastupitel obce Dřínov. Nejde o oficiální stránky obce;
-    úřední deska obce je na <a href="https://drinov-melnicko.net/office/board">drinov-melnicko.net</a>.
-    Nástroj nenahrazuje sledování úředních desek – skeny bez textu nemusí rozpoznat.</p>
+    <details>
+      <summary>Jak to funguje a stav zdrojů</summary>
+      <p>Každou noc ve 3:00 se stáhnou nové záznamy ze sledovaných zdrojů. Hrubé síto propustí vše, co by mohlo s Dřínovem
+        souviset (zmínka Dřínova nebo okolních obcí, velké stavby do 40 km, železnice, dotace…). Propuštěné záznamy pak posoudí
+        jazykový model: <b>souvisí</b>, <b>ověřit</b> ručně, nebo <b>zamítnuto</b> s důvodem. Dosud neposouzené jsou označené
+        „neověřeno“. Dotační výzvy jsou celostátní nebo krajské; do přehledu se dostanou ty, o které může malá obec žádat.</p>
+      <table class="status" id="status"></table>
+    </details>
+  </div>
 </footer>
 
 <script src="app.js"></script>
