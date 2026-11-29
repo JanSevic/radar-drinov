@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from . import matching, notify, textextract
+from . import feed, matching, notify, sieve, textextract
 from .sources import BY_ID, SOURCES
 from .store import Store
 
@@ -39,7 +39,7 @@ def vocabulary(subs):
     return sorted(w for w in words if w.strip())
 
 
-MATCHING_VERSION = 7   # zvýšit při změně rozpoznávání obcí / klíčových slov -> přeznačí uložená data
+MATCHING_VERSION = 8   # zvýšit při změně rozpoznávání obcí / klíčových slov -> přeznačí uložená data
 
 
 def tag_obce(source_id, title, category, text, obce_struct=()):
@@ -84,6 +84,7 @@ def retag(store, vocab):
             new = tag_obce(r["source"], r["title"], r.get("category", ""), text)
             r["obce"] = new
             r["kw"] = matching.find_keywords(f"{r['title']}\n{r.get('category', '')}\n{text}", vocab)
+            r["sieve"] = sieve.sieve(r, text)
             n += 1
     log.info("Přeznačeno %d uložených záznamů (verze pravidel %d)", n, MATCHING_VERSION)
 
@@ -128,25 +129,20 @@ def run(data_dir, only=None, send_email=True, backfill=None):
             idx["kw"] = matching.find_keywords(f"{rec.title}\n{rec.category}\n{rec.text}", vocab)
             idx["fetched"] = now.isoformat(timespec="minutes")
             idx["snippet"] = (rec.text or "")[:300]
+            idx["sieve"] = sieve.sieve(idx, rec.text)
             store.add(rec.published[:7], idx, rec.text)
-            if not baseline:
-                new_total.append((idx, rec.text))
+            if not baseline and idx["sieve"]:
+                new_total.append(idx)
         sst["last_ok"] = now.isoformat(timespec="minutes")
         sst["last_error"] = None
         sst["since"] = (date.today() - timedelta(days=3)).isoformat()
         sst["last_new"] = len(fresh)
 
-    # zařazení nových záznamů do odběrů
-    for sub in subs:
-        st = state["subs"].setdefault(sub["id"], {"pending": [], "last_sent": None})
-        have = {p["id"] for p in st["pending"]}
-        for idx, text in new_total:
-            if idx["id"] not in have and matching.matches(sub.get("filter", {}), idx, text):
-                st["pending"].append({k: idx.get(k) for k in
-                                      ("id", "source", "title", "url", "published", "category", "ref")})
-    names = {s["id"]: s["name"] for s in SOURCES}
-    if send_email:
-        notify.deliver(state, names, now)
+    # nové záznamy ze síta čekají na kontrolu přes LLM; do e-mailů je zařadí až collector.llm
+    cand = state.setdefault("notify_candidates", [])
+    have = {c["id"] for c in cand}
+    cand += [{k: idx.get(k) for k in ("id", "source", "title", "url", "published", "category", "ref")}
+             for idx in new_total if idx["id"] not in have]
 
     state["last_run"] = now.isoformat(timespec="minutes")
     store.flush()
@@ -162,7 +158,8 @@ def run(data_dir, only=None, send_email=True, backfill=None):
             "last_error": state["sources"].get(s["id"], {}).get("last_error"),
         } for s in SOURCES],
     })
-    log.info("Hotovo: %d nových záznamů k odběrům", len(new_total))
+    feed.write(store, data_dir)
+    log.info("Hotovo: %d nových záznamů prošlo sítem", len(new_total))
 
 
 def main():

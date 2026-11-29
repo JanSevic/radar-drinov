@@ -17,9 +17,13 @@ on:
         description: "Jednorázově doplnit historii od data (RRRR-MM-DD), prázdné = běžný sběr"
         type: string
         default: ""
+      llm_history:
+        description: "Kontrola přes Claude: kolik starších dosud nezkontrolovaných záznamů projít (0 = jen nové)"
+        type: string
+        default: "0"
   push:
     branches-ignore: [data]
-    paths: ["web/**", "config/presets.json", "config/obce.json"]   # změna webu -> nové nasazení
+    paths: ["web/**", "config/obce.json", "tools/build_site.sh"]   # změna webu -> nové nasazení
 
 permissions:
   contents: write
@@ -50,7 +54,9 @@ jobs:
     needs: gate
     if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: ${{ inputs.backfill_since != '' && 340 || 60 }}
+    timeout-minutes: ${{ (inputs.backfill_since != '' || (inputs.llm_history != '' && inputs.llm_history != '0')) && 340 || 90 }}
+    env:
+      HAS_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
     outputs:
       deploy: ${{ steps.flags.outputs.deploy }}
     steps:
@@ -84,8 +90,27 @@ jobs:
 
       - name: Sběr
         if: github.event_name != 'push'
+        run: |
+          ARGS=""
+          if [ -n "${{ inputs.backfill_since }}" ]; then ARGS="--backfill-since ${{ inputs.backfill_since }}"; fi
+          if [ "${{ steps.flags.outputs.dry }}" = "true" ]; then
+            python -m collector.main --data data --no-email $ARGS
+          else
+            python -m collector.main --data data $ARGS
+          fi
+
+      - name: Instalace Claude Code
+        if: github.event_name != 'push' && env.HAS_TOKEN == 'true'
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: Kontrola přes Claude a e-maily
+        if: github.event_name != 'push'
+        continue-on-error: true          # selhání kontroly nesmí zastavit uložení dat
         env:
-          # adresa webu do e-mailů; vlastní doménu lze nastavit proměnnou repozitáře SITE_URL
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_EFFORT: ${{ vars.LLM_EFFORT }}
+          LLM_HISTORY: ${{ inputs.llm_history || '0' }}
           SITE_URL: ${{ vars.SITE_URL || 'https://www.jansevic.cz/municipal-info-tracking/' }}
           SUBSCRIPTIONS_PRIVATE_KEY: ${{ secrets.SUBSCRIPTIONS_PRIVATE_KEY }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
@@ -95,12 +120,10 @@ jobs:
           SMTP_FROM: ${{ secrets.SMTP_FROM }}
           SMTP_SECURITY: ${{ secrets.SMTP_SECURITY }}
         run: |
-          ARGS=""
-          if [ -n "${{ inputs.backfill_since }}" ]; then ARGS="--backfill-since ${{ inputs.backfill_since }}"; fi
           if [ "${{ steps.flags.outputs.dry }}" = "true" ]; then
-            python -m collector.main --data data --no-email $ARGS
+            python -m collector.llm --data data --no-email
           else
-            python -m collector.main --data data $ARGS
+            python -m collector.llm --data data
           fi
 
       - name: Uložit data

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Obecní radar</title>
-<meta name="description" content="Přehled úředních desek a portálů s filtry a e-mailovými odběry.">
+<title>Radar obce Dřínov</title>
+<meta name="description" content="Úřední desky, záměry, zakázky a dotace, které se týkají obce Dřínov a okolí.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,22 +12,21 @@
   <div class="brand">
     <span class="logo" aria-hidden="true">◎</span>
     <div>
-      <h1>Obecní radar</h1>
-      <p class="sub">Úřední desky a portály na jednom místě</p>
+      <h1>Radar obce Dřínov</h1>
+      <p class="sub">Úřední desky, záměry, zakázky a dotace týkající se Dřínova a okolí</p>
     </div>
   </div>
   <div class="lastrun" id="lastrun">Načítám…</div>
 </header>
 
-<main class="layout">
-  <button type="button" class="ghost filters-toggle" id="filters-toggle" aria-controls="filters" aria-expanded="false">Filtry a předvolby</button>
-  <aside class="filters" id="filters" aria-label="Filtry">
-    <section>
-      <h2>Předvolba</h2>
-      <div class="presets" id="presets" role="radiogroup"></div>
-      <p class="hint" id="preset-desc"></p>
-    </section>
+<nav class="tabs" role="tablist" aria-label="Seznamy">
+  <button type="button" role="tab" id="tab-drinov" aria-controls="results" aria-selected="true" data-tab="drinov">Dřínov <span class="count" id="n-drinov"></span></button>
+  <button type="button" role="tab" id="tab-zamitnute" aria-controls="results" aria-selected="false" data-tab="zamitnute">Zamítnuté <span class="count" id="n-zamitnute"></span></button>
+</nav>
 
+<main class="layout">
+  <button type="button" class="ghost filters-toggle" id="filters-toggle" aria-controls="filters" aria-expanded="false">Filtry</button>
+  <aside class="filters" id="filters" aria-label="Filtry">
     <section>
       <h2>Hledat v názvu</h2>
       <input type="search" id="q" placeholder="např. kanalizace, D8, rozhodnutí…" autocomplete="off">
@@ -48,42 +47,13 @@
     </section>
 
     <section>
-      <h2>Obce</h2>
-      <div class="combo">
-        <input type="text" id="obec-input" placeholder="Přidat obec…" autocomplete="off" aria-autocomplete="list" aria-controls="obec-list">
-        <ul class="combo-list" id="obec-list" role="listbox" hidden></ul>
-      </div>
-      <div class="chips" id="obce-chips"></div>
-    </section>
-
-    <section>
-      <h2>Klíčová slova</h2>
-      <input type="text" id="kw-input" placeholder="Napište a stiskněte Enter" autocomplete="off">
-      <div class="chips" id="kw-chips"></div>
-      <div class="chips" id="topic-chips"></div>
-      <p class="hint">Hledá se v názvu i v textu příloh od začátku slova. Zkratky s velkými písmeny (VRT, D8) jen jako celé slovo. Témata s označením „jen …“ platí jen v uvedených zdrojích.</p>
-    </section>
-
-    <section id="mode-sec">
-      <h2>Kombinace</h2>
-      <label class="radio"><input type="radio" name="mode" value="or" checked> obec <b>nebo</b> klíčové slovo</label>
-      <label class="radio"><input type="radio" name="mode" value="and"> obec <b>a zároveň</b> klíčové slovo</label>
-    </section>
-
-    <section>
       <h2>Zdroje <button type="button" class="link" id="src-all">vše</button> <button type="button" class="link" id="src-none">nic</button></h2>
       <div id="sources"></div>
     </section>
   </aside>
 
-  <section class="results" aria-live="polite">
-    <div class="toolbar">
-      <div><strong id="count">0</strong> <span id="count-label">záznamů</span></div>
-      <div class="actions">
-        <button type="button" class="ghost" id="share">Kopírovat odkaz na filtr</button>
-        <button type="button" class="primary" id="subscribe">Odebírat e-mailem</button>
-      </div>
-    </div>
+  <section class="results" id="results" role="tabpanel" aria-labelledby="tab-drinov" aria-live="polite">
+    <p class="intro" id="intro"></p>
     <ol class="list" id="list"></ol>
     <button type="button" class="ghost more" id="more" hidden>Zobrazit další</button>
     <p class="empty" id="empty" hidden>Žádné záznamy neodpovídají filtru.</p>
@@ -92,40 +62,15 @@
 
 <footer class="foot">
   <details>
-    <summary>Stav zdrojů</summary>
+    <summary>Jak to funguje a stav zdrojů</summary>
+    <p>Každou noc ve 3:00 se stáhnou nové záznamy ze sledovaných zdrojů. Hrubé síto propustí vše, co by mohlo s Dřínovem souviset
+      (zmínka Dřínova nebo okolních obcí, velké stavby do 40 km, železnice, dotace…). Propuštěné záznamy pak posoudí jazykový model
+      a rozdělí je na <b>související</b>, <b>nejisté</b> (ověřit ručně) a <b>zamítnuté</b> (s důvodem). Záznamy, které model ještě neposoudil, jsou označené „neověřeno“.</p>
     <table class="status" id="status"></table>
   </details>
-  <p>Data se stahují automaticky několikrát denně. Nástroj nenahrazuje aktivní sledování úředních desek – skeny bez textu nemusí rozpoznat.</p>
+  <p>Nástroj nenahrazuje aktivní sledování úředních desek – skeny bez textu nemusí rozpoznat.</p>
 </footer>
 
-<dialog id="sub-dialog">
-  <form method="dialog" id="sub-form">
-    <h2>Odebírat e-mailem</h2>
-    <p class="hint">Do e-mailu budou chodit nové záznamy odpovídající aktuálnímu filtru (zdroje, obce, klíčová slova, kombinace). Období a hledání v názvu se do odběru nepřenáší.</p>
-    <label>Název odběru <input name="name" required placeholder="např. Dřínov – starosta"></label>
-    <label>E-mail <input name="email" type="email" required placeholder="obec@example.cz"></label>
-    <fieldset>
-      <legend>Frekvence</legend>
-      <label class="radio"><input type="radio" name="frequency" value="ihned"> ihned po nálezu</label>
-      <label class="radio"><input type="radio" name="frequency" value="denne" checked> denní souhrn (ráno)</label>
-      <label class="radio"><input type="radio" name="frequency" value="tydne"> týdenní souhrn (pondělí ráno)</label>
-    </fieldset>
-    <div class="sub-out" id="sub-out" hidden>
-      <p><b>Hotovo.</b> E-mail je zašifrovaný – ve veřejném repozitáři ho nikdo nepřečte. Zkopírujte položku a vložte ji do seznamu <code>subscriptions</code> v souboru <code>config/subscriptions.json</code>:</p>
-      <textarea id="sub-json" readonly rows="8"></textarea>
-      <div class="actions">
-        <button type="button" class="ghost" id="sub-copy">Zkopírovat</button>
-        <a class="button primary" id="sub-edit" target="_blank" rel="noopener">Otevřít soubor na GitHubu</a>
-      </div>
-    </div>
-    <div class="actions">
-      <button value="cancel" class="ghost" formnovalidate>Zavřít</button>
-      <button type="button" class="primary" id="sub-generate">Vytvořit odběr</button>
-    </div>
-  </form>
-</dialog>
-
-<div class="toast" id="toast" role="status" hidden></div>
 <script src="app.js"></script>
 </body>
 </html>

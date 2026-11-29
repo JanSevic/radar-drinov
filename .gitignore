@@ -4,3 +4,4 @@ __pycache__/
 /_site/
 *.pem
 !config/public_key.pem
+!config/*_ca_*.pem

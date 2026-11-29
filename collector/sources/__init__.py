@@ -5,15 +5,13 @@ status:
   "blokovano"  – web blokuje servery mimo ČR (GitHub Actions); viz README
   "pripravuje" – parser se připravuje
 """
-from . import cenia, desu, dotace, kralupy, ofn, sz_zakazky, uzsvm, watch
+from . import cenia, desu, dotace, edesky, kralupy, ofn, sz_zakazky, uzsvm, watch
 
 SOURCES = [
     # --- zdroje GovRadaru (PDF) ---
     {**desu.SOURCE, "fetch": desu.fetch, "status": "ok"},
     {**cenia.EIA, "fetch": cenia.fetch_eia, "status": "ok"},
-    {"id": "kraj_stc", "name": "Středočeský kraj – úřední deska", "group": "Kraje",
-     "url": "https://stredoceskykraj.cz/web/urad/uredni-deska", "govradar": True,
-     "fetch": None, "status": "blokovano", "uzemi": {"kraj": "Středočeský"}},
+    {**edesky.STC, "fetch": edesky.fetch_stc, "status": "ok"},
     {**ofn.UST, "fetch": ofn.fetch_ust, "status": "ok", "uzemi": {"kraj": "Ústecký"}},
     {**sz_zakazky.SOURCE, "fetch": sz_zakazky.fetch, "status": "ok"},
     # --- zdroje zmíněné v e-mailu GovRadaru, schválené navíc ---

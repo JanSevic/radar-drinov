@@ -1,4 +1,4 @@
 {
- "_navod": "Odběry e-mailem. Nový odběr vytvoříte na webu tlačítkem 'Odebírat e-mailem' – web vygeneruje položku se zašifrovaným e-mailem, kterou vložíte do pole subscriptions. frequency: ihned | denne | tydne",
+ "_navod": "Odběry e-mailem: chodí do nich záznamy pro Dřínov schválené kontrolou (souvisí, nejisté s příznakem). E-mail zašifrujte: python tools/encrypt_email.py adresa@example.cz. Položka: {\"id\": \"obec\", \"name\": \"Obec Dřínov\", \"frequency\": \"denne\", \"email\": \"enc:…\"}; frequency: ihned | denne | tydne",
  "subscriptions": []
 }

@@ -40,7 +40,8 @@ class Store:
 
     def save_state(self, st):
         out = {"sources": {}, "subs": st["subs"], "last_run": st.get("last_run"),
-               "matching_version": st.get("matching_version")}
+               "matching_version": st.get("matching_version"),
+               "notify_candidates": st.get("notify_candidates", [])}
         for k, s in st["sources"].items():
             out["sources"][k] = {**s, "known": sorted(s.get("known", []))}
         self._write("state.json", out)

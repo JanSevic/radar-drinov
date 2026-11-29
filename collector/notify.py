@@ -1,7 +1,8 @@
 """E-mailové odběry.
 
-Odběry jsou v config/subscriptions.json. E-mailová adresa je v něm zašifrovaná
-veřejným klíčem (RSA-OAEP/SHA-256, šifruje web při ukládání filtru);
+Odběry jsou v config/subscriptions.json (id, name, frequency, email). Chodí do nich
+záznamy pro Dřínov schválené kontrolou přes LLM (collector/llm.py).
+E-mailová adresa je zašifrovaná veřejným klíčem (RSA-OAEP/SHA-256, tools/encrypt_email.py);
 soukromý klíč je jen v GitHub Secrets (SUBSCRIPTIONS_PRIVATE_KEY).
 
 SMTP se nastavuje přes GitHub Secrets:
@@ -95,7 +96,7 @@ def _cz(iso):
 
 def render(sub, records, source_names):
     n = len(records)
-    subject = f"Obecní radar – {sub.get('name', 'odběr')}: {n} {'nový záznam' if n == 1 else 'nové záznamy' if n < 5 else 'nových záznamů'}"
+    subject = f"Radar Dřínov – {sub.get('name', 'odběr')}: {n} {'nový záznam' if n == 1 else 'nové záznamy' if n < 5 else 'nových záznamů'}"
     by_src = {}
     for r in records:
         by_src.setdefault(r["source"], []).append(r)
@@ -106,11 +107,14 @@ def render(sub, records, source_names):
         parts.append(f"<h3 style='margin:18px 0 6px;font:600 15px sans-serif'>{html.escape(name)} ({len(recs)})</h3><ul style='padding-left:18px;margin:0'>")
         for r in recs:
             meta = " · ".join(x for x in (_cz(r.get("published")), r.get("category"), r.get("ref")) if x)
-            lines.append(f"- {r['title']}\n  {meta}\n  {r['url']}")
-            parts.append(f"<li style='margin:0 0 8px;font:14px/1.4 sans-serif'><a href='{html.escape(r['url'])}'>{html.escape(r['title'])}</a>"
+            flag = r.get("flag")
+            lines.append(f"- {'[' + flag.upper() + '] ' if flag else ''}{r['title']}\n  {meta}\n  {r['url']}")
+            badge = (f"<span style='background:#fde68a;color:#78350f;border-radius:4px;padding:0 5px;font-size:12px'>"
+                     f"{html.escape(flag)}</span> ") if flag else ""
+            parts.append(f"<li style='margin:0 0 8px;font:14px/1.4 sans-serif'>{badge}<a href='{html.escape(r['url'])}'>{html.escape(r['title'])}</a>"
                          f"<br><span style='color:#666;font-size:12px'>{html.escape(meta)}</span></li>")
         parts.append("</ul>")
-    footer = f"\n\nFiltr a všechny záznamy: {SITE_URL}" if SITE_URL else ""
+    footer = f"\n\nVšechny záznamy: {SITE_URL}" if SITE_URL else ""
     text = f"Nové záznamy pro odběr „{sub.get('name')}“:\n" + "\n".join(lines) + footer
     html_body = (f"<div style='max-width:680px'><p style='font:14px sans-serif'>Nové záznamy pro odběr "
                  f"<b>{html.escape(sub.get('name', ''))}</b>:</p>{''.join(parts)}"

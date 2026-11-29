@@ -1,25 +1,65 @@
-# Obecní radar
+# Radar obce Dřínov
 
-Vlastní náhrada služby GovRadar. Sleduje úřední desky a portály a zobrazuje
-všechny záznamy na webu s filtry. Uložený filtr umí posílat novinky e-mailem.
-Běží zdarma na GitHubu: sběr dat obstarává GitHub Actions, web GitHub Pages.
+Vlastní náhrada služby GovRadar pro obec Dřínov (okres Mělník, ORP Kralupy n. Vlt.).
+Sleduje úřední desky a portály, vybere záznamy, které se Dřínova týkají, a posílá
+je e-mailem. Běží zdarma na GitHubu: sběr obstarává GitHub Actions, web GitHub Pages.
+Ke kontrole souvislosti se používá Claude přes předplatné.
 
 **Web:** https://www.jansevic.cz/municipal-info-tracking/
 (adresa `jansevic.github.io/municipal-info-tracking/` na něj přesměrovává).
 
 ## Jak to funguje
 
-1. Jednou denně ve 3:00 se spustí GitHub Action (`.github/workflows/radar.yml`) a stáhne
-   všechny zdroje. U nových záznamů přečte i text příloh (PDF, DOCX, ODT) a
-   rozpozná zmíněné obce: všech 1 144 obcí Středočeského kraje a obce
-   Podřipska v Ústeckém kraji.
-2. Data se uloží do větve `data` v tomto repozitáři a web se znovu nasadí.
-3. Web zobrazuje všechny záznamy s filtry: zdroj, obce, klíčová slova, období
-   a hledání v názvu. K dispozici jsou předvolby **Dřínov** a **Všechno**,
-   případně vlastní výběr.
-4. Tlačítko **Odebírat e-mailem** vytvoří z aktuálního filtru odběr. Odběr
-   pak dostává jen nové záznamy, které filtru odpovídají, a to ihned, jednou
-   denně, nebo jednou týdně.
+1. **Sběr.** Každý den ve 3:00 stáhne GitHub Action (`.github/workflows/radar.yml`) nové
+   záznamy ze všech zdrojů. U každého přečte i text příloh (PDF, DOCX, ODT) a rozpozná
+   zmíněné obce. Rozpoznává všech ~6 250 obcí ČR a zohledňuje skloňování, katastry
+   a obce stejného jména.
+2. **Hrubé síto** (`collector/sieve.py`). Propustí vše, co by mohlo s Dřínovem souviset,
+   i za cenu nesouvisejících záznamů. Zbytek zahodí.
+3. **Kontrola přes Claude** (`collector/llm.py`). Jazykový model posoudí každý záznam,
+   který prošel sítem, a vrátí jeden z verdiktů:
+   **souvisí**, **nejisté** (ověřit ručně), nebo **nesouvisí** s krátkým důvodem.
+   Zadání pro model je v `config/llm_prompt.md`, upravit ho můžete přímo tam.
+   Verdikty se ukládají do `verdicts.json` ve větvi `data`.
+4. **Web** má dvě záložky:
+   - **Dřínov**: související záznamy, nejisté s příznakem a dosud neověřené;
+   - **Zamítnuté**: záznamy, které model vyhodnotil jako nesouvisející, i s důvodem.
+
+   Filtrovat lze hledáním v názvu, obdobím a zdroji.
+5. **E-mail.** Chodí do něj nové související a nejisté záznamy. Bez kontroly
+   (chybí token) chodí všechno ze síta s označením „neověřeno“.
+
+### Hrubé síto – kdy záznam projde
+
+V tomto pořadí; první pravidlo, které platí, se uvede u záznamu na webu:
+
+- rozpoznaná obec předvolby Dřínov. To je Dřínov, sousedé katastrem (Hostín u Vojkovic,
+  Vojkovice, Zlosyň, Újezdec, Úžice), Kralupy nad Vltavou, Kozomín a Odolena Voda
+  (seznam je v `config/presets.json`);
+- jakýkoli záznam z úřední desky MěÚ Kralupy (ORP), každá dotační výzva a každá koncepce SEA;
+- volná zmínka těchto 9 obcí v textu v jakémkoli tvaru, včetně přídavných jmen
+  (kralupský, odolenovodský) a zkratek (Kralupy n. Vlt.);
+- obec do 15 km od Dřínova, rozpoznaná nebo jako volná zmínka jednoznačného
+  názvu či přídavného jména (nelahozeveský, mělnický);
+- DESÚ, CENIA EIA, ŘSD a deska SŽ: záměr s obcí do 40 km;
+- zakázky Správy železnic s obcí do 25 km; VRT RS 4 nebo tratě 072, 090, 092, 095, 096;
+- desky krajů a zakázky SŽ: obec do 40 km a téma velké stavby (D8, D0, VRT, ZÚR,
+  přeložka, vedení VVN/ZVN, těžba, skládky, spalovny, FVE, větrníky, logistika…);
+- ZÚR Středočeského kraje v názvu dokumentu;
+- nabídka ÚZSVM s obcí do 15 km.
+
+Praha se do vzdáleností nepočítá, protože se objevuje skoro v každé adrese.
+
+### Co model považuje za související
+
+Podrobně to popisuje `config/llm_prompt.md`, ve zkratce:
+
+1. území Dřínova a 8 okolních obcí;
+2. velké stavby a záměry s dopadem na okolí (D8, D0, VRT RS 4, tratě, vedení, těžba…);
+3. obec Dřínov je účastníkem řízení;
+4. dotace, o kterou může malá obec žádat.
+
+Zmínka jen v adrese, obec stejného jména jinde v ČR a vzdálené stavby se zamítnou.
 
 ## Sledované zdroje
 
@@ -27,12 +67,12 @@ Běží zdarma na GitHubu: sběr dat obstarává GitHub Actions, web GitHub Page
 |---|---|---|
 | DESÚ – úřední deska | ✅ | v GovRadaru |
 | CENIA – EIA záměry | ✅ | v GovRadaru; obce z údaje „Umístění“ záměru |
-| Středočeský kraj – úřední deska | ⛔ | v GovRadaru; **web blokuje servery mimo ČR**, viz níže |
+| Středočeský kraj – úřední deska | ✅ | v GovRadaru; přes RSS agregátoru **edesky.cz** (jen názvy, posledních 100 dokumentů). Web kraje blokuje servery mimo ČR |
 | Ústecký kraj – úřední deska | ✅ | v GovRadaru; otevřená data (OFN) |
 | Správa železnic – veřejné zakázky | ✅ | v GovRadaru; XML export profilu zadavatele |
 | ŘSD – úřední deska | ⛔ | **web blokuje servery mimo ČR** |
-| Správa železnic – úřední deska | 🔧 | chybějící certifikát na jejich serveru jsme doplnili (`config/geotrust_ev_rsa_ca_g2.pem`); firewall webu ale odmítá automatický přístup |
-| Ministerstvo dopravy – úřední deska | 🔧 | web je chráněný proti robotům, připravuje se |
+| Správa železnic – úřední deska | 🔧 | chybějící certifikát jsme doplnili (`config/geotrust_ev_rsa_ca_g2.pem`); firewall webu ale odmítá automatický přístup |
+| Ministerstvo dopravy – úřední deska | 🔧 | web je chráněný proti robotům |
 | CENIA – SEA koncepce | ✅ | |
 | MěÚ Kralupy n. Vlt. (ORP, stavební úřad) | ✅ | ORP pro Dřínov |
 | Státní pozemkový úřad – úřední deska | 🔧 | web SPÚ momentálně nefunguje (chyba 504) |
@@ -43,109 +83,61 @@ Běží zdarma na GitHubu: sběr dat obstarává GitHub Actions, web GitHub Page
 | MMR – národní dotace | ✅ | nové programy a výzvy |
 | Národní sportovní agentura | ✅ | investiční i neinvestiční výzvy |
 | MV/HZS – dotace pro jednotky hasičů obcí | ✅ | |
-| MAS Kralupsko – výzvy | ✅ | IROP, OP TAK a SZP (zemědělské a venkovské dotace pro území MAS) |
-| SZIF (zemědělství, venkov) | 🔧 | web technicky blokuje automatický přístup (ochrana F5); výzvy SZP pro území Dřínova pokrývá MAS Kralupsko |
-| SFDI (chodníky, cyklostezky) | 🔧 | server odmítá automatický přístup (403 podle pravidel serveru) |
+| MAS Kralupsko – výzvy | ✅ | IROP, OP TAK a SZP pro území MAS |
+| SZIF (zemědělství, venkov) | 🔧 | web blokuje automatický přístup (ochrana F5); výzvy SZP pro Dřínov pokrývá MAS Kralupsko |
+| SFDI (chodníky, cyklostezky) | 🔧 | server odmítá automatický přístup (403) |
 | ÚZSVM – nabídka majetku pro obce | ✅ | |
-
-Klíčová slova a oblasti GovRadaru (KD8) jsou přepsané v `config/govradar_kd8.json`.
-
-### Zdroje blokované pro GitHub
-
-Středočeský kraj a ŘSD nepovolují připojení ze zahraničních serverů, a GitHub
-Actions běží v USA. Možná řešení:
-1. **Self-hosted runner** (zdarma) na počítači nebo NASu, který stojí v ČR,
-   např. na obecním úřadě. Tyto dva zdroje by pak sbíral on.
-2. Malý český VPS (zhruba 100 Kč/měsíc) jako self-hosted runner.
-
-## Předvolba Dřínov
-
-Záznamy, které zmiňují Dřínov nebo obce sousedící katastrem (Hostín u Vojkovic,
-Vojkovice, Zlosyň, Újezdec, Úžice), ze všech zdrojů. K tomu témata
-v příslušných zdrojích, ale jen pokud záznam zmiňuje i obec do 25 km od Dřínova
-(Praha se nepočítá, objevuje se skoro v každé adrese):
-- D8 a D0: DESÚ a ŘSD,
-- ZÚR a přeložka: úřední desky krajů, jen v názvu dokumentu (v textu bývá
-  jen formální citace „záměr není v rozporu se ZÚR“),
-- VRT: Správa železnic, CENIA, DESÚ.
-
-RS 4 (VRT Praha – Ústí n. L. – Drážďany) se bere bez omezení.
-
-## Pravidla vyhledávání (web i e-mail se řídí stejnými)
-
-- Klíčové slovo musí začínat na začátku slova („transevropsk“ najde „transevropské“).
-- Slovo psané malými písmeny se hledá bez ohledu na velikost písmen.
-- Slovo s velkým písmenem (zkratky VRT, ZÚR, D8) rozlišuje velikost písmen.
-  Zkratka do 4 znaků se hledá jen jako celé slovo, takže „VRT“ nenajde „vrtaček“.
-- Obce se rozpoznávají s ohledem na to, kde zdroj působí:
-  MěÚ Kralupy a MAS Kralupsko jen obce ORP Kralupy n. Vlt., kraje jen obce
-  daného kraje, ÚZSVM jen obce okresu nabídky, CENIA jen strukturovaný údaj
-  „Umístění“. Obec mimo území se započítá jen s výslovným určením místa
-  („k. ú. …“, „obec …“). DESÚ, zakázky SŽ a celostátní dotace působí po celé ČR.
-- Obce se rozpoznávají včetně běžného skloňování (Dřínov, Dřínově, Dřínovem).
-  Obec v poštovní adrese („277 45 Úžice“) se nepočítá – bývá to sídlo
-  účastníka, ne místo záměru. Katastrální území („k. ú. Záluží u Litvínova“)
-  se přiřadí obci, které patří (číselník `config/katastry.json` z RÚIAN).
-  Jednoslovný název na začátku věty („Čistá dešťová kanalizace…“) nebo před
-  číslem stránky („Stránka 1/5“) se nepočítá. U obcí stejného jména (Úžice,
-  Dřínov, Čistá…) se vybere ta z okresu, kde leží ostatní zmíněné obce nebo kde
-  zdroj působí, případně nejblíž ostatním obcím v textu (číselník obsahuje
-  všech ~6 250 obcí ČR). Když nejde rozhodnout, obec se nezapočítá. Obec uvnitř delšího názvu („Vojkovice“ v „Hostín u Vojkovic“)
-  se nepočítá. Občasná falešná shoda je přesto možná.
-- Skeny bez textové vrstvy se prohledat nedají. Záznam se pak označí štítkem
-  „příloha bez textu“.
 
 ## Nastavení (jednorázově)
 
 1. **GitHub Pages:** Settings → Pages → Source: *GitHub Actions*.
-2. **Klíč pro šifrování e-mailů:** Settings → Secrets and variables → Actions →
-   *New repository secret* `SUBSCRIPTIONS_PRIVATE_KEY`. Vložte do něj celý
-   obsah soukromého klíče, včetně řádků `-----BEGIN/END PRIVATE KEY-----`.
-   Veřejný klíč je v `config/public_key.pem`. Nový pár vytvoří příkaz
-   `python tools/generate_keys.py klic.pem`, starší odběry pak ale přestanou
-   jít dešifrovat.
-3. **SMTP**, tedy odkud se e-maily posílají: secrets `SMTP_HOST`, `SMTP_PORT`
+2. **Token pro Claude:** na svém počítači spusťte `claude setup-token`. Vznikne
+   dlouhodobý token pro vaše předplatné Claude. Uložte ho do Settings → Secrets and
+   variables → Actions → *New repository secret* jako `CLAUDE_CODE_OAUTH_TOKEN`.
+   Bez tokenu web i e-maily fungují dál, jen bez kontroly (záznamy jsou „neověřeno“).
+   Model a úsilí se dají změnit proměnnými repozitáře (záložka *Variables*):
+   `LLM_MODEL` (výchozí `sonnet`) a `LLM_EFFORT` (výchozí `high`).
+3. **Klíč pro šifrování e-mailů:** secret `SUBSCRIPTIONS_PRIVATE_KEY` s celým obsahem
+   soukromého klíče, včetně řádků `-----BEGIN/END PRIVATE KEY-----`. Veřejný klíč je
+   v `config/public_key.pem`. Nový pár vytvoří `python tools/generate_keys.py klic.pem`;
+   dosavadní odběry pak ale přestanou jít dešifrovat.
+4. **SMTP**, tedy odkud se e-maily posílají: secrets `SMTP_HOST`, `SMTP_PORT`
    (výchozí 587), `SMTP_USER`, `SMTP_PASSWORD`, `SMTP_FROM` a volitelně
    `SMTP_SECURITY` (`starttls` jako výchozí, `ssl` nebo `none`).
-4. První sběr: Actions → *Obecní radar – sběr a web* → *Run workflow*. Jinak
-   proběhne sám následující den ve 3:00.
 
 ## Přidání e-mailového odběru
 
-1. Na webu nastavte filtr a klikněte na **Odebírat e-mailem**.
-2. Vyplňte název, e-mail a frekvenci. Web e-mail zašifruje veřejným klíčem,
-   takže ve veřejném repozitáři zůstane nečitelný.
-3. Vygenerovanou položku vložte do pole `subscriptions` v `config/subscriptions.json`.
-   Odkaz „Otevřít soubor na GitHubu“ vás přesměruje přímo do editoru.
+1. Zašifrujte adresu: `python tools/encrypt_email.py starosta@example.cz`.
+   Ve veřejném repozitáři pak zůstane nečitelná.
+2. Do pole `subscriptions` v `config/subscriptions.json` přidejte položku:
+   `{"id": "starosta", "name": "Obec Dřínov", "frequency": "denne", "email": "enc:…"}`.
+   Pole `frequency` může být `ihned`, `denne`, nebo `tydne` (v pondělí).
 
-Odběr pošle jen záznamy, které přibudou po jeho vytvoření. Sběr běží jednou
-denně ve 3:07, takže „ihned“ i „denně“ chodí hned po něm a týdenní souhrn
-v pondělí ráno. GitHub plánované běhy při vytížení odkládá, takže běh může
-proběhnout i o několik hodin později. Když nic nového není, e-mail se nepošle.
+Sběr běží jednou denně kolem 3:07, takže „ihned“ i „denně“ chodí hned po něm.
+GitHub plánované běhy při vytížení odkládá, takže běh může proběhnout i o několik
+hodin později. Když nic nového není, e-mail se nepošle.
 
-## Doplnění historie
+## Ruční spuštění a historie
 
-Běžný sběr bere jen novinky. Historii lze jednorázově doplnit:
-Actions → *Obecní radar – sběr a web* → *Run workflow* → do pole
-„Jednorázově doplnit historii od data“ zadejte např. `2025-11-29`.
-DESÚ se doplní z archivu, CENIA, Ústecký kraj a zakázky SŽ za zadané období,
-ÚZSVM všechny aktuální nabídky. Doplněné záznamy se e-mailem neposílají.
-Běh může trvat několik hodin.
+Actions → *Obecní radar – sběr a web* → *Run workflow*:
+
+- **Zkušební běh:** nic se neuloží, neodešle ani nenasadí.
+- **Doplnit historii od data** (např. `2025-11-29`): DESÚ z archivu, CENIA,
+  Ústecký kraj a zakázky SŽ za zadané období, ÚZSVM všechny aktuální nabídky.
+  Doplněné záznamy se e-mailem neposílají.
+- **Kontrola přes Claude – kolik starších záznamů:** běžně se kontrolují jen nové
+  záznamy. Starší, dosud nezkontrolované záznamy projdou kontrolou až tady, a to po
+  zadaném počtu (od nejnovějších). Při změně `config/llm_prompt.md` se dají starší
+  záznamy stejně tak zkontrolovat znovu.
 
 ## Lokální spuštění
 
 ```bash
 pip install -r requirements.txt
-python -m collector.main --data data --no-email
+python -m collector.main --data data
+LLM_LOCAL=1 python -m collector.llm --data data --no-email   # s přihlášeným `claude`
 tools/build_site.sh data _site && python -m http.server -d _site 8000
 ```
 
 Číselník obcí a sousedů Dřínova z RÚIAN se obnoví příkazem
 `python tools/build_municipalities.py`.
-
-## Plán
-
-- **Fáze 2 (hotovo):** zdroje GovRadaru a schválené zdroje navíc; rozpoznávání
-  všech obcí Středočeského kraje.
-- **Fáze 3:** úřední desky obcí kraje. Začne se obcemi, které publikují desku
-  jako otevřená data (OFN). Parser `collector/sources/ofn.py` je na to připravený.
