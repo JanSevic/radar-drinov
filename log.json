@@ -1,0 +1,10740 @@
+[
+{
+"id": "kralupy:13579",
+"datum": "2026-11-18",
+"zdroj": "kralupy",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "nesouvisi",
+"nazev": "Oznámení o zahájení řízení - ZŠ Kralupy nad Vltavou - pro II. stupeň, ul. Cesta Brigádníků č.p. 693 k.ú. Lobeček"
+},
+{
+"id": "kralupy:13577",
+"datum": "2026-11-16",
+"zdroj": "kralupy",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "nesouvisi",
+"nazev": "OOP - Stanovení přechodné úpravy provozu: \"KRALUPSKÝ ADVENT 2026\""
+},
+{
+"id": "kralupy:13576",
+"datum": "2026-11-16",
+"zdroj": "kralupy",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "nesouvisi",
+"nazev": "OOP - Dočasný zákaz zastavení: \"KRALUPSKÝ ADVENT 2026\""
+},
+{
+"id": "kralupy:13575",
+"datum": "2026-11-13",
+"zdroj": "kralupy",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "nesouvisi",
+"nazev": "VŘ strážník Městské policie Kralupy nad Vltavou pověřený nutnou administrativou"
+},
+{
+"id": "kralupy:13574",
+"datum": "2026-11-13",
+"zdroj": "kralupy",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "nesouvisi",
+"nazev": "VŘ na strážníka Městské policie Kralupy nad Vltavou"
+},
+{
+"id": "kraj_ust:https://www.kr-ustecky.cz/4677479",
+"datum": "2026-11-13",
+"zdroj": "kraj_ust",
+"obce": [
+"Litoměřice",
+"Lovosice",
+"Chomutov"
+],
+"sito": "tema_do_40km",
+"verdikt": "nesouvisi",
+"nazev": "Opatření obecné povahy - stanovení přechodné úpravy provozu na pozemních komunikacích - silnici I. třídy č. I/15 v obci Lovosice, okr. Litoměřice"
+},
+{
+"id": "desu:11631",
+"datum": "2026-11-13",
+"zdroj": "desu",
+"obce": [
+"Nosálov",
+"Lochenice",
+"Hradec Králové",
+"Smiřice",
+"Česká",
+"Čechy",
+"Holešov",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "nesouvisi",
+"nazev": "usnesení - ustanovení opatrovníka ex. zást. p. IES REAL: Dobývací prostor Smiřice č. 3046800"
+},
+{
+"id": "desu:11630",
+"datum": "2026-11-13",
+"zdroj": "desu",
+"obce": [
+"Úholičky",
+"Trnová",
+"Měchenice",
+"Pohoří",
+"Svinaře",
+"Rokytá",
+"Veselé",
+"Přílepy"
+],
+"sito": "text_obce_drinova",
+"verdikt": "nesouvisi",
+"nazev": "Vyrozumění o zahájení řízení o povolení záměru stanoviska (dráhy): RTT Revoluční – Na Poříčí, část 2"
+},
+{
+"id": "kralupy:13567",
+"datum": "2026-11-12",
+"zdroj": "kralupy",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "kralupy:13566",
+"datum": "2026-11-12",
+"zdroj": "kralupy",
+"obce": [
+"Veltrusy",
+"Nová Ves",
+"Kralupy nad Vltavou",
+"Nelahozeves"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "kralupy:13563",
+"datum": "2026-11-12",
+"zdroj": "kralupy",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11626",
+"datum": "2026-11-12",
+"zdroj": "desu",
+"obce": [
+"Květnice",
+"Ústí nad Labem",
+"Kobyly",
+"Radčice",
+"Nové Město",
+"Sadová",
+"Čížová",
+"Hradiště"
+],
+"sito": "zamer_do_40km",
+"verdikt": "nesouvisi",
+"nazev": "usnesení:  I/55 obchvat Břeclav"
+},
+{
+"id": "kralupy:13560",
+"datum": "2026-11-11",
+"zdroj": "kralupy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "kralupy:13559",
+"datum": "2026-11-11",
+"zdroj": "kralupy",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "nesouvisi",
+"nazev": "VŘ strážník Městské policie Kralupy nad Vltavou"
+},
+{
+"id": "kraj_ust:https://www.kr-ustecky.cz/4671412",
+"datum": "2026-11-11",
+"zdroj": "kraj_ust",
+"obce": [
+"Slatina",
+"Siřejovice",
+"Čížkovice",
+"Litoměřice",
+"Lovosice"
+],
+"sito": "tema_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11623",
+"datum": "2026-11-11",
+"zdroj": "desu",
+"obce": [
+"Vrátno",
+"Bezděkov",
+"Plzeň",
+"Kolová",
+"Česká",
+"Ostrava",
+"Karviná"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "kralupy:13556",
+"datum": "2026-11-10",
+"zdroj": "kralupy",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "kralupy:13554",
+"datum": "2026-11-10",
+"zdroj": "kralupy",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "kralupy:13550",
+"datum": "2026-11-09",
+"zdroj": "kralupy",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "kralupy:13547",
+"datum": "2026-11-09",
+"zdroj": "kralupy",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "kralupy:13546",
+"datum": "2026-11-09",
+"zdroj": "kralupy",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "kralupy:13545",
+"datum": "2026-11-09",
+"zdroj": "kralupy",
+"obce": [
+"Kralupy nad Vltavou",
+"Nelahozeves"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "kralupy:13544",
+"datum": "2026-11-09",
+"zdroj": "kralupy",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "kralupy:13543",
+"datum": "2026-11-09",
+"zdroj": "kralupy",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "kraj_ust:https://www.kr-ustecky.cz/4665674",
+"datum": "2026-11-09",
+"zdroj": "kraj_ust",
+"obce": [
+"Mlékojedy",
+"Litoměřice",
+"Řehlovice",
+"Bystřany",
+"Teplice",
+"Chomutov"
+],
+"sito": "tema_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11612",
+"datum": "2026-11-09",
+"zdroj": "desu",
+"obce": [
+"Lysá nad Labem",
+"Poříčany",
+"Hořany",
+"Sadská",
+"Zvěřínek",
+"Nymburk",
+"Hořátev",
+"Děčín"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11601",
+"datum": "2026-11-06",
+"zdroj": "desu",
+"obce": [
+"Trnovany",
+"Břežany I",
+"Žatec",
+"Nové Sedlo",
+"Chbany",
+"Plzeň",
+"Česká",
+"Holešov"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:38406224",
+"datum": "2026-11-04",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "nesouvisi",
+"nazev": "Rozpočtové opatření č.4/2026"
+},
+{
+"id": "desu:11592",
+"datum": "2026-11-03",
+"zdroj": "desu",
+"obce": [
+"Tuchoměřice",
+"Kněževes",
+"Hostivice",
+"Kolová",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:38327864",
+"datum": "2026-11-03",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice"
+],
+"sito": "obce_drinova",
+"verdikt": "nesouvisi",
+"nazev": "Informace o konání ustavujícího zasedání nově zvoleného zastupitelstva obce Vojkovice dne 10.11.26 od 18 hodin"
+},
+{
+"id": "deska_ujezdec:38289422",
+"datum": "2026-11-03",
+"zdroj": "deska_ujezdec",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "nesouvisi",
+"nazev": "Schválený rozpočet na rok 2022"
+},
+{
+"id": "deska_ujezdec:38289419",
+"datum": "2026-11-03",
+"zdroj": "deska_ujezdec",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "nesouvisi",
+"nazev": "Účetní výkazy za rok 2019"
+},
+{
+"id": "deska_nelahozeves:38250842",
+"datum": "2026-11-02",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Veltrusy",
+"Nová Ves",
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Sazená",
+"Ledčice",
+"Mělník",
+"Mnetěš"
+],
+"sito": "obce_drinova",
+"verdikt": "nesouvisi",
+"nazev": "Rozhodnutí - II/608 Rekonstrukce silnice -II etapa, km 14,800-26,600 -prodlužuje k žádosti stavebníka Krajské správy a údržby silnic Středočeského kraje, p.o. - platnost společného povolení"
+},
+{
+"id": "deska_nelahozeves:38250841",
+"datum": "2026-11-02",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "nesouvisi",
+"nazev": "Záměr obce pronajmout obecní byt o velikosti 1+KK s výměrou 54,90 m2"
+},
+{
+"id": "kralupy:13528",
+"datum": "2026-10-30",
+"zdroj": "kralupy",
+"obce": [
+"Kozomín",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "souvisi",
+"nazev": "OOP - Návrh stanovení místní úpravy provozu: Žádost o stanovení místní úpravy provozu na pozemních k"
+},
+{
+"id": "deska_ujezdec:37870256",
+"datum": "2026-10-29",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:37882145",
+"datum": "2026-10-29",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "kralupy:13526",
+"datum": "2026-10-27",
+"zdroj": "kralupy",
+"obce": [
+"Kozomín",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:37662299",
+"datum": "2026-10-27",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice",
+"Všestudy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:37702676",
+"datum": "2026-10-27",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "kralupy:13523",
+"datum": "2026-10-26",
+"zdroj": "kralupy",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "kralupy:13522",
+"datum": "2026-10-26",
+"zdroj": "kralupy",
+"obce": [
+"Úžice",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "kralupy:13521",
+"datum": "2026-10-26",
+"zdroj": "kralupy",
+"obce": [
+"Úžice",
+"Chvatěruby",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:37639923",
+"datum": "2026-10-26",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Veltrusy",
+"Nová Ves",
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:37635708",
+"datum": "2026-10-26",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:37613705",
+"datum": "2026-10-26",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:37425242",
+"datum": "2026-10-24",
+"zdroj": "deska_zlosyn",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:37394895",
+"datum": "2026-10-24",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:37394894",
+"datum": "2026-10-24",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11577",
+"datum": "2026-10-22",
+"zdroj": "desu",
+"obce": [
+"Hradečno",
+"Děčín",
+"Loučky",
+"Hradec Králové",
+"Jabloňov",
+"Zábřeh",
+"Česká",
+"Loučka"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:37282852",
+"datum": "2026-10-22",
+"zdroj": "deska_drinov",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11571",
+"datum": "2026-10-21",
+"zdroj": "desu",
+"obce": [
+"Zlatá",
+"Okrouhlička",
+"Hejná",
+"Šlapanov"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11562",
+"datum": "2026-10-21",
+"zdroj": "desu",
+"obce": [
+"Žilina",
+"Březová-Oleško",
+"Ústí nad Labem",
+"Děčín",
+"Jičín",
+"Místo",
+"Frýdlant",
+"Krásno"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11555",
+"datum": "2026-10-21",
+"zdroj": "desu",
+"obce": [
+"Štětí",
+"Česká Lípa",
+"Ralsko",
+"Mimoň",
+"Brniště",
+"Velký Valtinov",
+"Děčín",
+"Jablonné v Podještědí"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:37167198",
+"datum": "2026-10-21",
+"zdroj": "deska_kozomin",
+"obce": [
+"Klecany"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:37143622",
+"datum": "2026-10-21",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Veltrusy"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:37143621",
+"datum": "2026-10-21",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:37143620",
+"datum": "2026-10-21",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:37143619",
+"datum": "2026-10-21",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:37143618",
+"datum": "2026-10-21",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:37143617",
+"datum": "2026-10-21",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:37059540",
+"datum": "2026-10-20",
+"zdroj": "deska_kozomin",
+"obce": [
+"Mělník"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:36994661",
+"datum": "2026-10-19",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:36994658",
+"datum": "2026-10-19",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:36994657",
+"datum": "2026-10-19",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:36941292",
+"datum": "2026-10-18",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:36568997",
+"datum": "2026-10-14",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:36568996",
+"datum": "2026-10-14",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:36605365",
+"datum": "2026-10-14",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:36605363",
+"datum": "2026-10-14",
+"zdroj": "deska_kozomin",
+"obce": [
+"Zlosyň",
+"Kozomín",
+"Chvatěruby",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11539",
+"datum": "2026-10-13",
+"zdroj": "desu",
+"obce": [
+"Poděbrady",
+"Václavy",
+"Kařez",
+"Březina",
+"Loučky",
+"Jičín",
+"Radim",
+"Nové Město"
+],
+"sito": "text_obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:36435016",
+"datum": "2026-10-13",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:36409118",
+"datum": "2026-10-12",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:36395199",
+"datum": "2026-10-12",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:36289034",
+"datum": "2026-10-11",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:36285178",
+"datum": "2026-10-11",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:36253559",
+"datum": "2026-10-10",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:36031192",
+"datum": "2026-10-08",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:36031191",
+"datum": "2026-10-08",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:36031190",
+"datum": "2026-10-08",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:36031189",
+"datum": "2026-10-08",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:36031188",
+"datum": "2026-10-08",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Kozomín",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:36031187",
+"datum": "2026-10-08",
+"zdroj": "deska_uzice",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:36031186",
+"datum": "2026-10-08",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Újezdec",
+"Chlumín",
+"Odolena Voda",
+"Veliká Ves",
+"Obříství",
+"Předboj",
+"Neratovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:36031185",
+"datum": "2026-10-08",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:36031184",
+"datum": "2026-10-08",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:36031183",
+"datum": "2026-10-08",
+"zdroj": "deska_uzice",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:36031182",
+"datum": "2026-10-08",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:36031181",
+"datum": "2026-10-08",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Chvatěruby",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:36031180",
+"datum": "2026-10-08",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:36031179",
+"datum": "2026-10-08",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:36031178",
+"datum": "2026-10-08",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Zlosyň",
+"Chvatěruby",
+"Vodochody",
+"Mělník",
+"Černuc"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:36055140",
+"datum": "2026-10-08",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:36070817",
+"datum": "2026-10-08",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:36070816",
+"datum": "2026-10-08",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:36070815",
+"datum": "2026-10-08",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov",
+"Odolena Voda",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:36070813",
+"datum": "2026-10-08",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:36070811",
+"datum": "2026-10-08",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:36070810",
+"datum": "2026-10-08",
+"zdroj": "deska_drinov",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:36070809",
+"datum": "2026-10-08",
+"zdroj": "deska_drinov",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:36070808",
+"datum": "2026-10-08",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov",
+"Úžice",
+"Zlosyň",
+"Zálezlice",
+"Lužec nad Vltavou",
+"Kralupy nad Vltavou",
+"Lhota"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:36070807",
+"datum": "2026-10-08",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:36070806",
+"datum": "2026-10-08",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:35988331",
+"datum": "2026-10-07",
+"zdroj": "deska_vojkovice",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:35929705",
+"datum": "2026-10-07",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Nová Ves",
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník",
+"Lobeč"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:35969536",
+"datum": "2026-10-07",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:35916350",
+"datum": "2026-10-06",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Veltrusy",
+"Nová Ves",
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník",
+"Lobeč"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:35912663",
+"datum": "2026-10-06",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:35794975",
+"datum": "2026-10-05",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:35794937",
+"datum": "2026-10-05",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:35434639",
+"datum": "2026-10-01",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Chvatěruby"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "uzsvm:165315",
+"datum": "2026-09-30",
+"zdroj": "uzsvm",
+"obce": [
+"Roztoky"
+],
+"sito": "obec_do_15km",
+"verdikt": "nesouvisi",
+"nazev": "id 1/8  na k.ú. Roztoky u Prahy 1918/3 nabídka ÚSC"
+},
+{
+"id": "desu:11514",
+"datum": "2026-09-30",
+"zdroj": "desu",
+"obce": [
+"Brňany",
+"Slunečná",
+"Václavy",
+"Nové Město",
+"Rašín",
+"Sadová",
+"Jaroslav",
+"Polná"
+],
+"sito": "text_okoli_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:35410893",
+"datum": "2026-09-30",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:35380604",
+"datum": "2026-09-30",
+"zdroj": "deska_kozomin",
+"obce": [
+"Úžice",
+"Zlosyň",
+"Kozomín",
+"Postřižín",
+"Veltrusy",
+"Odolena Voda",
+"Chvatěruby",
+"Zlončice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:34987351",
+"datum": "2026-09-25",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11513",
+"datum": "2026-09-24",
+"zdroj": "desu",
+"obce": [
+"Kounice",
+"Nové Město",
+"Kamenný Újezd",
+"Plzeň",
+"Nýřany",
+"Kbelany",
+"Blatnice",
+"Rochlov"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:34872276",
+"datum": "2026-09-24",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Zlosyň",
+"Vojkovice",
+"Všestudy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:34866929",
+"datum": "2026-09-24",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:34866928",
+"datum": "2026-09-24",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:34907320",
+"datum": "2026-09-24",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Veltrusy",
+"Nová Ves",
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11510",
+"datum": "2026-09-23",
+"zdroj": "desu",
+"obce": [
+"Zlatá",
+"Mladá Boleslav",
+"Děčín",
+"Příbram",
+"Pěnčín",
+"Nová Ves nad Popelkou",
+"Nové Město",
+"Jaroslav"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:34785941",
+"datum": "2026-09-23",
+"zdroj": "deska_ujezdec",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:34853598",
+"datum": "2026-09-23",
+"zdroj": "deska_nelahozeves",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:34849636",
+"datum": "2026-09-23",
+"zdroj": "deska_kozomin",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:34849634",
+"datum": "2026-09-23",
+"zdroj": "deska_kozomin",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11504",
+"datum": "2026-09-22",
+"zdroj": "desu",
+"obce": [
+"Žilina",
+"Václavy",
+"Nové Město",
+"Jaroslav",
+"Česká",
+"Brno",
+"Miroslav",
+"Prostějov"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:34765477",
+"datum": "2026-09-22",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:34765476",
+"datum": "2026-09-22",
+"zdroj": "deska_vojkovice",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:34765474",
+"datum": "2026-09-22",
+"zdroj": "deska_vojkovice",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:34711970",
+"datum": "2026-09-22",
+"zdroj": "deska_vojkovice",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:34760124",
+"datum": "2026-09-22",
+"zdroj": "deska_veltrusy",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:34760123",
+"datum": "2026-09-22",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:34760122",
+"datum": "2026-09-22",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:34760121",
+"datum": "2026-09-22",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:34760120",
+"datum": "2026-09-22",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Hostín u Vojkovic",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:34760119",
+"datum": "2026-09-22",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Hostín u Vojkovic",
+"Veltrusy",
+"Odolena Voda",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:34760118",
+"datum": "2026-09-22",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Vojkovice",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11502",
+"datum": "2026-09-21",
+"zdroj": "desu",
+"obce": [
+"Nosálov",
+"Lochenice",
+"Hradec Králové",
+"Smiřice",
+"Čechy",
+"Holešov",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11501",
+"datum": "2026-09-21",
+"zdroj": "desu",
+"obce": [
+"Nové Dvory",
+"Kamýk",
+"Staré Hobzí",
+"Česká",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:34665788",
+"datum": "2026-09-21",
+"zdroj": "deska_zlosyn",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:34658530",
+"datum": "2026-09-21",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:34678299",
+"datum": "2026-09-21",
+"zdroj": "deska_ujezdec",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:34693088",
+"datum": "2026-09-21",
+"zdroj": "deska_nelahozeves",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:34693087",
+"datum": "2026-09-21",
+"zdroj": "deska_nelahozeves",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:34693086",
+"datum": "2026-09-21",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:34428699",
+"datum": "2026-09-18",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:34275293",
+"datum": "2026-09-16",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves",
+"Mělník"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:34271625",
+"datum": "2026-09-16",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Kralupy nad Vltavou",
+"Lobeč"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:34182880",
+"datum": "2026-09-15",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:34165732",
+"datum": "2026-09-15",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:34165731",
+"datum": "2026-09-15",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:33822452",
+"datum": "2026-09-11",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:33822451",
+"datum": "2026-09-11",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:33822450",
+"datum": "2026-09-11",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice",
+"Všestudy",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:33817124",
+"datum": "2026-09-11",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Vojkovice",
+"Všestudy",
+"Veltrusy",
+"Odolena Voda",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:33817123",
+"datum": "2026-09-11",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Vojkovice",
+"Všestudy",
+"Veltrusy",
+"Odolena Voda",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:33817122",
+"datum": "2026-09-11",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Vojkovice",
+"Všestudy",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:33817121",
+"datum": "2026-09-11",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Vojkovice",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:33817120",
+"datum": "2026-09-11",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Vojkovice",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:33817119",
+"datum": "2026-09-11",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou",
+"Lobeč"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:33817118",
+"datum": "2026-09-11",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:33817117",
+"datum": "2026-09-11",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Všestudy",
+"Veltrusy",
+"Odolena Voda",
+"Kralupy nad Vltavou",
+"Neratovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:33764204",
+"datum": "2026-09-11",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:33803558",
+"datum": "2026-09-11",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:33723766",
+"datum": "2026-09-10",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Vojkovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:33735828",
+"datum": "2026-09-10",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:33750679",
+"datum": "2026-09-10",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:33746913",
+"datum": "2026-09-10",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:33663612",
+"datum": "2026-09-09",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice",
+"Lužec nad Vltavou",
+"Vraňany",
+"Kralupy nad Vltavou",
+"Hořín",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:33663610",
+"datum": "2026-09-09",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:33593196",
+"datum": "2026-09-09",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:33559290",
+"datum": "2026-09-08",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:33517730",
+"datum": "2026-09-08",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:33545907",
+"datum": "2026-09-08",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:33486213",
+"datum": "2026-09-07",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Úžice",
+"Újezdec",
+"Chlumín",
+"Odolena Voda",
+"Veliká Ves",
+"Obříství",
+"Předboj",
+"Neratovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11481",
+"datum": "2026-09-04",
+"zdroj": "desu",
+"obce": [
+"Kralupy nad Vltavou",
+"Rokytá",
+"Kolín",
+"Olomouc",
+"Praha"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:33295594",
+"datum": "2026-09-04",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice",
+"Všestudy",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11476",
+"datum": "2026-09-02",
+"zdroj": "desu",
+"obce": [
+"Nosálov",
+"Nymburk",
+"Městec Králové",
+"Lochenice",
+"Hradec Králové",
+"Smiřice",
+"Čechy",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11475",
+"datum": "2026-09-02",
+"zdroj": "desu",
+"obce": [
+"Husinec",
+"Zásada",
+"Lesná",
+"Vyskytná",
+"Hodonín"
+],
+"sito": "obec_do_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11471",
+"datum": "2026-09-02",
+"zdroj": "desu",
+"obce": [
+"Sluštice",
+"Říčany",
+"Světice",
+"Kozojedy",
+"Rokytá",
+"Krhanice",
+"Poděbrady",
+"Veselé"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:33091978",
+"datum": "2026-09-02",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Chvatěruby",
+"Zlončice",
+"Kralupy nad Vltavou",
+"Mělník",
+"Lobeč"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:33091977",
+"datum": "2026-09-02",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:32973120",
+"datum": "2026-08-31",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:32781115",
+"datum": "2026-08-28",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:32747115",
+"datum": "2026-08-27",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Veltrusy",
+"Nová Ves",
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11459",
+"datum": "2026-08-26",
+"zdroj": "desu",
+"obce": [
+"Žilina",
+"Březová-Oleško",
+"Ústí nad Labem",
+"Děčín",
+"Jičín",
+"Místo",
+"Frýdlant",
+"Krásno"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:32645633",
+"datum": "2026-08-26",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:32630576",
+"datum": "2026-08-26",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:32476357",
+"datum": "2026-08-24",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Dřínov",
+"Újezdec",
+"Hostín u Vojkovic",
+"Vojkovice",
+"Chlumín",
+"Kralupy nad Vltavou",
+"Neratovice",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:32489335",
+"datum": "2026-08-24",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:32362806",
+"datum": "2026-08-22",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:32362805",
+"datum": "2026-08-22",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:32362804",
+"datum": "2026-08-22",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:32362803",
+"datum": "2026-08-22",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:32362802",
+"datum": "2026-08-22",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:32362801",
+"datum": "2026-08-22",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:32273113",
+"datum": "2026-08-21",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Dřínov",
+"Újezdec",
+"Hostín u Vojkovic",
+"Vojkovice",
+"Chlumín",
+"Kralupy nad Vltavou",
+"Neratovice",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:32323179",
+"datum": "2026-08-21",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Kozomín",
+"Kralupy nad Vltavou",
+"Mělník",
+"Hovorčovice",
+"Hostín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:32246273",
+"datum": "2026-08-20",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:32226696",
+"datum": "2026-08-20",
+"zdroj": "deska_kozomin",
+"obce": [
+"Zlosyň",
+"Kozomín",
+"Postřižín",
+"Chvatěruby",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:32226695",
+"datum": "2026-08-20",
+"zdroj": "deska_kozomin",
+"obce": [
+"Úžice",
+"Kozomín",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:32265433",
+"datum": "2026-08-20",
+"zdroj": "deska_hostin",
+"obce": [
+"Dřínov",
+"Újezdec",
+"Hostín u Vojkovic",
+"Vojkovice",
+"Chlumín",
+"Kralupy nad Vltavou",
+"Neratovice",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:32142579",
+"datum": "2026-08-19",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:32113390",
+"datum": "2026-08-18",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:32109579",
+"datum": "2026-08-18",
+"zdroj": "deska_kozomin",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:32089345",
+"datum": "2026-08-18",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Kralupy nad Vltavou",
+"Mělník",
+"Hostín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:32017896",
+"datum": "2026-08-17",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice",
+"Všestudy",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:31803692",
+"datum": "2026-08-14",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Vojkovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11452",
+"datum": "2026-08-13",
+"zdroj": "desu",
+"obce": [
+"Žilina",
+"Lhota",
+"Struhařov",
+"Václavy",
+"Loučky",
+"Jičín",
+"Radim",
+"Hůrky"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:31758688",
+"datum": "2026-08-13",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:31774346",
+"datum": "2026-08-13",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:31770783",
+"datum": "2026-08-13",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:31770781",
+"datum": "2026-08-13",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:31770780",
+"datum": "2026-08-13",
+"zdroj": "deska_kozomin",
+"obce": [
+"Zlosyň",
+"Kozomín",
+"Chvatěruby",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11449",
+"datum": "2026-08-12",
+"zdroj": "desu",
+"obce": [
+"Kounice",
+"Most",
+"Nové Město",
+"Rašín",
+"Lesná",
+"Chodov",
+"Koroužné",
+"Černovice"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11445",
+"datum": "2026-08-11",
+"zdroj": "desu",
+"obce": [
+"Kounice",
+"Nové Město",
+"Česká",
+"Brno",
+"Malé Hradisko",
+"Vyškov",
+"Prostějov",
+"Dobrochov"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:31622869",
+"datum": "2026-08-11",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Úžice",
+"Zlosyň",
+"Chvatěruby",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:31379529",
+"datum": "2026-08-08",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:31373525",
+"datum": "2026-08-08",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Vojkovice",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:31373524",
+"datum": "2026-08-08",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Všestudy",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:31373523",
+"datum": "2026-08-08",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Veltrusy",
+"Odolena Voda",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:31373522",
+"datum": "2026-08-08",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:31377471",
+"datum": "2026-08-08",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Zlosyň",
+"Chvatěruby",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11439",
+"datum": "2026-08-07",
+"zdroj": "desu",
+"obce": [
+"Nová Ves",
+"Křenek",
+"Lovosice",
+"Sulejovice",
+"Vchynice",
+"Velemín",
+"Řehlovice",
+"Ústí nad Labem"
+],
+"sito": "obec_do_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:11437",
+"datum": "2026-08-07",
+"zdroj": "desu",
+"obce": [
+"Nová Ves",
+"Křenek",
+"Lovosice",
+"Sulejovice",
+"Vchynice",
+"Velemín",
+"Řehlovice",
+"Ústí nad Labem"
+],
+"sito": "obec_do_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:31318479",
+"datum": "2026-08-07",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:31357266",
+"datum": "2026-08-07",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:31332309",
+"datum": "2026-08-07",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Veltrusy",
+"Odolena Voda",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:31252027",
+"datum": "2026-08-06",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:31252026",
+"datum": "2026-08-06",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:31144339",
+"datum": "2026-08-05",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Vojkovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:31144338",
+"datum": "2026-08-05",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Vojkovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:31144337",
+"datum": "2026-08-05",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:31144336",
+"datum": "2026-08-05",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:31191005",
+"datum": "2026-08-05",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:31159319",
+"datum": "2026-08-05",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:31159318",
+"datum": "2026-08-05",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:31159317",
+"datum": "2026-08-05",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:31159316",
+"datum": "2026-08-05",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Dřínov",
+"Újezdec",
+"Hostín u Vojkovic",
+"Vojkovice",
+"Chlumín",
+"Kralupy nad Vltavou",
+"Neratovice",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:31082755",
+"datum": "2026-08-04",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:31074993",
+"datum": "2026-08-04",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:30894506",
+"datum": "2026-08-01",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Všestudy",
+"Veltrusy",
+"Odolena Voda",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:30894505",
+"datum": "2026-08-01",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Vojkovice",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:30894504",
+"datum": "2026-08-01",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Zlosyň",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:30894503",
+"datum": "2026-08-01",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:30894502",
+"datum": "2026-08-01",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:30894501",
+"datum": "2026-08-01",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Vojkovice",
+"Veltrusy",
+"Chvatěruby",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:30894500",
+"datum": "2026-08-01",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:30796001",
+"datum": "2026-07-31",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1428",
+"datum": "2026-07-30",
+"zdroj": "desu",
+"obce": [
+"Klapý",
+"Děčín",
+"Janská",
+"Podmokly",
+"Most",
+"Litvínov",
+"Slatiny",
+"Mýto"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:30782706",
+"datum": "2026-07-30",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice",
+"Veltrusy",
+"Chvatěruby",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:30782705",
+"datum": "2026-07-30",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Dřínov",
+"Újezdec",
+"Hostín u Vojkovic",
+"Vojkovice",
+"Chlumín",
+"Kralupy nad Vltavou",
+"Neratovice",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1426",
+"datum": "2026-07-29",
+"zdroj": "desu",
+"obce": [
+"Lhota",
+"Kochánky",
+"Benátky nad Jizerou",
+"Jizerní Vtelno",
+"Strašnov",
+"Nepřevázka",
+"Němčice",
+"Mladá Boleslav"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:30675338",
+"datum": "2026-07-29",
+"zdroj": "deska_hostin",
+"obce": [
+"Dřínov",
+"Újezdec",
+"Hostín u Vojkovic",
+"Vojkovice",
+"Chlumín",
+"Kralupy nad Vltavou",
+"Neratovice",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:30542725",
+"datum": "2026-07-28",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:30596394",
+"datum": "2026-07-28",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Všestudy",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:30596393",
+"datum": "2026-07-28",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Všestudy",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:30596392",
+"datum": "2026-07-28",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1418",
+"datum": "2026-07-24",
+"zdroj": "desu",
+"obce": [
+"Trnovany",
+"Ústí nad Labem",
+"Velké Chvojno",
+"Libouchec",
+"Děčín",
+"Dubí",
+"Žďárek",
+"Chomutov"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1417",
+"datum": "2026-07-24",
+"zdroj": "desu",
+"obce": [
+"Kladno",
+"Jeneč",
+"Černošice",
+"Beroun",
+"Zásada",
+"Nové Město",
+"Čechy",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1416",
+"datum": "2026-07-24",
+"zdroj": "desu",
+"obce": [
+"Kladno",
+"Jeneč",
+"Černošice",
+"Beroun",
+"Zásada",
+"Nové Město",
+"Čechy",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:30283291",
+"datum": "2026-07-24",
+"zdroj": "deska_kozomin",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1410",
+"datum": "2026-07-23",
+"zdroj": "desu",
+"obce": [
+"Poděbrady",
+"Václavy",
+"Nové Město",
+"Načeradec",
+"Zhoř u Mladé Vožice",
+"Sadová",
+"Jaroslav",
+"Jihlava"
+],
+"sito": "text_obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265445",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265444",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265442",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265441",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265440",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265438",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265437",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265436",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265435",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265434",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265432",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265431",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265400",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265384",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265375",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Mělník"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265374",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec",
+"Hostín u Vojkovic",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265371",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265370",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Líbeznice"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265369",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265364",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265358",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Dřínov",
+"Újezdec",
+"Hostín u Vojkovic",
+"Vojkovice",
+"Veltrusy",
+"Kralupy nad Vltavou",
+"Mělník",
+"Hostín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265357",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265356",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265355",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:30265324",
+"datum": "2026-07-23",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec",
+"Kralupy nad Vltavou",
+"Neratovice",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:30179962",
+"datum": "2026-07-22",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Dřínov",
+"Chlumín",
+"Veltrusy",
+"Kralupy nad Vltavou",
+"Neratovice",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:30179961",
+"datum": "2026-07-22",
+"zdroj": "deska_veltrusy",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:30179960",
+"datum": "2026-07-22",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:30179959",
+"datum": "2026-07-22",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Hostín u Vojkovic",
+"Veltrusy",
+"Odolena Voda",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:30179958",
+"datum": "2026-07-22",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Všestudy",
+"Veltrusy",
+"Odolena Voda",
+"Tuhaň"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:30179957",
+"datum": "2026-07-22",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Zlosyň",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:30179956",
+"datum": "2026-07-22",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Všestudy",
+"Veltrusy",
+"Odolena Voda",
+"Nelahozeves"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:30048582",
+"datum": "2026-07-21",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:30033010",
+"datum": "2026-07-21",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1404",
+"datum": "2026-07-20",
+"zdroj": "desu",
+"obce": [
+"Kladno",
+"Hostivice",
+"Most",
+"Vokov",
+"Česká",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:29995778",
+"datum": "2026-07-20",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:29993714",
+"datum": "2026-07-20",
+"zdroj": "deska_uzice",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:30009267",
+"datum": "2026-07-20",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Kralupy nad Vltavou",
+"Mělník",
+"Hostín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1400",
+"datum": "2026-07-17",
+"zdroj": "desu",
+"obce": [
+"Úštěk",
+"Malé Březno",
+"Velké Březno",
+"Těchlovice",
+"Ústí nad Labem",
+"Děčín",
+"Most",
+"Nové Město"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1397",
+"datum": "2026-07-16",
+"zdroj": "desu",
+"obce": [
+"Kounice",
+"Chrást",
+"Sadská",
+"Václavy",
+"Rapotín",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:29747199",
+"datum": "2026-07-16",
+"zdroj": "deska_nelahozeves",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:29688479",
+"datum": "2026-07-16",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Uhy"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:29567202",
+"datum": "2026-07-14",
+"zdroj": "deska_kozomin",
+"obce": [
+"Úžice",
+"Kozomín",
+"Postřižín",
+"Veltrusy",
+"Odolena Voda",
+"Chvatěruby",
+"Kralupy nad Vltavou",
+"Vodochody"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:29508770",
+"datum": "2026-07-14",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1387",
+"datum": "2026-07-11",
+"zdroj": "desu",
+"obce": [
+"Husinec",
+"Nové Město",
+"Brno",
+"Olomouc",
+"Hodonín",
+"Praha"
+],
+"sito": "obec_do_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1386",
+"datum": "2026-07-10",
+"zdroj": "desu",
+"obce": [
+"Žilina",
+"Václavy",
+"Nové Město",
+"Česká",
+"Brno",
+"Miroslav",
+"Prostějov",
+"Skalka"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:29309989",
+"datum": "2026-07-10",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Kralupy nad Vltavou",
+"Nelahozeves"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:29222968",
+"datum": "2026-07-09",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:29222967",
+"datum": "2026-07-09",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:29156961",
+"datum": "2026-07-09",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:29156960",
+"datum": "2026-07-09",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:29131801",
+"datum": "2026-07-08",
+"zdroj": "deska_kozomin",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:29131800",
+"datum": "2026-07-08",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:29073214",
+"datum": "2026-07-08",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:29111678",
+"datum": "2026-07-08",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Veltrusy",
+"Odolena Voda",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1384",
+"datum": "2026-07-07",
+"zdroj": "desu",
+"obce": [
+"Nové Dvory",
+"Kamýk",
+"Nové Město",
+"Místo",
+"Staré Hobzí",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1383",
+"datum": "2026-07-07",
+"zdroj": "desu",
+"obce": [
+"Nové Dvory",
+"Kamýk",
+"Nespeky",
+"Staré Hobzí",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1381",
+"datum": "2026-07-07",
+"zdroj": "desu",
+"obce": [
+"Mělník",
+"Horní Počaply",
+"Most",
+"Světlá",
+"Praha"
+],
+"sito": "obec_do_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:28746193",
+"datum": "2026-07-03",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Vojkovice",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:28746192",
+"datum": "2026-07-03",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:28746191",
+"datum": "2026-07-03",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:28730447",
+"datum": "2026-07-03",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1377",
+"datum": "2026-07-02",
+"zdroj": "desu",
+"obce": [
+"Husinec",
+"Nové Město",
+"Vysočina",
+"Třebíč",
+"Kožichovice",
+"Hrotovice",
+"Rouchovany",
+"Dukovany"
+],
+"sito": "obec_do_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1376",
+"datum": "2026-07-02",
+"zdroj": "desu",
+"obce": [
+"Žilina",
+"Slunečná",
+"Slatiny",
+"Krakovany",
+"Frýdlant",
+"Kunčice",
+"Skuhrov",
+"Lučice"
+],
+"sito": "text_obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1375",
+"datum": "2026-07-02",
+"zdroj": "desu",
+"obce": [
+"Žilina",
+"Slunečná",
+"Slatiny",
+"Krakovany",
+"Frýdlant",
+"Kunčice",
+"Skuhrov",
+"Lučice"
+],
+"sito": "text_obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1374",
+"datum": "2026-07-02",
+"zdroj": "desu",
+"obce": [
+"Kochánky",
+"Benátky nad Jizerou",
+"Jizerní Vtelno",
+"Strašnov",
+"Nepřevázka",
+"Němčice",
+"Mladá Boleslav",
+"Dobrovice"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1373",
+"datum": "2026-07-02",
+"zdroj": "desu",
+"obce": [
+"Trnovany",
+"Ústí nad Labem",
+"Velké Chvojno",
+"Libouchec",
+"Děčín",
+"Most",
+"Dubí",
+"Žďárek"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1370",
+"datum": "2026-07-02",
+"zdroj": "desu",
+"obce": [
+"Žilina",
+"Slunečná",
+"Slatiny",
+"Krakovany",
+"Frýdlant",
+"Kunčice",
+"Skuhrov",
+"Lučice"
+],
+"sito": "text_obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1368",
+"datum": "2026-07-02",
+"zdroj": "desu",
+"obce": [
+"Brňany",
+"Slunečná",
+"Václavy",
+"Nové Město",
+"Rašín",
+"Sadová",
+"Jaroslav",
+"Bohunice"
+],
+"sito": "text_okoli_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1366",
+"datum": "2026-07-02",
+"zdroj": "desu",
+"obce": [
+"Žilina",
+"Slunečná",
+"Slatiny",
+"Krakovany",
+"Frýdlant",
+"Kunčice",
+"Skuhrov",
+"Lučice"
+],
+"sito": "text_obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:28702078",
+"datum": "2026-07-02",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1364",
+"datum": "2026-07-01",
+"zdroj": "desu",
+"obce": [
+"Husinec",
+"Nové Město",
+"Vysočina",
+"Třebíč",
+"Kožichovice",
+"Hrotovice",
+"Rouchovany",
+"Dukovany"
+],
+"sito": "obec_do_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1363",
+"datum": "2026-07-01",
+"zdroj": "desu",
+"obce": [
+"Velké Přítočno",
+"Lhotky",
+"Lipno",
+"Rakousy",
+"Nové Město",
+"Hory",
+"Jaroslav",
+"České Budějovice"
+],
+"sito": "text_okoli_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:28637182",
+"datum": "2026-07-01",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:28635218",
+"datum": "2026-07-01",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:28635217",
+"datum": "2026-07-01",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:28615429",
+"datum": "2026-07-01",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:28615428",
+"datum": "2026-07-01",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:28556376",
+"datum": "2026-06-30",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:28532752",
+"datum": "2026-06-30",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:28532751",
+"datum": "2026-06-30",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:28458012",
+"datum": "2026-06-29",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:28458011",
+"datum": "2026-06-29",
+"zdroj": "deska_uzice",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:28437020",
+"datum": "2026-06-29",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:28437019",
+"datum": "2026-06-29",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1356",
+"datum": "2026-06-26",
+"zdroj": "desu",
+"obce": [
+"Kounice",
+"Most",
+"Nové Město",
+"Říčky",
+"Brno",
+"Podolí",
+"Šlapanice",
+"Holubice"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1355",
+"datum": "2026-06-26",
+"zdroj": "desu",
+"obce": [
+"Tuřany",
+"Most",
+"Václavy",
+"Mlýny",
+"Svitavy",
+"Říčky",
+"Brno",
+"Šumice"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:28270376",
+"datum": "2026-06-26",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves",
+"Mělník"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:28209306",
+"datum": "2026-06-26",
+"zdroj": "deska_kozomin",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1352",
+"datum": "2026-06-25",
+"zdroj": "desu",
+"obce": [
+"Kounice",
+"Plzeň",
+"Vejprnice",
+"Nýřany",
+"Blatnice",
+"Chotěšov",
+"Hněvnice",
+"Přehýšov"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:28185011",
+"datum": "2026-06-25",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1350",
+"datum": "2026-06-24",
+"zdroj": "desu",
+"obce": [
+"Milovice",
+"Veselé",
+"Nové Město",
+"Pláně",
+"Veselí",
+"Černá",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:28115452",
+"datum": "2026-06-24",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:28115451",
+"datum": "2026-06-24",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Nová Ves",
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník",
+"Lobeč"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:28079060",
+"datum": "2026-06-24",
+"zdroj": "deska_hostin",
+"obce": [
+"Újezdec",
+"Hostín u Vojkovic",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:27973046",
+"datum": "2026-06-23",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:27973042",
+"datum": "2026-06-23",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice",
+"Všestudy",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:27973038",
+"datum": "2026-06-23",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:27973035",
+"datum": "2026-06-23",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Líbeznice"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:27973032",
+"datum": "2026-06-23",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Úžice",
+"Zlosyň",
+"Hostín u Vojkovic",
+"Vojkovice",
+"Chlumín",
+"Kozomín",
+"Postřižín",
+"Veltrusy"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:27973028",
+"datum": "2026-06-23",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:27973025",
+"datum": "2026-06-23",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:27973023",
+"datum": "2026-06-23",
+"zdroj": "deska_vojkovice",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:27973017",
+"datum": "2026-06-23",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:27973014",
+"datum": "2026-06-23",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_vojkovice:27973011",
+"datum": "2026-06-23",
+"zdroj": "deska_vojkovice",
+"obce": [
+"Vojkovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:28009025",
+"datum": "2026-06-23",
+"zdroj": "deska_uzice",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:28045809",
+"datum": "2026-06-23",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Veltrusy",
+"Nová Ves",
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník",
+"Lobeč"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:27989669",
+"datum": "2026-06-23",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Máslovice",
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Větrušice",
+"Klecany",
+"Husinec",
+"Úholičky"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:28042824",
+"datum": "2026-06-23",
+"zdroj": "deska_kozomin",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:28024197",
+"datum": "2026-06-23",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:27946447",
+"datum": "2026-06-22",
+"zdroj": "deska_kozomin",
+"obce": [
+"Klecany"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1346",
+"datum": "2026-06-21",
+"zdroj": "desu",
+"obce": [
+"Sedlec",
+"Most",
+"Kolín",
+"Libenice",
+"Starý Kolín",
+"Hlízov",
+"Kutná Hora",
+"Záboří nad Labem"
+],
+"sito": "obec_do_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1345",
+"datum": "2026-06-19",
+"zdroj": "desu",
+"obce": [
+"Přezletice",
+"Brandýs nad Labem-Stará Boleslav",
+"Dřevčice",
+"Březí",
+"Děčín",
+"Nechvalice",
+"Nové Město",
+"Drahenice"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762899",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762898",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Chlumín",
+"Kozomín",
+"Veltrusy",
+"Mělník",
+"Hostín",
+"Lhota"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762897",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Zlosyň",
+"Hostín u Vojkovic",
+"Vojkovice",
+"Chlumín",
+"Kozomín",
+"Postřižín",
+"Veltrusy"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762896",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762895",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Obříství",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762894",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Obříství"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762893",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762892",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Dřínov",
+"Úžice",
+"Zlosyň",
+"Všestudy",
+"Kozomín",
+"Postřižín",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762891",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Zlosyň",
+"Všestudy",
+"Kozomín",
+"Postřižín",
+"Odolena Voda",
+"Chvatěruby",
+"Lužec nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762890",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Chorušice",
+"Oleška"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762888",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Mělník"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762887",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762884",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762882",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762881",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Zlosyň",
+"Kozomín",
+"Veltrusy",
+"Chvatěruby",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762879",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762877",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Kozomín",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762876",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Neratovice"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762874",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Obříství",
+"Neratovice",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762873",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762872",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762871",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Dřínov",
+"Úžice",
+"Zlosyň",
+"Újezdec",
+"Hostín u Vojkovic",
+"Vojkovice",
+"Všestudy",
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762870",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762869",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762867",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762866",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762864",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762863",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762862",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762860",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762859",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762857",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762856",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Mělník"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762855",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762854",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762853",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762852",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Postřižín"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762851",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice",
+"Kralupy nad Vltavou",
+"Mělník",
+"Říčany"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762850",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Hostín u Vojkovic",
+"Kralupy nad Vltavou",
+"Dolany nad Vltavou",
+"Dolní Beřkovice",
+"Kostelec nad Labem",
+"Kamenný Most",
+"Horní Počaply",
+"Dolní Zimoř"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_uzice:27762849",
+"datum": "2026-06-19",
+"zdroj": "deska_uzice",
+"obce": [
+"Úžice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:27615200",
+"datum": "2026-06-18",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:27615199",
+"datum": "2026-06-18",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:27615198",
+"datum": "2026-06-18",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:27615197",
+"datum": "2026-06-18",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:27615196",
+"datum": "2026-06-18",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:27615195",
+"datum": "2026-06-18",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:27615194",
+"datum": "2026-06-18",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Vojkovice",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:27615193",
+"datum": "2026-06-18",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Veltrusy",
+"Odolena Voda",
+"Hostín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:27615192",
+"datum": "2026-06-18",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1343",
+"datum": "2026-06-17",
+"zdroj": "desu",
+"obce": [
+"Mělník",
+"Horní Počaply",
+"Štětí",
+"Ústí nad Labem",
+"Javor",
+"Hranice",
+"Česká"
+],
+"sito": "obec_do_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1342",
+"datum": "2026-06-17",
+"zdroj": "desu",
+"obce": [
+"Lysá nad Labem",
+"Vykáň",
+"Kounice",
+"Chrást",
+"Sadská",
+"Nymburk",
+"Plzeň",
+"Jaroslav"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:27600446",
+"datum": "2026-06-17",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:27597366",
+"datum": "2026-06-17",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:27580409",
+"datum": "2026-06-17",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Veltrusy",
+"Odolena Voda",
+"Hostín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1340",
+"datum": "2026-06-16",
+"zdroj": "desu",
+"obce": [
+"Kounice",
+"Brno",
+"Vyškov",
+"Prostějov",
+"Olomouc",
+"Víceměřice",
+"Nezamyslice",
+"Kojetín"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:27462067",
+"datum": "2026-06-16",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:27422935",
+"datum": "2026-06-15",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:27444295",
+"datum": "2026-06-15",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:27444294",
+"datum": "2026-06-15",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:27267289",
+"datum": "2026-06-12",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Úžice",
+"Zlosyň",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:27254903",
+"datum": "2026-06-12",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Veltrusy",
+"Odolena Voda",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:27254902",
+"datum": "2026-06-12",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Vojkovice",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:27254901",
+"datum": "2026-06-12",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:27240922",
+"datum": "2026-06-12",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves",
+"Uhy"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:27238127",
+"datum": "2026-06-12",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:27156966",
+"datum": "2026-06-11",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:27192590",
+"datum": "2026-06-11",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Tuhaň",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:27142573",
+"datum": "2026-06-11",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:27071169",
+"datum": "2026-06-10",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:27107308",
+"datum": "2026-06-10",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Úžice",
+"Zlosyň",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:27123392",
+"datum": "2026-06-10",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Veltrusy",
+"Odolena Voda",
+"Hostín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:27123391",
+"datum": "2026-06-10",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:27123390",
+"datum": "2026-06-10",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Kralupy nad Vltavou",
+"Dolany nad Vltavou",
+"Dolní Beřkovice",
+"Kostelec nad Labem",
+"Kamenný Most",
+"Horní Počaply",
+"Dolní Zimoř"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:27042649",
+"datum": "2026-06-09",
+"zdroj": "deska_kozomin",
+"obce": [
+"Hostín u Vojkovic",
+"Kralupy nad Vltavou",
+"Dolany nad Vltavou",
+"Dolní Beřkovice",
+"Kostelec nad Labem",
+"Kamenný Most",
+"Horní Počaply",
+"Dolní Zimoř"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:27026910",
+"datum": "2026-06-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Veltrusy",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:27026908",
+"datum": "2026-06-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:27026907",
+"datum": "2026-06-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1330",
+"datum": "2026-06-08",
+"zdroj": "desu",
+"obce": [
+"Vrátno",
+"Most",
+"Zásada",
+"Nové Město",
+"Miroslav",
+"Komořany",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1329",
+"datum": "2026-06-08",
+"zdroj": "desu",
+"obce": [
+"Tuřany",
+"Slatiny",
+"Nové Město",
+"Slatina",
+"Přeskače",
+"Česká",
+"Adamov",
+"Brno"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:26777384",
+"datum": "2026-06-05",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Hostín u Vojkovic",
+"Kralupy nad Vltavou",
+"Dolany nad Vltavou",
+"Dolní Beřkovice",
+"Kostelec nad Labem",
+"Kamenný Most",
+"Horní Počaply",
+"Dolní Zimoř"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:26732221",
+"datum": "2026-06-05",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Zlosyň",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:26732220",
+"datum": "2026-06-05",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Líbeznice"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:26732219",
+"datum": "2026-06-05",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Zlosyň",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:26764627",
+"datum": "2026-06-05",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Hostín u Vojkovic",
+"Kralupy nad Vltavou",
+"Dolany nad Vltavou",
+"Dolní Beřkovice",
+"Kostelec nad Labem",
+"Kamenný Most",
+"Horní Počaply",
+"Dolní Zimoř"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:26764626",
+"datum": "2026-06-05",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:26764625",
+"datum": "2026-06-05",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1327",
+"datum": "2026-06-04",
+"zdroj": "desu",
+"obce": [
+"Sluštice",
+"Říčany",
+"Světice",
+"Kozojedy",
+"Rokytá",
+"Krhanice",
+"Poděbrady",
+"Veselé"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:26697763",
+"datum": "2026-06-04",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:26697762",
+"datum": "2026-06-04",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:26670886",
+"datum": "2026-06-04",
+"zdroj": "deska_kozomin",
+"obce": [
+"Líbeznice"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:26670884",
+"datum": "2026-06-04",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Odolena Voda",
+"Chvatěruby"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1320",
+"datum": "2026-06-03",
+"zdroj": "desu",
+"obce": [
+"Lovosice",
+"Poříčany",
+"Světlá nad Sázavou",
+"Vysočina",
+"Česká",
+"Brno",
+"Břeclav",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1318",
+"datum": "2026-06-03",
+"zdroj": "desu",
+"obce": [
+"Lovosice",
+"Žim",
+"Habrovany",
+"Řehlovice",
+"Bílina",
+"Most",
+"Polná",
+"Česká"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:26629082",
+"datum": "2026-06-03",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Veltrusy",
+"Nelahozeves",
+"Mělník"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:26629081",
+"datum": "2026-06-03",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:26626133",
+"datum": "2026-06-03",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:26612178",
+"datum": "2026-06-03",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1305",
+"datum": "2026-06-01",
+"zdroj": "desu",
+"obce": [
+"Kochánky",
+"Benátky nad Jizerou",
+"Jizerní Vtelno",
+"Strašnov",
+"Nepřevázka",
+"Němčice",
+"Mladá Boleslav",
+"Dobrovice"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:26467727",
+"datum": "2026-06-01",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:26490230",
+"datum": "2026-06-01",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Líbeznice"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:26471842",
+"datum": "2026-06-01",
+"zdroj": "deska_hostin",
+"obce": [
+"Líbeznice"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1304",
+"datum": "2026-05-29",
+"zdroj": "desu",
+"obce": [
+"Zlatá",
+"Koryta",
+"Děčín",
+"Václavy",
+"Sychrov",
+"Růžová",
+"Radim",
+"Nové Město"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1303",
+"datum": "2026-05-29",
+"zdroj": "desu",
+"obce": [
+"Lhota",
+"Kobyly",
+"Děčín",
+"Chaloupky",
+"Nové Město",
+"Rašín",
+"Chodská Lhota",
+"Kdyně"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:26246735",
+"datum": "2026-05-29",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:26234858",
+"datum": "2026-05-29",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Zlosyň",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:26234857",
+"datum": "2026-05-29",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Všestudy",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:26234856",
+"datum": "2026-05-29",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Všestudy",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:26224970",
+"datum": "2026-05-28",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:26224969",
+"datum": "2026-05-28",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:26207246",
+"datum": "2026-05-28",
+"zdroj": "deska_hostin",
+"obce": [
+"Újezdec",
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1299",
+"datum": "2026-05-27",
+"zdroj": "desu",
+"obce": [
+"Sluštice",
+"Říčany",
+"Světice",
+"Kozojedy",
+"Rokytá",
+"Krhanice",
+"Poděbrady",
+"Veselé"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:26151653",
+"datum": "2026-05-27",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:26081673",
+"datum": "2026-05-26",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Vojkovice",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:26081672",
+"datum": "2026-05-26",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Vojkovice",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:26081671",
+"datum": "2026-05-26",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:26081670",
+"datum": "2026-05-26",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1288",
+"datum": "2026-05-22",
+"zdroj": "desu",
+"obce": [
+"Vojkovice",
+"Všestudy",
+"Kralupy nad Vltavou",
+"Mělník",
+"Záluží",
+"Kladno",
+"Lovosice",
+"Zásada"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:25746098",
+"datum": "2026-05-22",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:25812159",
+"datum": "2026-05-22",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Hostín u Vojkovic",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:25812158",
+"datum": "2026-05-22",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Zlosyň",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:25787785",
+"datum": "2026-05-22",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1286",
+"datum": "2026-05-21",
+"zdroj": "desu",
+"obce": [
+"Husinec",
+"Nové Město",
+"Brno",
+"Olomouc",
+"Hodonín",
+"Praha"
+],
+"sito": "obec_do_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:25724484",
+"datum": "2026-05-21",
+"zdroj": "deska_kozomin",
+"obce": [
+"Úžice",
+"Zlosyň",
+"Kozomín",
+"Postřižín",
+"Veltrusy",
+"Odolena Voda",
+"Chvatěruby",
+"Zlončice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:25656520",
+"datum": "2026-05-20",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Máslovice",
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Větrušice",
+"Klecany",
+"Husinec",
+"Úholičky"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:25652984",
+"datum": "2026-05-20",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kralupy nad Vltavou",
+"Neratovice",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:25574266",
+"datum": "2026-05-19",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Dřínov",
+"Úžice",
+"Zlosyň",
+"Újezdec",
+"Hostín u Vojkovic",
+"Vojkovice",
+"Všestudy",
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:25590548",
+"datum": "2026-05-19",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:25590547",
+"datum": "2026-05-19",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Kralupy nad Vltavou",
+"Neratovice",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1279",
+"datum": "2026-05-18",
+"zdroj": "desu",
+"obce": [
+"Jesenice",
+"Černošice",
+"Děčín",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_veltrusy:25501872",
+"datum": "2026-05-18",
+"zdroj": "deska_veltrusy",
+"obce": [
+"Hostín u Vojkovic",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:25523590",
+"datum": "2026-05-18",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:25523588",
+"datum": "2026-05-18",
+"zdroj": "deska_kozomin",
+"obce": [
+"Úžice",
+"Kozomín",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:25513752",
+"datum": "2026-05-18",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:25328729",
+"datum": "2026-05-15",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:25328728",
+"datum": "2026-05-15",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:25328727",
+"datum": "2026-05-15",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1276",
+"datum": "2026-05-14",
+"zdroj": "desu",
+"obce": [
+"Vodochody",
+"Poříčany",
+"Třebestovice",
+"Hořany",
+"Nymburk",
+"Pečky",
+"Děčín",
+"Jílové"
+],
+"sito": "text_obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:25260117",
+"datum": "2026-05-14",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Veltrusy",
+"Odolena Voda",
+"Kralupy nad Vltavou",
+"Hostín",
+"Šestajovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1274",
+"datum": "2026-05-13",
+"zdroj": "desu",
+"obce": [
+"Mělník",
+"Horní Počaply",
+"Děčín",
+"Nové Město",
+"Místo",
+"Počaply",
+"Vysočina",
+"Telecí"
+],
+"sito": "obec_do_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1273",
+"datum": "2026-05-13",
+"zdroj": "desu",
+"obce": [
+"Stradonice",
+"Nový Dvůr",
+"Nové Město",
+"Čáslavsko",
+"Podhořany u Ronova",
+"Ronov nad Doubravou",
+"Pardubice",
+"Chrudim"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:25222403",
+"datum": "2026-05-13",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:25192965",
+"datum": "2026-05-13",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:25222312",
+"datum": "2026-05-13",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:25222311",
+"datum": "2026-05-13",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov",
+"Úžice",
+"Újezdec",
+"Vojkovice",
+"Všestudy",
+"Postřižín",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1271",
+"datum": "2026-05-12",
+"zdroj": "desu",
+"obce": [
+"Žilina",
+"Jaroslav",
+"Česká",
+"Miroslav",
+"Prostějov",
+"Skalka",
+"Čechy",
+"Modrá"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939137",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939136",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Zlosyň",
+"Hostín u Vojkovic",
+"Vojkovice",
+"Všestudy",
+"Veltrusy",
+"Nová Ves",
+"Nelahozeves",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939135",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Hostín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939134",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Dřínov",
+"Újezdec",
+"Hostín u Vojkovic",
+"Vojkovice",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939133",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Veltrusy"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939132",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Hostín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939130",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Veltrusy"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939129",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Hostín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939128",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939127",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Hostín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939126",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939125",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939124",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Hostín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939123",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939122",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939121",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939112",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939111",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939104",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Kralupy nad Vltavou",
+"Hostín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939103",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939101",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939100",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939099",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939098",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Líbeznice"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939097",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939096",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939095",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939094",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939093",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939092",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939091",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939090",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939089",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939088",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939087",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939086",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939085",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939084",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939083",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939082",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939081",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939080",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939079",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939078",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939077",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939076",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939075",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Hostín u Vojkovic"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939074",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [
+"Mělník"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939073",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_hostin:24939072",
+"datum": "2026-05-09",
+"zdroj": "deska_hostin",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1260",
+"datum": "2026-05-07",
+"zdroj": "desu",
+"obce": [
+"Trnovany",
+"Velké Březno",
+"Ústí nad Labem",
+"Povrly",
+"Děčín",
+"Most",
+"Chomutov",
+"Nové Město"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1259",
+"datum": "2026-05-07",
+"zdroj": "desu",
+"obce": [
+"Kladno",
+"Petrov",
+"Chlumec nad Cidlinou",
+"Nové Město",
+"Tojice",
+"Hradec Králové",
+"Mileč",
+"Štichov"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:24834021",
+"datum": "2026-05-07",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov",
+"Hostín u Vojkovic",
+"Postřižín",
+"Kralupy nad Vltavou",
+"Cítov",
+"Mělník",
+"Hostín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:24834020",
+"datum": "2026-05-07",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1252",
+"datum": "2026-05-06",
+"zdroj": "desu",
+"obce": [
+"Vojkovice",
+"Všestudy",
+"Kralupy nad Vltavou",
+"Mělník",
+"Lovosice",
+"Děčín",
+"Nové Město",
+"Místo"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:24768057",
+"datum": "2026-05-06",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Zlosyň",
+"Hostín u Vojkovic",
+"Vojkovice",
+"Všestudy",
+"Veltrusy",
+"Nová Ves",
+"Nelahozeves",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:24768056",
+"datum": "2026-05-06",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Zlosyň",
+"Hostín u Vojkovic",
+"Vojkovice",
+"Všestudy",
+"Veltrusy",
+"Nová Ves",
+"Nelahozeves",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:24786825",
+"datum": "2026-05-06",
+"zdroj": "deska_kozomin",
+"obce": [
+"Panenské Břežany",
+"Klíčany",
+"Klecany"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:24674964",
+"datum": "2026-05-05",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:24674963",
+"datum": "2026-05-05",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1249",
+"datum": "2026-05-01",
+"zdroj": "desu",
+"obce": [
+"Bříza",
+"Nové Město",
+"Pardubice",
+"Hradec Králové",
+"Týniště nad Orlicí",
+"Kostelec nad Orlicí",
+"Javor",
+"Doudleby nad Orlicí"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:24435464",
+"datum": "2026-04-30",
+"zdroj": "deska_zlosyn",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:24465514",
+"datum": "2026-04-30",
+"zdroj": "deska_nelahozeves",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:24483335",
+"datum": "2026-04-30",
+"zdroj": "deska_kozomin",
+"obce": [
+"Mělník"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:24442481",
+"datum": "2026-04-30",
+"zdroj": "deska_kozomin",
+"obce": [
+"Klecany"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:24409505",
+"datum": "2026-04-29",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1246",
+"datum": "2026-04-28",
+"zdroj": "desu",
+"obce": [
+"Jesenice",
+"Veselé",
+"Most",
+"Nové Město",
+"Jiříkov",
+"Veselí",
+"Plzeň",
+"Meziříčí"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1243",
+"datum": "2026-04-28",
+"zdroj": "desu",
+"obce": [
+"Kochánky",
+"Benátky nad Jizerou",
+"Jizerní Vtelno",
+"Strašnov",
+"Nepřevázka",
+"Němčice",
+"Mladá Boleslav",
+"Dobrovice"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1238",
+"datum": "2026-04-28",
+"zdroj": "desu",
+"obce": [
+"Lovosice",
+"Řehlovice",
+"Nové Město",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:24362734",
+"datum": "2026-04-28",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Mělník"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:24362733",
+"datum": "2026-04-28",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:24365518",
+"datum": "2026-04-28",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:24353677",
+"datum": "2026-04-28",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Mělník"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:24350502",
+"datum": "2026-04-28",
+"zdroj": "deska_kozomin",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:24350501",
+"datum": "2026-04-28",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kokořín"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:24350500",
+"datum": "2026-04-28",
+"zdroj": "deska_kozomin",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:24353578",
+"datum": "2026-04-28",
+"zdroj": "deska_drinov",
+"obce": [
+"Mělník"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:24310735",
+"datum": "2026-04-27",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:24301648",
+"datum": "2026-04-27",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Kokořín"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:24301547",
+"datum": "2026-04-27",
+"zdroj": "deska_drinov",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:24301545",
+"datum": "2026-04-27",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:24284962",
+"datum": "2026-04-27",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:24196243",
+"datum": "2026-04-24",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Uhy"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:24196242",
+"datum": "2026-04-24",
+"zdroj": "deska_nelahozeves",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:24157783",
+"datum": "2026-04-23",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:24127931",
+"datum": "2026-04-23",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:24105075",
+"datum": "2026-04-22",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov",
+"Újezdec",
+"Chlumín",
+"Zálezlice",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:24058362",
+"datum": "2026-04-21",
+"zdroj": "deska_kozomin",
+"obce": [
+"Chorušice",
+"Oleška"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:24015360",
+"datum": "2026-04-20",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Veltrusy",
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1226",
+"datum": "2026-04-17",
+"zdroj": "desu",
+"obce": [
+"Trnovany",
+"Ústí nad Labem",
+"Světec",
+"Bílina",
+"Zabrušany",
+"Ledvice",
+"Děčín",
+"Duchcov"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1224",
+"datum": "2026-04-17",
+"zdroj": "desu",
+"obce": [
+"Husinec",
+"Nové Město",
+"Brno",
+"Olomouc",
+"Hodonín",
+"Praha"
+],
+"sito": "obec_do_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:23857766",
+"datum": "2026-04-16",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Chorušice",
+"Oleška"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:23852375",
+"datum": "2026-04-16",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:23852374",
+"datum": "2026-04-16",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:23808076",
+"datum": "2026-04-15",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Chorušice",
+"Oleška"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:23808075",
+"datum": "2026-04-15",
+"zdroj": "deska_nelahozeves",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:23793995",
+"datum": "2026-04-15",
+"zdroj": "deska_drinov",
+"obce": [
+"Chorušice",
+"Oleška"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1215",
+"datum": "2026-04-14",
+"zdroj": "desu",
+"obce": [
+"Neratovice",
+"Čelákovice",
+"Chrást",
+"Hořany",
+"Nymburk",
+"Poděbrady",
+"Městec Králové",
+"Jičín"
+],
+"sito": "obec_do_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1214",
+"datum": "2026-04-14",
+"zdroj": "desu",
+"obce": [
+"Trnovany",
+"Ústí nad Labem",
+"Povrly",
+"Děčín",
+"Chomutov",
+"Nové Město",
+"Hradec Králové",
+"Mírová"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:23734711",
+"datum": "2026-04-14",
+"zdroj": "deska_zlosyn",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:23737103",
+"datum": "2026-04-14",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Újezdec",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:23743964",
+"datum": "2026-04-14",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:23740747",
+"datum": "2026-04-14",
+"zdroj": "deska_kozomin",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:23740745",
+"datum": "2026-04-14",
+"zdroj": "deska_kozomin",
+"obce": [
+"Úžice",
+"Zlosyň",
+"Všestudy",
+"Kozomín",
+"Postřižín",
+"Odolena Voda",
+"Chvatěruby",
+"Lužec nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1211",
+"datum": "2026-04-13",
+"zdroj": "desu",
+"obce": [
+"Stradonice",
+"Nový Dvůr",
+"Nové Město",
+"Čáslavsko",
+"Podhořany u Ronova",
+"Ronov nad Doubravou",
+"Pardubice",
+"Chrudim"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:23729312",
+"datum": "2026-04-13",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Veltrusy",
+"Nová Ves",
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1209",
+"datum": "2026-04-10",
+"zdroj": "desu",
+"obce": [
+"Vrátno",
+"Most",
+"Nové Město",
+"Česká",
+"Komořany",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:23599553",
+"datum": "2026-04-09",
+"zdroj": "deska_kozomin",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:23599551",
+"datum": "2026-04-09",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1206",
+"datum": "2026-04-08",
+"zdroj": "desu",
+"obce": [
+"Kochánky",
+"Benátky nad Jizerou",
+"Jizerní Vtelno",
+"Strašnov",
+"Nepřevázka",
+"Němčice",
+"Mladá Boleslav",
+"Dobrovice"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:23501204",
+"datum": "2026-04-07",
+"zdroj": "deska_ujezdec",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:23494147",
+"datum": "2026-04-07",
+"zdroj": "deska_nelahozeves",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:23494065",
+"datum": "2026-04-07",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:23494064",
+"datum": "2026-04-07",
+"zdroj": "deska_drinov",
+"obce": [
+"Stránka"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1203",
+"datum": "2026-04-02",
+"zdroj": "desu",
+"obce": [
+"Vraný",
+"Dobříš",
+"Mýto",
+"Příbram",
+"Milín",
+"Vrančice",
+"Zbenice",
+"Bukovany"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:23311303",
+"datum": "2026-04-02",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:23311302",
+"datum": "2026-04-02",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1202",
+"datum": "2026-04-01",
+"zdroj": "desu",
+"obce": [
+"Mělník",
+"Horní Počaply",
+"Nové Město",
+"Místo",
+"Počaply",
+"Miroslav",
+"Praha"
+],
+"sito": "obec_do_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:23275663",
+"datum": "2026-04-01",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:23263648",
+"datum": "2026-04-01",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:23275595",
+"datum": "2026-04-01",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov",
+"Újezdec",
+"Chlumín",
+"Kozomín",
+"Zálezlice",
+"Postřižín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1200",
+"datum": "2026-03-31",
+"zdroj": "desu",
+"obce": [
+"Kladno",
+"Březí",
+"Ústí nad Labem",
+"Lipno",
+"Děčín",
+"Zásada",
+"Olomouc",
+"Libavá"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1195",
+"datum": "2026-03-31",
+"zdroj": "desu",
+"obce": [
+"Vojkovice",
+"Všestudy",
+"Kralupy nad Vltavou",
+"Mělník",
+"Děčín",
+"Nové Město",
+"Karle",
+"Staré Město"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1194",
+"datum": "2026-03-31",
+"zdroj": "desu",
+"obce": [
+"Vojkovice",
+"Všestudy",
+"Kralupy nad Vltavou",
+"Mělník",
+"Záryby",
+"Nové Město",
+"Trnávka",
+"Vokov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1193",
+"datum": "2026-03-31",
+"zdroj": "desu",
+"obce": [
+"Vojkovice",
+"Všestudy",
+"Kralupy nad Vltavou",
+"Mělník",
+"Kladno",
+"Děčín",
+"Nové Město",
+"Karle"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1192",
+"datum": "2026-03-31",
+"zdroj": "desu",
+"obce": [
+"Vojkovice",
+"Všestudy",
+"Kralupy nad Vltavou",
+"Mělník",
+"Lovosice",
+"Nové Město",
+"Trnávka",
+"Místo"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:23222571",
+"datum": "2026-03-31",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Úžice",
+"Zlosyň",
+"Hostín u Vojkovic",
+"Vojkovice",
+"Chlumín",
+"Kozomín",
+"Postřižín",
+"Veltrusy"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:23217531",
+"datum": "2026-03-31",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:23215335",
+"datum": "2026-03-31",
+"zdroj": "deska_kozomin",
+"obce": [
+"Úžice",
+"Zlosyň",
+"Hostín u Vojkovic",
+"Vojkovice",
+"Chlumín",
+"Kozomín",
+"Postřižín",
+"Veltrusy"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1191",
+"datum": "2026-03-30",
+"zdroj": "desu",
+"obce": [
+"Tuřany",
+"Slatiny",
+"Nové Město",
+"Hradčany",
+"Slatina",
+"Přeskače",
+"Česká",
+"Brno"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1190",
+"datum": "2026-03-30",
+"zdroj": "desu",
+"obce": [
+"Vestec",
+"Jesenice",
+"Černošice",
+"Děčín",
+"Nové Město",
+"Želivsko",
+"Olomouc",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:23170787",
+"datum": "2026-03-30",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1187",
+"datum": "2026-03-27",
+"zdroj": "desu",
+"obce": [
+"Lysá nad Labem",
+"Vykáň",
+"Kounice",
+"Chrást",
+"Sadská",
+"Nymburk",
+"Jaroslav",
+"Rapotín"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:23047534",
+"datum": "2026-03-26",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:23047532",
+"datum": "2026-03-26",
+"zdroj": "deska_kozomin",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1179",
+"datum": "2026-03-25",
+"zdroj": "desu",
+"obce": [
+"Tuřany",
+"Slatiny",
+"Černovice",
+"Slatina",
+"Světlá",
+"Brno",
+"Šlapanice",
+"Olomouc"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1177",
+"datum": "2026-03-25",
+"zdroj": "desu",
+"obce": [
+"Loučky",
+"Nové Město",
+"Zhoř u Mladé Vožice",
+"Sadová",
+"Kohoutov",
+"Jaroslav",
+"Jihlava",
+"Polná"
+],
+"sito": "text_obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:23009289",
+"datum": "2026-03-25",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:23004890",
+"datum": "2026-03-25",
+"zdroj": "deska_nelahozeves",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:23004811",
+"datum": "2026-03-25",
+"zdroj": "deska_drinov",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1174",
+"datum": "2026-03-24",
+"zdroj": "desu",
+"obce": [
+"Luka",
+"Havlíčkův Brod",
+"Veselí nad Lužnicí",
+"Jihlava",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1172",
+"datum": "2026-03-24",
+"zdroj": "desu",
+"obce": [
+"Žilina",
+"Děčín",
+"Karlovice",
+"Loučky",
+"Jičín",
+"Nové Město",
+"Meziříčí",
+"Hradec Králové"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:22938337",
+"datum": "2026-03-23",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:22938336",
+"datum": "2026-03-23",
+"zdroj": "deska_kozomin",
+"obce": [
+"Úžice",
+"Zlosyň",
+"Hostín u Vojkovic",
+"Vojkovice",
+"Chlumín",
+"Kozomín",
+"Postřižín",
+"Veltrusy"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:22928677",
+"datum": "2026-03-23",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:22928676",
+"datum": "2026-03-23",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov",
+"Úžice",
+"Hostín u Vojkovic",
+"Odolena Voda",
+"Kralupy nad Vltavou",
+"Hostín",
+"Borek",
+"Lhota"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1186",
+"datum": "2026-03-22",
+"zdroj": "desu",
+"obce": [
+"Úholičky",
+"Svrkyně",
+"Číčovice",
+"Tuchoměřice",
+"Makotřasy",
+"Kněževes",
+"Hostivice",
+"Ořech"
+],
+"sito": "text_obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1184",
+"datum": "2026-03-22",
+"zdroj": "desu",
+"obce": [
+"Kladno",
+"Václavy",
+"Nové Město",
+"Křenovy",
+"Dlouhé",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1166",
+"datum": "2026-03-22",
+"zdroj": "desu",
+"obce": [
+"Úholičky",
+"Svrkyně",
+"Číčovice",
+"Tuchoměřice",
+"Makotřasy",
+"Kněževes",
+"Hostivice",
+"Ořech"
+],
+"sito": "text_obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1165",
+"datum": "2026-03-22",
+"zdroj": "desu",
+"obce": [
+"Kounice",
+"Rakousy",
+"Nové Město",
+"Brno",
+"Modřice",
+"Vranovice",
+"Olomouc",
+"Popice"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1163",
+"datum": "2026-03-20",
+"zdroj": "desu",
+"obce": [
+"Kačice",
+"Beroun",
+"Hořany",
+"Tmaň",
+"Dobříš",
+"Benešov",
+"Rosovice",
+"Kolešov"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:22844573",
+"datum": "2026-03-20",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:22844487",
+"datum": "2026-03-20",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov",
+"Kralupy nad Vltavou",
+"Mělník",
+"Hostín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1159",
+"datum": "2026-03-19",
+"zdroj": "desu",
+"obce": [
+"Hořín",
+"Mladá Boleslav",
+"Hýskov",
+"Zahrádky",
+"Trnová",
+"Radim",
+"Slunečná",
+"Děčín"
+],
+"sito": "text_obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:22811801",
+"datum": "2026-03-19",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:22766359",
+"datum": "2026-03-18",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:22726869",
+"datum": "2026-03-17",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:22689293",
+"datum": "2026-03-16",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves",
+"Mělník"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:22698712",
+"datum": "2026-03-16",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1147",
+"datum": "2026-03-11",
+"zdroj": "desu",
+"obce": [
+"Skalsko",
+"Vyžlovka",
+"Kostelec nad Černými lesy",
+"Kamenný Přívoz",
+"Veselé",
+"Hradiště",
+"Pašinka",
+"Jirkov"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:22540892",
+"datum": "2026-03-11",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník",
+"Lobeč"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_ujezdec:22502542",
+"datum": "2026-03-10",
+"zdroj": "deska_ujezdec",
+"obce": [
+"Dřínov",
+"Úžice",
+"Újezdec",
+"Chlumín",
+"Veltrusy",
+"Odolena Voda",
+"Kralupy nad Vltavou",
+"Neratovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:22494283",
+"datum": "2026-03-10",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1139",
+"datum": "2026-03-09",
+"zdroj": "desu",
+"obce": [
+"Nové Dvory",
+"Kamýk",
+"Lhotky",
+"Nové Město",
+"Kunratice",
+"Kohoutov",
+"Boží Dar",
+"Višňová"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1138",
+"datum": "2026-03-09",
+"zdroj": "desu",
+"obce": [
+"Brázdim",
+"Okrouhlo",
+"Petrov",
+"Křečkov",
+"Děčín",
+"Václavy",
+"Žďárek",
+"Nové Město"
+],
+"sito": "text_okoli_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1137",
+"datum": "2026-03-09",
+"zdroj": "desu",
+"obce": [
+"Jesenice",
+"Veselé",
+"Most",
+"Nové Město",
+"Jiříkov",
+"Veselí",
+"Plzeň",
+"Meziříčí"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:22451842",
+"datum": "2026-03-09",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1131",
+"datum": "2026-03-06",
+"zdroj": "desu",
+"obce": [
+"Holany",
+"Ovčáry",
+"Žehuň",
+"Chlumec nad Cidlinou",
+"Nové Město",
+"Jaroslav",
+"Cidlina",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:22368978",
+"datum": "2026-03-06",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1123",
+"datum": "2026-03-04",
+"zdroj": "desu",
+"obce": [
+"Hostín",
+"Řisuty",
+"Janská",
+"Dubovice",
+"Pelhřimov",
+"Libkova Voda",
+"Ústí",
+"Vysočina"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:22279984",
+"datum": "2026-03-04",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1121",
+"datum": "2026-03-03",
+"zdroj": "desu",
+"obce": [
+"Kochánky",
+"Benátky nad Jizerou",
+"Jizerní Vtelno",
+"Strašnov",
+"Nepřevázka",
+"Němčice",
+"Mladá Boleslav",
+"Dobrovice"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:22248062",
+"datum": "2026-03-03",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1119",
+"datum": "2026-03-02",
+"zdroj": "desu",
+"obce": [
+"Bříza",
+"Ústí nad Labem",
+"Kaceřov",
+"Pláně",
+"Hradiště",
+"Karlovy Vary",
+"Mlýny",
+"Borovy"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:22205585",
+"datum": "2026-03-02",
+"zdroj": "deska_kozomin",
+"obce": [
+"Máslovice"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:22099221",
+"datum": "2026-02-26",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Kralupy nad Vltavou",
+"Nelahozeves"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1102",
+"datum": "2026-02-25",
+"zdroj": "desu",
+"obce": [
+"Lysá nad Labem",
+"Tuklaty",
+"Český Brod",
+"Zásada",
+"Nové Město",
+"Hradec Králové",
+"Vyskytná",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:22068586",
+"datum": "2026-02-25",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:22057843",
+"datum": "2026-02-25",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Kralupy nad Vltavou",
+"Nelahozeves"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1099",
+"datum": "2026-02-24",
+"zdroj": "desu",
+"obce": [
+"Oleško",
+"Trnovany",
+"Litoměřice",
+"Ústí nad Labem",
+"Oleška",
+"Teplice",
+"Zásada",
+"Nové Město"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:21994735",
+"datum": "2026-02-23",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Veltrusy",
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:21983687",
+"datum": "2026-02-23",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:21983612",
+"datum": "2026-02-23",
+"zdroj": "deska_drinov",
+"obce": [
+"Hostín u Vojkovic",
+"Vojkovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1089",
+"datum": "2026-02-20",
+"zdroj": "desu",
+"obce": [
+"Kounice",
+"Nové Město",
+"Vyskytná",
+"Česká",
+"Brno",
+"Olomouc",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1088",
+"datum": "2026-02-20",
+"zdroj": "desu",
+"obce": [
+"Brázdim",
+"Okrouhlo",
+"Petrov",
+"Křečkov",
+"Děčín",
+"Václavy",
+"Žďárek",
+"Nové Město"
+],
+"sito": "text_okoli_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1087",
+"datum": "2026-02-19",
+"zdroj": "desu",
+"obce": [
+"Kounice",
+"Kamenný Újezd",
+"Plzeň",
+"Vejprnice",
+"Nýřany",
+"Blatnice",
+"Chotěšov",
+"Hněvnice"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1082",
+"datum": "2026-02-19",
+"zdroj": "desu",
+"obce": [
+"Hořín",
+"Ostrava",
+"Staříč",
+"Paskov",
+"Žabeň"
+],
+"sito": "obec_do_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1081",
+"datum": "2026-02-18",
+"zdroj": "desu",
+"obce": [
+"Vrátno",
+"Chomutov",
+"Zásada"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1076",
+"datum": "2026-02-17",
+"zdroj": "desu",
+"obce": [
+"Jeneč",
+"Ždírec",
+"Pavlíkov",
+"Děčín",
+"Václavy",
+"Nové Město",
+"Rašín",
+"Libčany"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:21794550",
+"datum": "2026-02-17",
+"zdroj": "deska_kozomin",
+"obce": [
+"Dřínov",
+"Úžice",
+"Zlosyň",
+"Újezdec",
+"Vojkovice",
+"Chlumín",
+"Kozomín",
+"Postřižín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1070",
+"datum": "2026-02-16",
+"zdroj": "desu",
+"obce": [
+"Zásada",
+"Nové Město",
+"Vyskytná",
+"Svratka",
+"Vojkovice",
+"Židlochovice",
+"Praha"
+],
+"sito": "text_obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1069",
+"datum": "2026-02-16",
+"zdroj": "desu",
+"obce": [
+"Zlatá",
+"Radim",
+"Koryta",
+"Děčín",
+"Most",
+"Václavy",
+"Sychrov",
+"Růžová"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1066",
+"datum": "2026-02-16",
+"zdroj": "desu",
+"obce": [
+"Brňany",
+"Ostrá",
+"Veselé",
+"Václavy",
+"Veselá",
+"Nové Město",
+"Košťálov",
+"Veselí"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:21758582",
+"datum": "2026-02-16",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:21758581",
+"datum": "2026-02-16",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Veltrusy",
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:21758580",
+"datum": "2026-02-16",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Veltrusy"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:21758579",
+"datum": "2026-02-16",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Veltrusy"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:21764894",
+"datum": "2026-02-16",
+"zdroj": "deska_drinov",
+"obce": [
+"Úžice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1062",
+"datum": "2026-02-13",
+"zdroj": "desu",
+"obce": [
+"Jesenice",
+"Děčín",
+"Nové Město",
+"Místo",
+"Lipová",
+"Javorník",
+"Česká",
+"Žulová"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1061",
+"datum": "2026-02-13",
+"zdroj": "desu",
+"obce": [
+"Vrátno",
+"Lhůta",
+"Česká",
+"Odry",
+"Sedlnice",
+"Mošnov",
+"Ostrava"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:21636896",
+"datum": "2026-02-12",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň",
+"Vojkovice"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:21632793",
+"datum": "2026-02-12",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:21632792",
+"datum": "2026-02-12",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Kralupy nad Vltavou",
+"Nelahozeves",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1049",
+"datum": "2026-02-09",
+"zdroj": "desu",
+"obce": [
+"Tuřany",
+"Slatiny",
+"Nové Město",
+"Lesná",
+"Humpolec",
+"Černovice",
+"Chodov",
+"Jaroslav"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1048",
+"datum": "2026-02-09",
+"zdroj": "desu",
+"obce": [
+"Průhonice",
+"Tuklaty",
+"Čestlice",
+"Zlatníky-Hodkovice",
+"Jesenice",
+"Beroun",
+"Radim",
+"Děčín"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:21523065",
+"datum": "2026-02-09",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nová Ves",
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:21460385",
+"datum": "2026-02-06",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1044",
+"datum": "2026-02-05",
+"zdroj": "desu",
+"obce": [
+"Luka",
+"Nové Město",
+"Havlíčkův Brod",
+"Veselí nad Lužnicí",
+"Jihlava",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:21453167",
+"datum": "2026-02-05",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Dřínov",
+"Úžice",
+"Zlosyň",
+"Újezdec",
+"Hostín u Vojkovic",
+"Vojkovice",
+"Všestudy",
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:21454071",
+"datum": "2026-02-05",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:21451280",
+"datum": "2026-02-05",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov",
+"Úžice",
+"Újezdec",
+"Chlumín",
+"Mělník",
+"Hostín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1039",
+"datum": "2026-02-04",
+"zdroj": "desu",
+"obce": [
+"Tuřany",
+"Slatiny",
+"Nové Město",
+"Lesná",
+"Humpolec",
+"Černovice",
+"Chodov",
+"Jaroslav"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:21446412",
+"datum": "2026-02-04",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:21444911",
+"datum": "2026-02-04",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:21446403",
+"datum": "2026-02-04",
+"zdroj": "deska_drinov",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:21402517",
+"datum": "2026-02-03",
+"zdroj": "deska_zlosyn",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:21398596",
+"datum": "2026-02-03",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:21364437",
+"datum": "2026-02-02",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:21378427",
+"datum": "2026-02-02",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kralupy nad Vltavou"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:21380020",
+"datum": "2026-02-02",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov",
+"Úžice",
+"Zlosyň",
+"Újezdec",
+"Hostín u Vojkovic",
+"Vojkovice",
+"Všestudy",
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:21370272",
+"datum": "2026-02-02",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov",
+"Kralupy nad Vltavou",
+"Neratovice",
+"Mělník",
+"Hostín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1031",
+"datum": "2026-01-31",
+"zdroj": "desu",
+"obce": [
+"Sedlec",
+"Jesenice",
+"Lhota",
+"Beroun",
+"Dvory",
+"Ralsko",
+"Pečky",
+"Svatá"
+],
+"sito": "text_okoli_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1029",
+"datum": "2026-01-30",
+"zdroj": "desu",
+"obce": [
+"Lovosice",
+"Řehlovice",
+"Bílina",
+"Nové Město",
+"Místo",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1028",
+"datum": "2026-01-30",
+"zdroj": "desu",
+"obce": [
+"Zahrádky",
+"Rakousy",
+"Jaroslav",
+"Moravec",
+"Mladoňovice",
+"Zahrádka",
+"Blížkovice",
+"Hostim"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:21295082",
+"datum": "2026-01-30",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:21295081",
+"datum": "2026-01-30",
+"zdroj": "deska_kozomin",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1023",
+"datum": "2026-01-29",
+"zdroj": "desu",
+"obce": [
+"Nepřevázka",
+"Mladá Boleslav",
+"Jílové u Prahy",
+"Kosmonosy",
+"Zásada",
+"Tábor",
+"Pardubice",
+"Hradec Králové"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:21262579",
+"datum": "2026-01-29",
+"zdroj": "deska_zlosyn",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:21258550",
+"datum": "2026-01-29",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1013",
+"datum": "2026-01-27",
+"zdroj": "desu",
+"obce": [
+"Kněževes",
+"Nové Město",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1011",
+"datum": "2026-01-27",
+"zdroj": "desu",
+"obce": [
+"Kněževes",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:21191874",
+"datum": "2026-01-27",
+"zdroj": "deska_nelahozeves",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:21191794",
+"datum": "2026-01-27",
+"zdroj": "deska_drinov",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1009",
+"datum": "2026-01-26",
+"zdroj": "desu",
+"obce": [
+"Lobeč",
+"Most",
+"Nové Město",
+"Meziříčí",
+"Čížkov",
+"Vysočina",
+"Vyskytná",
+"Holice"
+],
+"sito": "text_obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1008",
+"datum": "2026-01-26",
+"zdroj": "desu",
+"obce": [
+"Lobeč",
+"Most",
+"Nové Město",
+"Meziříčí",
+"Čížkov",
+"Vysočina",
+"Vyskytná",
+"Holice"
+],
+"sito": "text_obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1002",
+"datum": "2026-01-23",
+"zdroj": "desu",
+"obce": [
+"Průhonice",
+"Tuklaty",
+"Čestlice",
+"Sluštice",
+"Březí",
+"Beroun",
+"Radim",
+"Václavy"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1001",
+"datum": "2026-01-23",
+"zdroj": "desu",
+"obce": [
+"Skalsko",
+"Vyžlovka",
+"Kostelec nad Černými lesy",
+"Kamenný Přívoz",
+"Veselé",
+"Hradiště",
+"Pašinka",
+"Jirkov"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:1000",
+"datum": "2026-01-23",
+"zdroj": "desu",
+"obce": [
+"Průhonice",
+"Čestlice",
+"Sluštice",
+"Březí",
+"Beroun",
+"Radim",
+"Václavy",
+"Háje"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:998",
+"datum": "2026-01-22",
+"zdroj": "desu",
+"obce": [
+"Bříza",
+"Nové Město",
+"Hradiště",
+"Karlovy Vary",
+"Mlýny",
+"Jaroslav",
+"Hluboká",
+"Kaceřov"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:991",
+"datum": "2026-01-22",
+"zdroj": "desu",
+"obce": [
+"Most",
+"Václavy",
+"Liberec",
+"Nové Město",
+"Meziříčí",
+"Vysočina",
+"Sázava",
+"Žďár nad Sázavou"
+],
+"sito": "text_obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:21037238",
+"datum": "2026-01-22",
+"zdroj": "deska_nelahozeves",
+"obce": [
+"Nelahozeves"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:20998216",
+"datum": "2026-01-21",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:20988300",
+"datum": "2026-01-21",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:986",
+"datum": "2026-01-20",
+"zdroj": "desu",
+"obce": [
+"Kněževes",
+"Kladno",
+"Hostivice",
+"Most",
+"Václavy",
+"Nové Město",
+"Dlouhé",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:20958545",
+"datum": "2026-01-20",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:20958544",
+"datum": "2026-01-20",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:20948663",
+"datum": "2026-01-20",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:981",
+"datum": "2026-01-19",
+"zdroj": "desu",
+"obce": [
+"Nová Ves",
+"Kralupy nad Vltavou",
+"Ledčice",
+"Cítov",
+"Mělník",
+"Kladno",
+"Lovosice",
+"Ústí nad Labem"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:975",
+"datum": "2026-01-18",
+"zdroj": "desu",
+"obce": [
+"Kounice",
+"Straky",
+"Radim",
+"Šimonovice",
+"Rakousy",
+"Pavlovice",
+"Nové Město",
+"Čížová"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:978",
+"datum": "2026-01-16",
+"zdroj": "desu",
+"obce": [
+"Loučky",
+"Nové Město",
+"Sadová",
+"Kohoutov",
+"Polná",
+"Česká",
+"Brno",
+"Miroslav"
+],
+"sito": "text_obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:967",
+"datum": "2026-01-15",
+"zdroj": "desu",
+"obce": [
+"Průhonice",
+"Tuklaty",
+"Čestlice",
+"Zlatníky-Hodkovice",
+"Jesenice",
+"Beroun",
+"Radim",
+"Děčín"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:20803954",
+"datum": "2026-01-15",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:20769341",
+"datum": "2026-01-14",
+"zdroj": "deska_kozomin",
+"obce": [
+"Klecany"
+],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:20771025",
+"datum": "2026-01-14",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov",
+"Újezdec",
+"Mělník",
+"Hostín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:20722361",
+"datum": "2026-01-13",
+"zdroj": "deska_drinov",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_nelahozeves:20694103",
+"datum": "2026-01-12",
+"zdroj": "deska_nelahozeves",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:20694030",
+"datum": "2026-01-12",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:950",
+"datum": "2026-01-06",
+"zdroj": "desu",
+"obce": [
+"Stochov",
+"Rynholec",
+"Nové Strašecí",
+"Výškov",
+"Nové Město",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:20488440",
+"datum": "2026-01-06",
+"zdroj": "deska_kozomin",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:20401209",
+"datum": "2026-01-02",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:20259967",
+"datum": "2025-12-29",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:20259966",
+"datum": "2025-12-29",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:20259965",
+"datum": "2025-12-29",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:20259964",
+"datum": "2025-12-29",
+"zdroj": "deska_kozomin",
+"obce": [
+"Úžice",
+"Zlosyň",
+"Kozomín",
+"Postřižín",
+"Odolena Voda",
+"Chvatěruby",
+"Zlončice",
+"Panenské Břežany"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:19969116",
+"datum": "2025-12-19",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:19969115",
+"datum": "2025-12-19",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Zlosyň"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:19964621",
+"datum": "2025-12-19",
+"zdroj": "deska_drinov",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:19964620",
+"datum": "2025-12-19",
+"zdroj": "deska_drinov",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:936",
+"datum": "2025-12-18",
+"zdroj": "desu",
+"obce": [
+"Jesenice",
+"Děčín",
+"Nové Město",
+"Česká Ves",
+"Jeseník",
+"Miroslav",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:19902623",
+"datum": "2025-12-17",
+"zdroj": "deska_kozomin",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:19902622",
+"datum": "2025-12-17",
+"zdroj": "deska_kozomin",
+"obce": [
+"Úžice",
+"Zlosyň",
+"Kozomín",
+"Veltrusy",
+"Chvatěruby",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:19892825",
+"datum": "2025-12-17",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov",
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:19857850",
+"datum": "2025-12-16",
+"zdroj": "deska_zlosyn",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_zlosyn:19857849",
+"datum": "2025-12-16",
+"zdroj": "deska_zlosyn",
+"obce": [
+"Úžice",
+"Zlosyň",
+"Kozomín",
+"Veltrusy",
+"Chvatěruby",
+"Kralupy nad Vltavou",
+"Mělník"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:19853482",
+"datum": "2025-12-16",
+"zdroj": "deska_drinov",
+"obce": [
+"Dřínov",
+"Újezdec"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_drinov:19853481",
+"datum": "2025-12-16",
+"zdroj": "deska_drinov",
+"obce": [],
+"sito": "deska_okolni_obce",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:931",
+"datum": "2025-12-15",
+"zdroj": "desu",
+"obce": [
+"Vlastislav",
+"Výškov",
+"Most",
+"Svratka",
+"Svitavy",
+"Brno",
+"Ostrava",
+"Praha"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:927",
+"datum": "2025-12-15",
+"zdroj": "desu",
+"obce": [
+"Vrátno",
+"Česká",
+"Sedlnice",
+"Mošnov",
+"Ostrava"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:922",
+"datum": "2025-12-14",
+"zdroj": "desu",
+"obce": [
+"Kladno",
+"Ústí nad Labem",
+"Mýto",
+"Místo",
+"Plzeň",
+"Hradec Králové",
+"Nýřany",
+"Stod"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:917",
+"datum": "2025-12-12",
+"zdroj": "desu",
+"obce": [
+"Černuc",
+"Okrouhlo",
+"Okrouhlá",
+"Děčín",
+"Václavy",
+"Liberec",
+"Nové Město",
+"Dohalice"
+],
+"sito": "obec_do_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:916",
+"datum": "2025-12-11",
+"zdroj": "desu",
+"obce": [
+"Hořín",
+"Ralsko",
+"Děčín",
+"Nové Město",
+"Česká",
+"Vítkov",
+"Odry",
+"Ostrava"
+],
+"sito": "obec_do_15km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:19723491",
+"datum": "2025-12-11",
+"zdroj": "deska_kozomin",
+"obce": [
+"Kozomín",
+"Chvatěruby"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:912",
+"datum": "2025-12-09",
+"zdroj": "desu",
+"obce": [
+"Bříza",
+"Nové Město",
+"Hradiště",
+"Karlovy Vary",
+"Mlýny",
+"Jaroslav",
+"Hluboká",
+"Kaceřov"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:909",
+"datum": "2025-12-08",
+"zdroj": "desu",
+"obce": [
+"Tuřany",
+"Slatina",
+"Vlastislav",
+"Slatiny",
+"Nové Město",
+"Místo",
+"Čížkov",
+"Vyskytná"
+],
+"sito": "zamer_do_40km",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:19615970",
+"datum": "2025-12-08",
+"zdroj": "deska_kozomin",
+"obce": [
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "deska_kozomin:19615969",
+"datum": "2025-12-08",
+"zdroj": "deska_kozomin",
+"obce": [
+"Odolena Voda"
+],
+"sito": "obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+},
+{
+"id": "desu:905",
+"datum": "2025-12-05",
+"zdroj": "desu",
+"obce": [
+"Poděbrady",
+"Loučky",
+"Nové Město",
+"Zhoř u Mladé Vožice",
+"Borovnice",
+"Sadová",
+"Chrudim",
+"Kohoutov"
+],
+"sito": "text_obce_drinova",
+"verdikt": "neověřeno",
+"nazev": null
+}
+]
